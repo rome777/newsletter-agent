@@ -1,40 +1,5 @@
 [
  {
-  "date": "2026-11-14",
-  "source": "서울신문",
-  "title": "“혹시 기억 잃은 재벌 회장?”…초미남 배우 닮아 ‘대박’ 난 55세 청소부 [월드픽]",
-  "url": "https://www.seoul.co.kr/news/newsView.php?id=20261113500365",
-  "event": "china-cleaner-celebrity"
- },
- {
-  "date": "2026-11-14",
-  "source": "Indian Express",
-  "title": "Monkey snatches pensioner’s Rs 81,800 in Shimla, throws cash down a hill",
-  "url": "https://indianexpress.com/article/trending/trending-in-india/monkey-snatches-pensioners-rs-81800-in-shimla-throws-cash-down-a-hill-10961314/",
-  "event": "india-monkey-pension-theft"
- },
- {
-  "date": "2026-11-14",
-  "source": "Hindustan Times",
-  "title": "Missing Australian teenager found alive after 6 days in bushland, aerial video shows him being rescued by helicopter",
-  "url": "https://www.hindustantimes.com/trending/missing-australian-teenager-found-alive-after-6-days-in-bushland-aerial-video-shows-him-being-rescued-by-helicopter-101794552845390.html",
-  "event": "australia-teenager-rescue"
- },
- {
-  "date": "2026-11-14",
-  "source": "Hindustan Times",
-  "title": "Artist builds kayak entirely out of mushrooms, paddles 42 km across the sea to set world record",
-  "url": "https://www.hindustantimes.com/trending/artist-builds-kayak-entirely-out-of-mushrooms-paddles-42-km-across-the-sea-to-set-world-record-101794569719767.html",
-  "event": "usa-mushroom-kayak-record"
- },
- {
-  "date": "2026-11-14",
-  "source": "Good News Network",
-  "title": "Infant Goes from 110 Seizures a Day to Seizure-Free with Experimental Treatment",
-  "url": "https://www.goodnewsnetwork.org/infant-goes-from-110-seizures-a-day-to-seizure-free-after-rare-treatment/",
-  "event": "dubai-infant-seizure-treatment"
- },
- {
   "date": "2026-11-15",
   "source": "Good News Network",
   "title": "Couple with Autism and ADHD Find Passion Cleaning Filthy Street Signs",
@@ -523,5 +488,33 @@
   "title": "Tamil Nadu engineer wins  ₹6.29 lakh in Abu Dhabi draw after choosing ticket number based on astrology",
   "url": "https://www.hindustantimes.com/trending/tamil-nadu-engineer-wins-6-29-lakh-in-abu-dhabi-draw-after-choosing-ticket-number-based-on-astrology-101795792384248.html",
   "event": "uae-astrology-lottery-win"
+ },
+ {
+  "date": "2026-11-29",
+  "source": "Daily Star",
+  "title": "Pitch invader riding electric scooter stops football match as stewards can't catch him",
+  "url": "https://www.dailystar.co.uk/sport/football/pitch-invader-riding-electric-scooter-37925325",
+  "event": "uk-football-scooter-pitch-invader"
+ },
+ {
+  "date": "2026-11-29",
+  "source": "Hindustan Times",
+  "title": "Singaporean teen faints mid-flight, 2 off-duty doctors rush to his rescue and stay by his side even after landing",
+  "url": "https://www.hindustantimes.com/trending/singaporean-teen-faints-mid-flight-2-off-duty-doctors-rush-to-his-rescue-and-stay-by-his-side-even-after-landing-101795862780944.html",
+  "event": "singapore-flight-medical-rescue"
+ },
+ {
+  "date": "2026-11-29",
+  "source": "Hindustan Times",
+  "title": "Son of Indian migrants who arrived in Australia with just $8 appointed deputy chief judge",
+  "url": "https://www.hindustantimes.com/trending/son-of-indian-migrants-who-arrived-in-australia-with-just-8-appointed-deputy-chief-judge-101795872631322.html",
+  "event": "australia-migrant-judge-appointment"
+ },
+ {
+  "date": "2026-11-29",
+  "source": "Vice",
+  "title": "18 Years Ago, Russell Brand Took a Prank Call Way Too Far and Lost His Radio Show",
+  "url": "https://www.vice.com/en/article/18-years-ago-russell-brand-took-a-prank-call-way-too-far-and-lost-his-radio-show/",
+  "event": "russell-brand-prank-call-2008"
  }
 ]

@@ -1,174 +1,299 @@
 {
-  "at": "2026-11-29T11:39:33",
+  "at": "2026-11-30T11:58:57",
   "sent": "sent",
   "log": [
-    "① 수집   24시간 time window · 30건 · 소스 7곳 · 응답 없음 ['Indian Express'] · 0건 ['Metro', 'Good News Network']",
-    "② 선별   30 → 홍보 제외 30 → 라벨 제외 26 → 예선 2조 12 → 4건",
-    "   선정 [Daily Star] Pitch invader riding electric scooter stops footba — 실제로 경기 도중 전동 스쿠터를 타고 난입한 팬 때문에 경기가 중단된 사건은 매우 이색적이고 웃긴 이야기로, 직장인들이 점심시간에 가볍게 읽고 주변에 이야기하기 좋다. 누가, 어디서, 무엇을 했는지 명확히 나와 있다.",
-    "   선정 [Hindustan Times] Singaporean teen faints mid-flight, 2 off-duty doc — 비행 중 쓰러진 싱가포르 10대 청소년을 두 명의 비상근 의사가 도와준 훈훈한 이야기로, 직장인들이 점심시간에 읽기 좋은 따뜻한 내용이다. 누가, 어디서, 무엇을 했는지 분명히 나온다.",
-    "   선정 [Hindustan Times] Son of Indian migrants who arrived in Australia wi — 가난한 이민자의 아들이 호주에서 부판사로 임명된 성공 스토리는 감동적이고 훈훈한 이야기로, 직장인들이 주변에 공유하기 좋다. 누가, 어디서, 무엇을 했는지 명확하다.",
-    "   선정 [Vice] 18 Years Ago, Russell Brand Took a Prank Call Way  — 러셀 브랜드가 2008년에 장난 전화를 하다가 라디오 쇼를 잃은 사건은 실제로 일어난 일이며, 처음 들으면 '진짜?'라는 반응이 나올 만큼 충격적이고 흥미롭다. 누가, 어디서, 무엇을 했는지 명확하게 나오고, 웃기면서도 논란이 된 이야기라 점심시간에 가볍게 읽기 좋다.",
-    "④ 검수   4 → 4건",
-    "⑤ 발행   4건 · sent"
+    "① 수집   24시간 time window · 52건 · 소스 7곳 · 응답 없음 ['Indian Express'] · 0건 ['Metro', 'Good News Network']",
+    "② 선별   52 → 홍보 제외 52 → 라벨 제외 36 → 예선 2조 16 → 5건 + 예비 3",
+    "   선정 [Daily Star] Man spots iconic Pokemon card still in case from 1 — 15년 전 친구에게 받은 포켓몬 카드가 실제로 매우 높은 가치를 지닌 것을 발견한 이야기로, '진짜?'라는 반응을 유발하며 직장인들이 점심시간에 가볍게 읽기 좋다.",
+    "   선정 [Vice] Woman Asks Online Gamers to Kill Her Husband’s Cha — 중국 여성의 독특한 방법으로 남편을 게임에서 공격해 잠자리에 들게 하려는 사연이 웃기고 신기해 남에게 이야기하기 좋다.",
+    "   선정 [Hindustan Times] UK dog receives prestigious bravery medal for savi — 영국에서 개가 주인을 구한 용감한 행동으로 메달을 받은 훈훈한 이야기로, 직장인들이 점심시간에 읽기 좋은 감동적인 내용이다.",
+    "   선정 [Hindustan Times] Australian man keeps rock for years hoping it's go — 호주 남성이 오랫동안 금이라 믿고 간직한 돌이 46억 년 된 희귀 운석으로 밝혀진 놀라운 사건으로 신기하고 흥미롭다.",
+    "   선정 [Daily Star] 'Puppygirl', 21, identifies as a Pomeranian, barks — 21세 여성이 자신을 포메라니안 강아지로 정체화하며 짖고 묘기를 부리는 독특한 이야기로 신기하고 웃긴 소재다.",
+    "   예비 [Vice] 30 Years Ago, Someone Spiked the ‘Titanic’ Film Cr — 30년 전 타이타닉 영화 촬영진의 점심이 누군가에 의해 마약에 오염된 미스터리한 사건으로 신기하고 흥미를 끈다.",
+    "   예비 [서울신문] “제발 남편 좀 죽여주세요” 아내 부탁에 수백명 우르르…‘사냥 작전’ 정체 [월드픽] — 중국에서 아내가 남편을 게임 속에서 공격해 달라고 요청해 수백 명의 게이머가 실제로 게임 내에서 남편을 공격한 사건은 매우 신기하고 웃긴 이야기로, 국내 20~30대 직장인들이 점심시간에 가볍게 읽기에 적합하다. 누가, 어디서, 무엇을 했는지가 분명히 나와 있으며, 실제로 일어난 일이라 '진짜?'라는 반응을 유발할 수 있다.",
+    "   예비 [서울신문] 75세 전설의 포르노 배우, 시장 선거 출마…“더 섹시한 로마 만들겠다” [월드픽] — 이탈리아의 전설적인 포르노 배우가 75세 나이에 로마 시장 선거에 출마한다는 독특하고 놀라운 소식으로, 이색 공약까지 포함되어 있어 흥미롭고 남에게 이야기해주고 싶은 기사이다. 누가, 어디서, 무엇을 했는지가 명확히 드러나 있어 선정 기준에 부합한다.",
+    "④ 검수   8 → 5건",
+    "⑤ 발행   5건 · sent"
   ],
   "selection": {
-    "candidates": 30,
+    "candidates": 52,
     "already_sent": [],
     "promo": [],
     "labels": {
-      "사람·도전": 8,
+      "사람·도전": 16,
+      "비극·범죄": 8,
+      "일반 뉴스": 11,
       "발견·장소": 2,
-      "비극·범죄": 4,
-      "법·행정": 2,
-      "연예·운세": 8,
-      "기타": 2,
-      "일반 뉴스": 4
+      "동물": 2,
+      "연예·운세": 7,
+      "법·행정": 5,
+      "음식·물건": 1
     },
     "label_dropped": [
       {
+        "source": "Hindustan Times",
+        "title": "Ro Khanna reacts after AI-edited pic with father sparks backlash: 'Used AI to blur out family picture'",
+        "url": "https://www.hindustantimes.com/trending/us/ro-khanna-reacts-after-ai-edited-pic-with-father-sparks-backlash-used-ai-to-blur-out-family-picture-101795961255453.html",
+        "kind": "일반 뉴스",
+        "result": "버림(일반 뉴스)"
+      },
+      {
+        "source": "Hindustan Times",
+        "title": "Siemens executive Ujjwal Kumar slams Silicon Valley’s narrative on AI-driven job losses: ‘Toxic and self-serving’",
+        "url": "https://www.hindustantimes.com/trending/siemens-executive-ujjwal-kumar-slams-silicon-valley-s-narrative-on-ai-driven-job-losses-toxic-and-selfserving-101795942473878.html",
+        "kind": "일반 뉴스",
+        "result": "버림(일반 뉴스)"
+      },
+      {
+        "source": "Hindustan Times",
+        "title": "Jaipur CEO says at least 10 friends aged 48-50 left tech industry in 6 months: ‘Tech careers are quietly compressing to 50’",
+        "url": "https://www.hindustantimes.com/trending/jaipur-ceo-says-at-least-10-friends-aged-48-50-left-tech-industry-in-6-months-tech-careers-are-quietly-compressing-to-50-101795927139089.html",
+        "kind": "일반 뉴스",
+        "result": "버림(일반 뉴스)"
+      },
+      {
+        "source": "Vice",
+        "title": "K-Pop Star Slams AI-Generated Songs Being Rewarded at Awards Shows",
+        "url": "https://www.vice.com/en/article/k-pop-star-slams-ai-generated-songs-being-rewarded-at-awards-shows/",
+        "kind": "연예·운세",
+        "result": "버림(국내)"
+      },
+      {
         "source": "서울신문",
-        "title": "“中, 미사일 쏟아붓고도 허우적”…美싱크탱크가 그린 ‘2032년 대만전쟁’ 시나리오 [안보 리포트]",
-        "url": "https://www.seoul.co.kr/news/newsView.php?id=20261129500008",
+        "title": "전쟁 번질수록 ‘한국 무기’ 잘나가는 이유…발트해·지중해로 확산한 러우전쟁, K방산엔 기회? [배틀라인]",
+        "url": "https://www.seoul.co.kr/news/newsView.php?id=20261130500033",
         "kind": "일반 뉴스",
         "result": "버림(일반 뉴스)"
       },
       {
         "source": "서울신문",
-        "title": "호위함 끼고 가다 ‘방향 틀기’…초계함 피격 당일, 러시아 지중해 수송 작전 ‘급변경’",
-        "url": "https://www.seoul.co.kr/news/newsView.php?id=20261128500028",
+        "title": "“복권 1등 축하드립니다” 무려 35만명이 690억 당첨…알고 보니 ‘반전’ [월드픽]",
+        "url": "https://www.seoul.co.kr/news/newsView.php?id=20261130500003",
         "kind": "일반 뉴스",
         "result": "버림(일반 뉴스)"
       },
       {
         "source": "서울신문",
-        "title": "“한국, 美기업 계속 공격” 공정위 쿠팡 제재에 ‘맞대응’ 경고…동맹 훼손 주장",
-        "url": "https://www.seoul.co.kr/news/newsView.php?id=20261128500022",
+        "title": "이란, 미군 공격할 때 스타링크 썼다",
+        "url": "https://www.seoul.co.kr/news/newsView.php?id=20261130010002",
         "kind": "일반 뉴스",
         "result": "버림(일반 뉴스)"
       },
       {
         "source": "서울신문",
-        "title": "“푸틴 논리면 러시아는 몽골땅이냐?”…허 찌른 최측근의 속셈 [권윤희의 월드뷰]",
-        "url": "https://www.seoul.co.kr/news/newsView.php?id=20261128500015",
+        "title": "저출산 비상 걸린 日 “셋째부터 8000만원” 파격 제안",
+        "url": "https://www.seoul.co.kr/news/newsView.php?id=20261130010001",
+        "kind": "일반 뉴스",
+        "result": "버림(일반 뉴스)"
+      },
+      {
+        "source": "서울신문",
+        "title": "강남 호텔 ‘원정 성매매’ 명단 확산…지목된 日 AV 배우들 “말도 안돼” [이슈픽]",
+        "url": "https://www.seoul.co.kr/news/newsView.php?id=20261129500105",
+        "kind": "비극·범죄",
+        "result": "버림(국내)"
+      },
+      {
+        "source": "서울신문",
+        "title": "“미국이 한국 잃으면 중국 못 이겨”… 김흥규, 한미동맹 ‘윈윈’ 강조",
+        "url": "https://www.seoul.co.kr/news/newsView.php?id=20261129500097",
+        "kind": "일반 뉴스",
+        "result": "버림(일반 뉴스)"
+      },
+      {
+        "source": "서울신문",
+        "title": "장제스 증손자가 대만 국민당 대선주자로… 중국 “통일 흐름 못 막아”",
+        "url": "https://www.seoul.co.kr/news/newsView.php?id=20261129500075",
+        "kind": "일반 뉴스",
+        "result": "버림(일반 뉴스)"
+      },
+      {
+        "source": "서울신문",
+        "title": "“이란, 스타링크 무단 사용” 임원 잘라버린 머스크…미군에게도 분노한 이유 [밀리터리 노트]",
+        "url": "https://www.seoul.co.kr/news/newsView.php?id=20261129500057",
+        "kind": "일반 뉴스",
+        "result": "버림(일반 뉴스)"
+      },
+      {
+        "source": "서울신문",
+        "title": "극한 대결 벌이던 전북도 전·현직 지사 ‘화해의 손’ 잡았다",
+        "url": "https://www.seoul.co.kr/news/newsView.php?id=20261130500018",
+        "kind": "법·행정",
+        "result": "버림(국내)"
+      },
+      {
+        "source": "서울신문",
+        "title": "경북도, 도내 초등돌봄·교육 자원 한눈에…‘온라인 지도’ 공개",
+        "url": "https://www.seoul.co.kr/news/newsView.php?id=20261130500015",
+        "kind": "법·행정",
+        "result": "버림(국내)"
+      },
+      {
+        "source": "서울신문",
+        "title": "포항의료원 서관 증축…90병상·주차장 147면 확충",
+        "url": "https://www.seoul.co.kr/news/newsView.php?id=20261130500012",
+        "kind": "법·행정",
+        "result": "버림(국내)"
+      },
+      {
+        "source": "서울신문",
+        "title": "李 “김용범, 거래소 이사장 고사… 아예 자본시장 개혁 전권 맡겨”",
+        "url": "https://www.seoul.co.kr/news/newsView.php?id=20261130031006",
         "kind": "일반 뉴스",
         "result": "버림(일반 뉴스)"
       }
     ],
     "heats": [
       {
-        "size": 13,
+        "size": 18,
         "picks": [
           {
             "source": "Hindustan Times",
-            "title": "Suspect accused of swapping Meta glasses for fakes accidentally records footage of himself in Canada",
-            "url": "https://www.hindustantimes.com/trending/suspect-accused-of-swapping-meta-glasses-for-fakes-accidentally-records-footage-of-himself-in-canada-101795853837426.html",
+            "title": "31-year-old has 13 degrees from Harvard, Yale and Oxford, continues studies at Brown University",
+            "url": "https://www.hindustantimes.com/trending/31yearold-has-13-degrees-from-harvard-yale-and-oxford-continues-studies-at-brown-university-101795938658053.html",
+            "kind": "사람·도전",
+            "event": "education-record-harvard-yale-oxford-brown",
+            "reason": "한 사람이 하버드, 예일, 옥스퍼드 등 세계 최고 대학에서 13개의 학위를 취득했다는 사실은 매우 놀랍고 흥미로워서 점심시간에 읽기 좋다. 누가, 어디서 했는지도 명확하다.",
+            "result": "통과"
+          },
+          {
+            "source": "서울신문",
+            "title": "75세 전설의 포르노 배우, 시장 선거 출마…“더 섹시한 로마 만들겠다” [월드픽]",
+            "url": "https://www.seoul.co.kr/news/newsView.php?id=20261130500089",
+            "kind": "사람·도전",
+            "event": "italy-pornstar-runs-for-mayor",
+            "reason": "75세 전설적인 포르노 배우가 로마 시장 선거에 출마하며 독특한 공약을 내세운다는 내용이 신기하고 웃음을 자아낸다. 누가, 어디서, 무엇을 했는지 분명하다.",
+            "result": "통과"
+          },
+          {
+            "source": "서울신문",
+            "title": "“제발 남편 좀 죽여주세요” 아내 부탁에 수백명 우르르…‘사냥 작전’ 정체 [월드픽]",
+            "url": "https://www.seoul.co.kr/news/newsView.php?id=20261130500005",
+            "kind": "사람·도전",
+            "event": "china-gaming-husband-attack",
+            "reason": "중국에서 아내가 남편을 게임 속에서 공격해 달라고 요청해 수백 명이 참여한 사연은 신기하고 웃긴 이야기로 점심시간 읽기에 적합하다.",
+            "result": "통과"
+          },
+          {
+            "source": "Hindustan Times",
+            "title": "Australian man keeps rock for years hoping it's gold, later discovers it's a rare 4.6-billion-year-old meteorite",
+            "url": "https://www.hindustantimes.com/trending/australian-man-keeps-rock-for-years-hoping-its-gold-later-discovers-its-a-rare-4-6-billion-year-old-meteorite-101795957221768.html",
+            "kind": "발견·장소",
+            "event": "australian-meteorite-discovery",
+            "reason": "호주 남성이 오랫동안 금이라 믿고 간직한 돌이 46억 년 된 희귀 운석으로 밝혀진 이야기는 신기하고 흥미롭다. 누가, 어디서, 무엇을 했는지 명확하다.",
+            "result": "통과"
+          },
+          {
+            "source": "Hindustan Times",
+            "title": "Tourist locked out of hotel room without clothes, turns up at German police station wearing a shopping bag",
+            "url": "https://www.hindustantimes.com/trending/tourist-locked-out-of-hotel-room-without-clothes-turns-up-at-german-police-station-wearing-a-shopping-bag-101795937577348.html",
             "kind": "비극·범죄",
-            "event": "canada-meta-glasses-fake-recording",
-            "reason": "캐나다에서 메타 스마트 글라스를 가짜로 바꾼 용의자가 자신을 촬영하는 영상을 실수로 녹화한 사건은 실제로 일어난 일이며, 처음 들으면 '진짜?'라는 반응이 나올 만큼 신기하고 웃긴 이야기입니다. 누가, 어디서, 무엇을 했는지가 분명히 나와 있어 독자들이 점심시간에 가볍게 읽기 좋습니다.",
-            "result": "통과"
-          },
-          {
-            "source": "Daily Star",
-            "title": "Pitch invader riding electric scooter stops football match as stewards can't catch him",
-            "url": "https://www.dailystar.co.uk/sport/football/pitch-invader-riding-electric-scooter-37925325",
-            "kind": "사람·도전",
-            "event": "uk-football-pitch-invader-scooter",
-            "reason": "영국 축구 경기에서 전동 스쿠터를 타고 경기장에 난입한 팬이 스튜어드들이 잡지 못해 경기가 중단된 사건은 실제로 일어난 일이며, 웃기고 신기한 이야기로 직장인들이 동료에게 말해주기 좋습니다. 누가, 어디서, 무엇을 했는지가 명확합니다.",
+            "event": "germany-tourist-locked-out",
+            "reason": "독일에서 옷 없이 호텔 방에 갇힌 관광객이 쇼핑백을 입고 경찰서에 나타난 사건은 웃기고 신기한 이야기다.",
             "result": "통과"
           },
           {
             "source": "Hindustan Times",
-            "title": "Watch: Suspects crash stolen car into Florida boutique, steal designer handbags worth $330,000",
-            "url": "https://www.hindustantimes.com/trending/watch-suspects-crash-stolen-car-into-florida-boutique-steal-designer-handbags-worth-330000-101795841857822.html",
-            "kind": "비극·범죄",
-            "event": "florida-boutique-car-crash-theft",
-            "reason": "미국 플로리다에서 도난당한 차를 부수고 고가의 디자이너 핸드백을 훔친 사건은 실제 사건이며, 범죄 수법이 독특해 '진짜?'라는 반응을 유발할 수 있습니다. 누가, 어디서, 무엇을 했는지가 분명히 나와 있습니다.",
+            "title": "UK dog receives prestigious bravery medal for saving unconscious owner in freezing weather: ‘She really is my guardian angel’",
+            "url": "https://www.hindustantimes.com/trending/uk-dog-receives-prestigious-bravery-medal-for-saving-unconscious-owner-in-freezing-weather-she-really-is-my-guardian-angel-101795923287235.html",
+            "kind": "동물",
+            "event": "uk-dog-bravery-medal",
+            "reason": "영국에서 개가 주인을 구해 용감함 메달을 받은 이야기는 훈훈하고 남에게 이야기해주기 좋은 내용이다.",
             "result": "통과"
           },
           {
             "source": "Hindustan Times",
-            "title": "Man who survived 2004 tsunami with family returns to Indian temple after nearly 22 years to express gratitude",
-            "url": "https://www.hindustantimes.com/trending/man-who-survived-2004-tsunami-with-family-returns-to-indian-temple-after-nearly-22-years-to-express-gratitude-101795849404432.html",
+            "title": "Japan's Tomoka Nishiyama to become first woman to compete against men in top-level shogi",
+            "url": "https://www.hindustantimes.com/trending/japans-tomoka-nishiyama-to-become-first-woman-to-compete-against-men-in-top-level-shogi-101795928013238.html",
             "kind": "사람·도전",
-            "event": "india-tsunami-survivor-temple-visit",
-            "reason": "2004년 쓰나미를 가족과 함께 생존한 남성이 22년 만에 인도 사원을 찾아 감사의 뜻을 전한 이야기는 훈훈하고 감동적이며 실제 사건입니다. 누가, 어디서, 무엇을 했는지가 명확해 점심시간에 읽기 좋습니다.",
+            "event": "japan-tomoka-nishiyama-shogi",
+            "reason": "일본에서 여성 최초로 남성과 경쟁하는 장기 선수가 된다는 이야기는 신기하고 긍정적인 뉴스로 흥미롭다.",
             "result": "통과"
           },
           {
-            "source": "Hindustan Times",
-            "title": "Son of Indian migrants who arrived in Australia with just $8 appointed deputy chief judge",
-            "url": "https://www.hindustantimes.com/trending/son-of-indian-migrants-who-arrived-in-australia-with-just-8-appointed-deputy-chief-judge-101795872631322.html",
-            "kind": "사람·도전",
-            "event": "australia-indian-migrant-judge",
-            "reason": "호주에서 단 8달러를 가지고 이민 온 인도 출신 이민자의 아들이 부판사로 임명된 이야기는 훈훈하고 희망적인 실제 사건입니다. 누가, 어디서, 무엇을 했는지가 분명히 나와 있어 직장인 독자에게 적합합니다.",
-            "result": "통과"
-          },
-          {
-            "source": "Hindustan Times",
-            "title": "17-year-old AI startup founder reveals how LinkedIn helped him secure speaking opportunity at UN headquarters",
-            "url": "https://www.hindustantimes.com/trending/17yearold-ai-startup-founder-reveals-how-linkedin-helped-him-secure-speaking-opportunity-at-un-headquarters-101795917397860.html",
-            "kind": "사람·도전",
-            "event": "un-linkedin-ai-startup-founder",
-            "reason": "17세 AI 스타트업 창업자가 링크드인을 통해 UN 본부에서 연설 기회를 얻은 이야기는 신기하고 훈훈한 실제 사례입니다. 누가, 어디서, 무엇을 했는지가 명확해 점심시간에 읽기 좋습니다.",
+            "source": "서울신문",
+            "title": "무한리필 식당인데 “15번째 리필 거절당해” 女손님 분노…결국 사과문 올렸다 [월드픽]",
+            "url": "https://www.seoul.co.kr/news/newsView.php?id=20261129500096",
+            "kind": "음식·물건",
+            "event": "japan-unlimited-refill-controversy",
+            "reason": "일본 무한리필 식당에서 15번째 리필 거절 사건은 웃기고 흥미로운 사회적 논쟁을 불러일으킨 이야기로 점심시간 읽기에 적합하다.",
             "result": "통과"
           }
         ]
       },
       {
-        "size": 13,
+        "size": 18,
         "picks": [
           {
-            "source": "Hindustan Times",
-            "title": "Singaporean teen faints mid-flight, 2 off-duty doctors rush to his rescue and stay by his side even after landing",
-            "url": "https://www.hindustantimes.com/trending/singaporean-teen-faints-mid-flight-2-off-duty-doctors-rush-to-his-rescue-and-stay-by-his-side-even-after-landing-101795862780944.html",
-            "kind": "사람·도전",
-            "event": "singapore-flight-medical-rescue",
-            "reason": "실제로 비행 중 싱가포르 10대가 기절했고, 두 명의 비상근 의사가 도와주며 착륙 후에도 함께 있었다는 훈훈한 이야기로, 직장인들이 점심시간에 읽기 좋고 남에게도 이야기해주기 좋은 기사입니다.",
-            "result": "통과"
-          },
-          {
-            "source": "Hindustan Times",
-            "title": "Man finds large rusty bolt in vada during Bengaluru–Belagavi Vande Bharat trip, IRCTC says strict action taken",
-            "url": "https://www.hindustantimes.com/trending/man-finds-large-rusty-bolt-in-vada-during-bengaluru-belagavi-vande-bharat-trip-irctc-says-strict-action-taken-101795846012665.html",
+            "source": "Daily Star",
+            "title": "Family's funeral home horror as claims ‘stranger’ was laid in Gran’s open-coffin",
+            "url": "https://www.dailystar.co.uk/news/us-news/familys-funeral-home-horror-claims-37926177",
             "kind": "비극·범죄",
-            "event": "india-railway-food-safety",
-            "reason": "인도 벵갈루루-벨라가비 Vande Bharat 열차에서 음식에서 녹슨 큰 볼트를 발견한 사건으로, 실제 일어난 일이며 '진짜?'라는 반응을 유발할 수 있어 흥미롭습니다.",
+            "event": "funeral-home-body-mixup-uk-2023",
+            "reason": "실제로 일어난 충격적인 사건으로, 영국에서 장례식장에서 다른 사람 시신이 관에 놓여 화장된 일이 있어 매우 놀랍고 남에게 이야기하고 싶어지는 기사입니다.",
             "result": "통과"
           },
           {
-            "source": "Hindustan Times",
-            "title": "Mumbai women turn local train coach into pre-wedding celebration venue, Railways responds",
-            "url": "https://www.hindustantimes.com/trending/mumbai-women-turn-local-train-coach-into-pre-wedding-celebration-venue-railways-responds-101795879125078.html",
+            "source": "Daily Star",
+            "title": "'Puppygirl', 21, identifies as a Pomeranian, barks and does tricks for food",
+            "url": "https://www.dailystar.co.uk/news/weird-news/puppygirl-21-identifies-pomeranian-barks-37922182",
             "kind": "사람·도전",
-            "event": "india-train-prewedding-celebration",
-            "reason": "뭄바이 여성들이 현지 열차 객차를 결혼 전 축하 장소로 사용한 독특한 사건으로, 누가 어디서 무엇을 했는지가 명확하며 신기하고 이야기할 만한 내용입니다.",
+            "event": "puppygirl-pomeranian-identity-2023",
+            "reason": "21세 여성이 자신을 포메라니안 강아지로 정체화하며 짖고 묘기를 부리는 독특한 이야기로 신기하고 웃긴 내용이라 직장인 점심시간 가벼운 읽을거리로 적합합니다.",
             "result": "통과"
           },
           {
-            "source": "Hindustan Times",
-            "title": "180 years ago, Nikolai Gogol asked readers to help shape Dead Souls. Now AI has continued his unfinished novel",
-            "url": "https://www.hindustantimes.com/trending/180-years-ago-nikolai-gogol-asked-readers-to-help-shape-dead-souls-now-ai-has-continued-his-unfinished-novel-101795856928557.html",
-            "kind": "발견·장소",
-            "event": "russia-gogol-ai-novel",
-            "reason": "러시아 작가 고골이 180년 전에 독자들에게 소설 아이디어를 요청했고, 현대 AI가 이를 이어받아 미완성 소설을 완성했다는 신기한 이야기로, 문화적 흥미를 자극합니다.",
+            "source": "Daily Star",
+            "title": "Man spots iconic Pokemon card still in case from 15 years ago is gobsmacked by true price",
+            "url": "https://www.dailystar.co.uk/real-life/man-spots-iconic-pokemon-card-37926155",
+            "kind": "사람·도전",
+            "event": "pokemon-card-rediscovery-2023",
+            "reason": "15년 전 받은 포켓몬 카드가 엄청난 가치가 있다는 사실을 알게 된 이야기로 신기하고 흥미로운 내용입니다.",
             "result": "통과"
           },
           {
-            "source": "Hindustan Times",
-            "title": "Dubai court awards Dh750,000 to delivery driver left permanently disabled in Abu Dhabi crash",
-            "url": "https://www.hindustantimes.com/trending/dubai-court-awards-dh750-000-to-delivery-driver-left-permanently-disabled-in-abu-dhabi-crash-101795854188478.html",
-            "kind": "법·행정",
-            "event": "uae-delivery-driver-compensation",
-            "reason": "두바이 법원이 아부다비 교통사고로 영구 장애를 입은 배달 기사에게 보상금을 지급한 실제 사건으로, 누가 어디서 무엇을 했는지가 분명합니다.",
+            "source": "Daily Star",
+            "title": "'I found hidden room in parents' home after they died – I'll never forget what was inside'",
+            "url": "https://www.dailystar.co.uk/news/weird-news/i-found-hidden-room-parents-37926566",
+            "kind": "사람·도전",
+            "event": "hidden-room-discovery-2023",
+            "reason": "부모님 집에서 숨겨진 방을 발견한 이야기로 신기하고 호기심을 자극하는 기사입니다.",
             "result": "통과"
           },
           {
             "source": "Vice",
-            "title": "18 Years Ago, Russell Brand Took a Prank Call Way Too Far and Lost His Radio Show",
-            "url": "https://www.vice.com/en/article/18-years-ago-russell-brand-took-a-prank-call-way-too-far-and-lost-his-radio-show/",
-            "kind": "연예·운세",
-            "event": "uk-russell-brand-prank-call",
-            "reason": "영국 코미디언 러셀 브랜드가 18년 전 장난 전화로 라디오 쇼를 잃은 사건으로, 웃기고 신기한 이야기이며 누가 어디서 무엇을 했는지가 명확합니다.",
+            "title": "Woman Asks Online Gamers to Kill Her Husband’s Character So He’ll Finally Come to Bed",
+            "url": "https://www.vice.com/en/article/woman-asks-online-gamers-to-kill-her-husbands-character-so-hell-finally-come-to-bed/",
+            "kind": "사람·도전",
+            "event": "online-gamers-husband-character-kill-2023",
+            "reason": "아내가 남편을 재우기 위해 남편 게임 캐릭터를 온라인 게이머들에게 죽여달라고 부탁한 독특하고 웃긴 이야기입니다.",
+            "result": "통과"
+          },
+          {
+            "source": "Vice",
+            "title": "30 Years Ago, Someone Spiked the ‘Titanic’ Film Crew’s Lunch With PCP, and Nobody Knows Who Did It",
+            "url": "https://www.vice.com/en/article/30-years-ago-someone-spiked-the-titanic-film-crews-lunch-with-pcp-and-nobody-knows-who-did-it/",
+            "kind": "비극·범죄",
+            "event": "titanic-crew-lunch-spiked-1996",
+            "reason": "30년 전 타이타닉 영화 촬영 중 점심에 마약이 몰래 들어간 미스터리 사건으로 신기하고 흥미로운 이야기입니다.",
+            "result": "통과"
+          },
+          {
+            "source": "Hindustan Times",
+            "title": "Shirtless man spotted climbing window frame at Kuala Lumpur airport taken for psychiatric care",
+            "url": "https://www.hindustantimes.com/trending/shirtless-man-spotted-climbing-window-frame-at-kuala-lumpur-airport-taken-for-psychiatric-care-101795967979516.html",
+            "kind": "비극·범죄",
+            "event": "shirtless-man-kl-airport-2023",
+            "reason": "말레이시아 쿠알라룸푸르 공항에서 상의 탈의한 남성이 창문을 기어오르는 모습이 목격되어 정신과 치료를 받게 된 독특한 사건입니다.",
+            "result": "통과"
+          },
+          {
+            "source": "Hindustan Times",
+            "title": "Couple completes MrBeast's Lamborghini challenge after India accident, gets engaged in Italy",
+            "url": "https://www.hindustantimes.com/trending/couple-completes-mrbeasts-lamborghini-challenge-after-india-accident-gets-engaged-in-italy-101795943963342.html",
+            "kind": "사람·도전",
+            "event": "mrbeast-lamborghini-challenge-engagement-2023",
+            "reason": "인도에서 사고를 겪은 후 MrBeast의 람보르기니 챌린지를 완주하고 이탈리아에서 약혼한 커플의 훈훈한 이야기입니다.",
             "result": "통과"
           }
         ]
@@ -177,101 +302,131 @@
     "final": [
       {
         "source": "Daily Star",
-        "title": "Pitch invader riding electric scooter stops football match as stewards can't catch him",
-        "url": "https://www.dailystar.co.uk/sport/football/pitch-invader-riding-electric-scooter-37925325",
+        "title": "Man spots iconic Pokemon card still in case from 15 years ago is gobsmacked by true price",
+        "url": "https://www.dailystar.co.uk/real-life/man-spots-iconic-pokemon-card-37926155",
         "kind": "사람·도전",
-        "event": "uk-football-scooter-pitch-invader",
-        "reason": "실제로 경기 도중 전동 스쿠터를 타고 난입한 팬 때문에 경기가 중단된 사건은 매우 이색적이고 웃긴 이야기로, 직장인들이 점심시간에 가볍게 읽고 주변에 이야기하기 좋다. 누가, 어디서, 무엇을 했는지 명확히 나와 있다.",
+        "event": "pokemon-card-rediscovery",
+        "reason": "15년 전 친구에게 받은 포켓몬 카드가 실제로 매우 높은 가치를 지닌 것을 발견한 이야기로, '진짜?'라는 반응을 유발하며 직장인들이 점심시간에 가볍게 읽기 좋다.",
+        "result": "선정"
+      },
+      {
+        "source": "Vice",
+        "title": "Woman Asks Online Gamers to Kill Her Husband’s Character So He’ll Finally Come to Bed",
+        "url": "https://www.vice.com/en/article/woman-asks-online-gamers-to-kill-her-husbands-character-so-hell-finally-come-to-bed/",
+        "kind": "사람·도전",
+        "event": "chinese-wife-gaming",
+        "reason": "중국 여성의 독특한 방법으로 남편을 게임에서 공격해 잠자리에 들게 하려는 사연이 웃기고 신기해 남에게 이야기하기 좋다.",
         "result": "선정"
       },
       {
         "source": "Hindustan Times",
-        "title": "Singaporean teen faints mid-flight, 2 off-duty doctors rush to his rescue and stay by his side even after landing",
-        "url": "https://www.hindustantimes.com/trending/singaporean-teen-faints-mid-flight-2-off-duty-doctors-rush-to-his-rescue-and-stay-by-his-side-even-after-landing-101795862780944.html",
-        "kind": "사람·도전",
-        "event": "singapore-flight-medical-rescue",
-        "reason": "비행 중 쓰러진 싱가포르 10대 청소년을 두 명의 비상근 의사가 도와준 훈훈한 이야기로, 직장인들이 점심시간에 읽기 좋은 따뜻한 내용이다. 누가, 어디서, 무엇을 했는지 분명히 나온다.",
+        "title": "UK dog receives prestigious bravery medal for saving unconscious owner in freezing weather: ‘She really is my guardian angel’",
+        "url": "https://www.hindustantimes.com/trending/uk-dog-receives-prestigious-bravery-medal-for-saving-unconscious-owner-in-freezing-weather-she-really-is-my-guardian-angel-101795923287235.html",
+        "kind": "동물",
+        "event": "dog-bravery-medal",
+        "reason": "영국에서 개가 주인을 구한 용감한 행동으로 메달을 받은 훈훈한 이야기로, 직장인들이 점심시간에 읽기 좋은 감동적인 내용이다.",
         "result": "선정"
       },
       {
         "source": "Hindustan Times",
-        "title": "Son of Indian migrants who arrived in Australia with just $8 appointed deputy chief judge",
-        "url": "https://www.hindustantimes.com/trending/son-of-indian-migrants-who-arrived-in-australia-with-just-8-appointed-deputy-chief-judge-101795872631322.html",
-        "kind": "사람·도전",
-        "event": "australia-migrant-judge-appointment",
-        "reason": "가난한 이민자의 아들이 호주에서 부판사로 임명된 성공 스토리는 감동적이고 훈훈한 이야기로, 직장인들이 주변에 공유하기 좋다. 누가, 어디서, 무엇을 했는지 명확하다.",
+        "title": "Australian man keeps rock for years hoping it's gold, later discovers it's a rare 4.6-billion-year-old meteorite",
+        "url": "https://www.hindustantimes.com/trending/australian-man-keeps-rock-for-years-hoping-its-gold-later-discovers-its-a-rare-4-6-billion-year-old-meteorite-101795957221768.html",
+        "kind": "발견·장소",
+        "event": "meteorite-discovery",
+        "reason": "호주 남성이 오랫동안 금이라 믿고 간직한 돌이 46억 년 된 희귀 운석으로 밝혀진 놀라운 사건으로 신기하고 흥미롭다.",
         "result": "선정"
       },
       {
         "source": "Hindustan Times",
-        "title": "Man who survived 2004 tsunami with family returns to Indian temple after nearly 22 years to express gratitude",
-        "url": "https://www.hindustantimes.com/trending/man-who-survived-2004-tsunami-with-family-returns-to-indian-temple-after-nearly-22-years-to-express-gratitude-101795849404432.html",
-        "kind": "사람·도전",
-        "event": "india-tsunami-survivor-temple-visit",
-        "reason": "2004년 쓰나미 생존자가 22년 만에 감사의 뜻을 전하기 위해 인도 사원을 방문한 이야기는 신기하고 감동적이다. 누가, 어디서, 무엇을 했는지 분명히 나온다.",
-        "result": "매체 상한"
-      },
-      {
-        "source": "Hindustan Times",
-        "title": "Watch: Suspects crash stolen car into Florida boutique, steal designer handbags worth $330,000",
-        "url": "https://www.hindustantimes.com/trending/watch-suspects-crash-stolen-car-into-florida-boutique-steal-designer-handbags-worth-330000-101795841857822.html",
+        "title": "Tourist locked out of hotel room without clothes, turns up at German police station wearing a shopping bag",
+        "url": "https://www.hindustantimes.com/trending/tourist-locked-out-of-hotel-room-without-clothes-turns-up-at-german-police-station-wearing-a-shopping-bag-101795937577348.html",
         "kind": "비극·범죄",
-        "event": "florida-boutique-car-crash-theft",
-        "reason": "도둑들이 훔친 차를 고급 부티크에 들이받고 명품 가방을 훔친 사건은 실제로 일어난 충격적인 범죄 이야기로, '진짜?' 소리가 나올 만하다. 누가, 어디서, 무엇을 했는지 명확하다.",
+        "event": "tourist-locked-out",
+        "reason": "독일에서 옷 없이 호텔 방에 갇힌 관광객이 쇼핑백만 들고 경찰서에 나타난 황당하고 웃긴 사건이다.",
         "result": "매체 상한"
       },
       {
-        "source": "Hindustan Times",
-        "title": "Mumbai women turn local train coach into pre-wedding celebration venue, Railways responds",
-        "url": "https://www.hindustantimes.com/trending/mumbai-women-turn-local-train-coach-into-pre-wedding-celebration-venue-railways-responds-101795879125078.html",
+        "source": "Daily Star",
+        "title": "'Puppygirl', 21, identifies as a Pomeranian, barks and does tricks for food",
+        "url": "https://www.dailystar.co.uk/news/weird-news/puppygirl-21-identifies-pomeranian-barks-37922182",
         "kind": "사람·도전",
-        "event": "india-mumbai-train-wedding-celebration",
-        "reason": "뭄바이 여성들이 현지 열차 객차를 결혼 전 축하 장소로 사용한 독특한 사건으로, 웃기고 신기한 이야기다. 누가, 어디서, 무엇을 했는지 분명히 나온다.",
-        "result": "매체 상한"
+        "event": "puppygirl-pomeranian",
+        "reason": "21세 여성이 자신을 포메라니안 강아지로 정체화하며 짖고 묘기를 부리는 독특한 이야기로 신기하고 웃긴 소재다.",
+        "result": "선정"
       },
       {
         "source": "Hindustan Times",
-        "title": "Suspect accused of swapping Meta glasses for fakes accidentally records footage of himself in Canada",
-        "url": "https://www.hindustantimes.com/trending/suspect-accused-of-swapping-meta-glasses-for-fakes-accidentally-records-footage-of-himself-in-canada-101795853837426.html",
-        "kind": "비극·범죄",
-        "event": "canada-meta-glasses-scam",
-        "reason": "가짜 메타 안경을 바꾸려던 용의자가 자신을 촬영한 영상이 공개된 사건은 웃기고 신기한 이야기로, 누가, 어디서, 무엇을 했는지 분명하다.",
+        "title": "Couple completes MrBeast's Lamborghini challenge after India accident, gets engaged in Italy",
+        "url": "https://www.hindustantimes.com/trending/couple-completes-mrbeasts-lamborghini-challenge-after-india-accident-gets-engaged-in-italy-101795943963342.html",
+        "kind": "사람·도전",
+        "event": "mrbeast-lamborghini-challenge",
+        "reason": "인도에서 사고를 겪은 커플이 미스터비스트의 람보르기니 도전을 완수하고 이탈리아에서 약혼한 훈훈하고 흥미로운 이야기다.",
         "result": "매체 상한"
       },
       {
         "source": "Vice",
-        "title": "18 Years Ago, Russell Brand Took a Prank Call Way Too Far and Lost His Radio Show",
-        "url": "https://www.vice.com/en/article/18-years-ago-russell-brand-took-a-prank-call-way-too-far-and-lost-his-radio-show/",
-        "kind": "연예·운세",
-        "event": "russell-brand-prank-call-2008",
-        "reason": "러셀 브랜드가 2008년에 장난 전화를 하다가 라디오 쇼를 잃은 사건은 실제로 일어난 일이며, 처음 들으면 '진짜?'라는 반응이 나올 만큼 충격적이고 흥미롭다. 누가, 어디서, 무엇을 했는지 명확하게 나오고, 웃기면서도 논란이 된 이야기라 점심시간에 가볍게 읽기 좋다.",
-        "result": "선정"
+        "title": "30 Years Ago, Someone Spiked the ‘Titanic’ Film Crew’s Lunch With PCP, and Nobody Knows Who Did It",
+        "url": "https://www.vice.com/en/article/30-years-ago-someone-spiked-the-titanic-film-crews-lunch-with-pcp-and-nobody-knows-who-did-it/",
+        "kind": "비극·범죄",
+        "event": "titanic-crew-lunch-spike",
+        "reason": "30년 전 타이타닉 영화 촬영진의 점심이 누군가에 의해 마약에 오염된 미스터리한 사건으로 신기하고 흥미를 끈다.",
+        "result": "예비"
+      },
+      {
+        "source": "서울신문",
+        "title": "“제발 남편 좀 죽여주세요” 아내 부탁에 수백명 우르르…‘사냥 작전’ 정체 [월드픽]",
+        "url": "https://www.seoul.co.kr/news/newsView.php?id=20261130500005",
+        "kind": "사람·도전",
+        "event": "china-online-game-husband-attack",
+        "reason": "중국에서 아내가 남편을 게임 속에서 공격해 달라고 요청해 수백 명의 게이머가 실제로 게임 내에서 남편을 공격한 사건은 매우 신기하고 웃긴 이야기로, 국내 20~30대 직장인들이 점심시간에 가볍게 읽기에 적합하다. 누가, 어디서, 무엇을 했는지가 분명히 나와 있으며, 실제로 일어난 일이라 '진짜?'라는 반응을 유발할 수 있다.",
+        "result": "예비"
+      },
+      {
+        "source": "서울신문",
+        "title": "75세 전설의 포르노 배우, 시장 선거 출마…“더 섹시한 로마 만들겠다” [월드픽]",
+        "url": "https://www.seoul.co.kr/news/newsView.php?id=20261130500089",
+        "kind": "사람·도전",
+        "event": "italy-pornstar-mayor-candidate",
+        "reason": "이탈리아의 전설적인 포르노 배우가 75세 나이에 로마 시장 선거에 출마한다는 독특하고 놀라운 소식으로, 이색 공약까지 포함되어 있어 흥미롭고 남에게 이야기해주고 싶은 기사이다. 누가, 어디서, 무엇을 했는지가 명확히 드러나 있어 선정 기준에 부합한다.",
+        "result": "예비"
       }
     ],
     "final_out": [
       {
-        "source": "Hindustan Times",
-        "title": "180 years ago, Nikolai Gogol asked readers to help shape Dead Souls. Now AI has continued his unfinished novel",
-        "url": "https://www.hindustantimes.com/trending/180-years-ago-nikolai-gogol-asked-readers-to-help-shape-dead-souls-now-ai-has-continued-his-unfinished-novel-101795856928557.html",
-        "kind": "발견·장소"
+        "source": "Daily Star",
+        "title": "Family's funeral home horror as claims ‘stranger’ was laid in Gran’s open-coffin",
+        "url": "https://www.dailystar.co.uk/news/us-news/familys-funeral-home-horror-claims-37926177",
+        "kind": "비극·범죄"
       },
       {
         "source": "Hindustan Times",
-        "title": "Dubai court awards Dh750,000 to delivery driver left permanently disabled in Abu Dhabi crash",
-        "url": "https://www.hindustantimes.com/trending/dubai-court-awards-dh750-000-to-delivery-driver-left-permanently-disabled-in-abu-dhabi-crash-101795854188478.html",
-        "kind": "법·행정"
-      },
-      {
-        "source": "Hindustan Times",
-        "title": "17-year-old AI startup founder reveals how LinkedIn helped him secure speaking opportunity at UN headquarters",
-        "url": "https://www.hindustantimes.com/trending/17yearold-ai-startup-founder-reveals-how-linkedin-helped-him-secure-speaking-opportunity-at-un-headquarters-101795917397860.html",
+        "title": "31-year-old has 13 degrees from Harvard, Yale and Oxford, continues studies at Brown University",
+        "url": "https://www.hindustantimes.com/trending/31yearold-has-13-degrees-from-harvard-yale-and-oxford-continues-studies-at-brown-university-101795938658053.html",
         "kind": "사람·도전"
       },
       {
         "source": "Hindustan Times",
-        "title": "Man finds large rusty bolt in vada during Bengaluru–Belagavi Vande Bharat trip, IRCTC says strict action taken",
-        "url": "https://www.hindustantimes.com/trending/man-finds-large-rusty-bolt-in-vada-during-bengaluru-belagavi-vande-bharat-trip-irctc-says-strict-action-taken-101795846012665.html",
+        "title": "Japan's Tomoka Nishiyama to become first woman to compete against men in top-level shogi",
+        "url": "https://www.hindustantimes.com/trending/japans-tomoka-nishiyama-to-become-first-woman-to-compete-against-men-in-top-level-shogi-101795928013238.html",
+        "kind": "사람·도전"
+      },
+      {
+        "source": "Hindustan Times",
+        "title": "Shirtless man spotted climbing window frame at Kuala Lumpur airport taken for psychiatric care",
+        "url": "https://www.hindustantimes.com/trending/shirtless-man-spotted-climbing-window-frame-at-kuala-lumpur-airport-taken-for-psychiatric-care-101795967979516.html",
         "kind": "비극·범죄"
+      },
+      {
+        "source": "서울신문",
+        "title": "무한리필 식당인데 “15번째 리필 거절당해” 女손님 분노…결국 사과문 올렸다 [월드픽]",
+        "url": "https://www.seoul.co.kr/news/newsView.php?id=20261129500096",
+        "kind": "음식·물건"
+      },
+      {
+        "source": "Daily Star",
+        "title": "'I found hidden room in parents' home after they died – I'll never forget what was inside'",
+        "url": "https://www.dailystar.co.uk/news/weird-news/i-found-hidden-room-parents-37926566",
+        "kind": "사람·도전"
       }
     ]
   },
@@ -279,47 +434,58 @@
   "published": [
     {
       "source": "Daily Star",
-      "headline": "전동 스쿠터 탄 관중이 경기장 난입해 축구 경기 중단",
-      "url": "https://www.dailystar.co.uk/sport/football/pitch-invader-riding-electric-scooter-37925325",
-      "image": "https://i2-prod.dailystar.co.uk/article37925324.ece/ALTERNATES/s1200d/1_Poland.jpg",
-      "kind": "사람·도전",
-      "topic": "사건·사고",
-      "event": "uk-football-scooter-pitch-invader",
-      "reason": "실제로 경기 도중 전동 스쿠터를 타고 난입한 팬 때문에 경기가 중단된 사건은 매우 이색적이고 웃긴 이야기로, 직장인들이 점심시간에 가볍게 읽고 주변에 이야기하기 좋다. 누가, 어디서, 무엇을 했는지 명확히 나와 있다.",
-      "why": "전동 스쿠터의 빠른 속도 때문에 보안 요원들이 난입자를 잡지 못해 경기가 중단되었습니다."
-    },
-    {
-      "source": "Hindustan Times",
-      "headline": "싱가포르 10대 비행 중 실신, 두 명의 비상근 의사가 긴급 구조 및 도착 후까지 돌봐",
-      "url": "https://www.hindustantimes.com/trending/singaporean-teen-faints-mid-flight-2-off-duty-doctors-rush-to-his-rescue-and-stay-by-his-side-even-after-landing-101795862780944.html",
-      "image": "https://www.hindustantimes.com/ht-img/img/2026/11/28/1600x900/logo/W020261123602027026728_1795863172392_50Gi_1795863178033_5JeF_9f2e77b3-edcf-4b5e-9973-e44791ded908_f7Hk.jpg",
-      "kind": "사람·도전",
-      "topic": "사건·사고",
-      "event": "singapore-flight-medical-rescue",
-      "reason": "비행 중 쓰러진 싱가포르 10대 청소년을 두 명의 비상근 의사가 도와준 훈훈한 이야기로, 직장인들이 점심시간에 읽기 좋은 따뜻한 내용이다. 누가, 어디서, 무엇을 했는지 분명히 나온다.",
-      "why": "소년의 상태는 급성 위장염으로 인한 장 경련과 혈압 저하 때문이며, 두 의사는 학술회의 참석 후 귀국 중이었습니다."
-    },
-    {
-      "source": "Hindustan Times",
-      "headline": "호주 이민자 아들 칼 블레이크, 연방 법원 부수석 판사 임명",
-      "url": "https://www.hindustantimes.com/trending/son-of-indian-migrants-who-arrived-in-australia-with-just-8-appointed-deputy-chief-judge-101795872631322.html",
-      "image": "https://www.hindustantimes.com/ht-img/img/2026/11/28/1600x900/logo/bdfbfbccxcccxscccvdsv_1795873325992_u3uA_1795873329629_DyJQ_e9eaf660-fb3c-4720-b8eb-246a23fe9cd8_8GEh.jpg",
+      "headline": "15년 전 친구가 준 포켓몬 카드, 현재 가치에 놀란 남성",
+      "url": "https://www.dailystar.co.uk/real-life/man-spots-iconic-pokemon-card-37926155",
+      "image": "https://i2-prod.dailystar.co.uk/article37926153.ece/ALTERNATES/s1200d/0_The-success-of-Pokemon-cards-shows-no-signs-of-abating-a-playing-card-can-be-worth-hundreds-of-thousands-of-euros.jpg",
       "kind": "사람·도전",
       "topic": "사람",
-      "event": "australia-migrant-judge-appointment",
-      "reason": "가난한 이민자의 아들이 호주에서 부판사로 임명된 성공 스토리는 감동적이고 훈훈한 이야기로, 직장인들이 주변에 공유하기 좋다. 누가, 어디서, 무엇을 했는지 명확하다.",
-      "why": "칼 블레이크 판사의 임명은 이민자 출신으로서 역경을 극복하고 법조계에서 성공한 사례로, 호주 정부가 다양성과 포용을 강조하는 배경에서 이루어졌습니다."
+      "event": "pokemon-card-rediscovery",
+      "reason": "15년 전 친구에게 받은 포켓몬 카드가 실제로 매우 높은 가치를 지닌 것을 발견한 이야기로, '진짜?'라는 반응을 유발하며 직장인들이 점심시간에 가볍게 읽기 좋다.",
+      "why": "포켓몬 카드는 1996년 처음 출시된 이후 수집가들 사이에서 꾸준히 인기를 끌며, 특히 '리자몽' 카드가 높은 가치를 유지하고 있습니다."
     },
     {
       "source": "Vice",
-      "headline": "러셀 브랜드와 조나단 로스, 앤드루 색스에게 장난전화로 논란 일으켜",
-      "url": "https://www.vice.com/en/article/18-years-ago-russell-brand-took-a-prank-call-way-too-far-and-lost-his-radio-show/",
-      "image": "https://www.vice.com/wp-content/uploads/sites/2/2026/11/18-Years-Ago-Russell-Brand-Took-a-Prank-Call-Way-Too-Far-and-Lost-His-Radio-Show.jpg?w=2000",
-      "kind": "연예·운세",
-      "topic": "사건·사고",
-      "event": "russell-brand-prank-call-2008",
-      "reason": "러셀 브랜드가 2008년에 장난 전화를 하다가 라디오 쇼를 잃은 사건은 실제로 일어난 일이며, 처음 들으면 '진짜?'라는 반응이 나올 만큼 충격적이고 흥미롭다. 누가, 어디서, 무엇을 했는지 명확하게 나오고, 웃기면서도 논란이 된 이야기라 점심시간에 가볍게 읽기 좋다.",
-      "why": "BBC는 공공의 도덕성과 방송 윤리를 이유로 18,000건 이상의 민원이 접수된 후 두 진행자의 방송을 중단했습니다."
+      "headline": "중국 여성, 남편 게임 캐릭터 공격 요청으로 남편의 게임 중독 고치다",
+      "url": "https://www.vice.com/en/article/woman-asks-online-gamers-to-kill-her-husbands-character-so-hell-finally-come-to-bed/",
+      "image": "https://www.vice.com/wp-content/uploads/sites/2/2026/11/Woman-Asks-Online-Gamers-to-Kill-Her-Husbands-Character-So-Hell-Finally-Come-to-Bed.jpg?w=2000",
+      "kind": "사람·도전",
+      "topic": "사람",
+      "event": "chinese-wife-gaming",
+      "reason": "중국 여성의 독특한 방법으로 남편을 게임에서 공격해 잠자리에 들게 하려는 사연이 웃기고 신기해 남에게 이야기하기 좋다.",
+      "why": "남편이 새벽 3~4시까지 게임을 하며 수면 부족에 빠지자 아내가 건강과 부부 생활을 위해 게임 캐릭터 공격을 요청하는 방법을 택했습니다."
+    },
+    {
+      "source": "Hindustan Times",
+      "headline": "영국 버밍엄 개 홀리, 주인 구한 용기 인정받아 PDSA 금메달 수상",
+      "url": "https://www.hindustantimes.com/trending/uk-dog-receives-prestigious-bravery-medal-for-saving-unconscious-owner-in-freezing-weather-she-really-is-my-guardian-angel-101795923287235.html",
+      "image": "https://www.hindustantimes.com/ht-img/img/2026/11/29/1600x900/logo/bdfbfbccxcccxscccvdsvcc_1795923738487_cx4D_1795923744304_rYRd_12a50a12-87a6-4a3a-a4b5-3f605642b426_HzjQ.jpg",
+      "kind": "동물",
+      "topic": "동물",
+      "event": "dog-bravery-medal",
+      "reason": "영국에서 개가 주인을 구한 용감한 행동으로 메달을 받은 훈훈한 이야기로, 직장인들이 점심시간에 읽기 좋은 감동적인 내용이다.",
+      "why": "PDSA 금메달은 민간 환경에서 뛰어난 용기와 생명 구호 행동을 보인 동물에게 수여되며, 지금까지 32마리의 동물이 이 상을 받았습니다."
+    },
+    {
+      "source": "Hindustan Times",
+      "headline": "호주 남성, 금이라 믿고 수년간 보관한 바위가 46억 년 된 희귀 운석으로 밝혀져",
+      "url": "https://www.hindustantimes.com/trending/australian-man-keeps-rock-for-years-hoping-its-gold-later-discovers-its-a-rare-4-6-billion-year-old-meteorite-101795957221768.html",
+      "image": "https://www.hindustantimes.com/ht-img/img/2026/11/29/1600x900/logo/meteorite__1795957965365_Ks6d_1795957969853_LsJH_6f045222-e478-4c8f-8c9e-f6bff8186ecb_EAtg.jpg",
+      "kind": "발견·장소",
+      "topic": "발견·장소",
+      "event": "meteorite-discovery",
+      "reason": "호주 남성이 오랫동안 금이라 믿고 간직한 돌이 46억 년 된 희귀 운석으로 밝혀진 놀라운 사건으로 신기하고 흥미롭다.",
+      "why": "멜버른 박물관의 지질학자 데르모트 헨리는 운석이 대기권을 통과하며 표면이 녹아 형성된 독특한 형태를 가지고 있어 이를 통해 우주에서 온 것임을 알 수 있다고 설명했습니다."
+    },
+    {
+      "source": "Daily Star",
+      "headline": "21세 여성 '퍼피걸' 밀크 러브, 포메라니안으로 정체성 표현하며 크리스마스 선물로 새 케이지 희망",
+      "url": "https://www.dailystar.co.uk/news/weird-news/puppygirl-21-identifies-pomeranian-barks-37922182",
+      "image": "https://i2-prod.dailystar.co.uk/article37922565.ece/ALTERNATES/s1200d/2_I-identify-as-a-dog-and-Ive-had-fangs-professionally-fitted-all-I-want-for-Christmas-is-a-new-ca.jpg",
+      "kind": "사람·도전",
+      "topic": "사람",
+      "event": "puppygirl-pomeranian",
+      "reason": "21세 여성이 자신을 포메라니안 강아지로 정체화하며 짖고 묘기를 부리는 독특한 이야기로 신기하고 웃긴 소재다.",
+      "why": "일본어 '케모노미미'에서 유래한 동물 귀와 꼬리를 착용하는 문화가 밀크가 자신의 정체성을 표현하는 데 중요한 역할을 했기 때문입니다."
     }
   ]
 }

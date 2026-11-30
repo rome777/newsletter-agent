@@ -1,40 +1,5 @@
 [
  {
-  "date": "2026-11-15",
-  "source": "Good News Network",
-  "title": "Couple with Autism and ADHD Find Passion Cleaning Filthy Street Signs",
-  "url": "https://www.goodnewsnetwork.org/couple-with-autism-and-adhd-find-passion-cleaning-filthy-street-signs/",
-  "event": "usa-couple-cleaning-street-signs"
- },
- {
-  "date": "2026-11-15",
-  "source": "Vice",
-  "title": "Man Dies After Biting Into a Bomb Disguised as a Sweet Treat",
-  "url": "https://www.vice.com/en/article/man-dies-after-biting-into-a-bomb-disguised-as-a-sweet-treat/",
-  "event": "india-bomb-sweet-death"
- },
- {
-  "date": "2026-11-15",
-  "source": "Hindustan Times",
-  "title": "19-year-old worker mauled to death by tiger during TikTok shoot in Pakistan, influencer arrested",
-  "url": "https://www.hindustantimes.com/trending/19yearold-worker-mauled-to-death-by-tiger-during-tiktok-shoot-in-pakistan-influencer-arrested-101794627045662.html",
-  "event": "pakistan-tiger-attack-tiktok"
- },
- {
-  "date": "2026-11-15",
-  "source": "Good News Network",
-  "title": "Heroic Bravery of Woman who Hid Troops from Nazis in WWII Revealed in Diaries 40 Years After her Death",
-  "url": "https://www.goodnewsnetwork.org/heroic-bravery-of-woman-who-hid-troops-from-nazis-in-wwii/",
-  "event": "uk-wwii-heroine-diaries"
- },
- {
-  "date": "2026-11-15",
-  "source": "Vice",
-  "title": "Stranded Airline Passengers Get Surprise Concerts From Two 2000s Rock Frontmen Amid Flight Shutdown",
-  "url": "https://www.vice.com/en/article/stranded-airline-passengers-get-surprise-concerts-from-two-2000s-rock-frontmen-amid-flight-shutdown/",
-  "event": "usa-rock-concert-airport"
- },
- {
   "date": "2026-11-16",
   "source": "Hindustan Times",
   "title": "Rare Siberian bird travels thousands of miles to England, only to be killed by pet cat",
@@ -516,5 +481,40 @@
   "title": "18 Years Ago, Russell Brand Took a Prank Call Way Too Far and Lost His Radio Show",
   "url": "https://www.vice.com/en/article/18-years-ago-russell-brand-took-a-prank-call-way-too-far-and-lost-his-radio-show/",
   "event": "russell-brand-prank-call-2008"
+ },
+ {
+  "date": "2026-11-30",
+  "source": "Daily Star",
+  "title": "Man spots iconic Pokemon card still in case from 15 years ago is gobsmacked by true price",
+  "url": "https://www.dailystar.co.uk/real-life/man-spots-iconic-pokemon-card-37926155",
+  "event": "pokemon-card-rediscovery"
+ },
+ {
+  "date": "2026-11-30",
+  "source": "Vice",
+  "title": "Woman Asks Online Gamers to Kill Her Husband’s Character So He’ll Finally Come to Bed",
+  "url": "https://www.vice.com/en/article/woman-asks-online-gamers-to-kill-her-husbands-character-so-hell-finally-come-to-bed/",
+  "event": "chinese-wife-gaming"
+ },
+ {
+  "date": "2026-11-30",
+  "source": "Hindustan Times",
+  "title": "UK dog receives prestigious bravery medal for saving unconscious owner in freezing weather: ‘She really is my guardian angel’",
+  "url": "https://www.hindustantimes.com/trending/uk-dog-receives-prestigious-bravery-medal-for-saving-unconscious-owner-in-freezing-weather-she-really-is-my-guardian-angel-101795923287235.html",
+  "event": "dog-bravery-medal"
+ },
+ {
+  "date": "2026-11-30",
+  "source": "Hindustan Times",
+  "title": "Australian man keeps rock for years hoping it's gold, later discovers it's a rare 4.6-billion-year-old meteorite",
+  "url": "https://www.hindustantimes.com/trending/australian-man-keeps-rock-for-years-hoping-its-gold-later-discovers-its-a-rare-4-6-billion-year-old-meteorite-101795957221768.html",
+  "event": "meteorite-discovery"
+ },
+ {
+  "date": "2026-11-30",
+  "source": "Daily Star",
+  "title": "'Puppygirl', 21, identifies as a Pomeranian, barks and does tricks for food",
+  "url": "https://www.dailystar.co.uk/news/weird-news/puppygirl-21-identifies-pomeranian-barks-37922182",
+  "event": "puppygirl-pomeranian"
  }
 ]

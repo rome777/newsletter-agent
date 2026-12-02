@@ -1,331 +1,381 @@
 {
-  "at": "2026-12-01T19:12:51",
+  "at": "2026-12-03T02:03:50",
   "sent": "sent",
   "log": [
-    "① 수집   24시간 time window · 68건 · 소스 7곳 · 응답 없음 ['Indian Express'] · 0건 ['Metro']",
-    "② 선별   68 → 홍보 제외 68 → 라벨 제외 42 → 예선 2조 12 → 5건 + 예비 1",
-    "   선정 [Daily Star] Man flew to Europe for day, visited seven Christma — 실제로 일어난 일이며, 하루 동안 유럽 여러 크리스마스 마켓을 방문하고 120파운드 이하로 여행을 마친 이야기는 신기하고 흥미로워 점심시간 가볍게 읽기 좋다. 누가, 어디서, 무엇을 했는지 분명히 나온다.",
-    "   선정 [Good News Network] London Cabbies Volunteer to Take Sick Children on  — 런던 택시 기사들이 자발적으로 병든 아이들을 크리스마스 라이트 투어에 데려간 훈훈한 이야기로, 국내 20~30대 직장인들이 남에게 이야기해주고 싶을 만큼 따뜻하다. 누가, 어디서, 무엇을 했는지 명확하다.",
-    "   선정 [Hindustan Times] US man searching for lost ring with metal detector — 미국 남성이 잃어버린 반지를 찾다가 폭발물로 추정되는 위험한 물건을 발견한 사건은 놀랍고 오싹한 이야기로 흥미롭다. 누가, 어디서, 무엇을 했는지 분명히 나온다.",
-    "   선정 [Hindustan Times] Hippo kills Russian tourist at South African lodge — 남아프리카에서 하마가 러시아 관광객을 공격해 사망한 사건은 충격적이고 진짜인지 의심스러운 이야기로, 누가, 어디서, 무엇을 했는지 명확하다.",
-    "   선정 [Daily Star] Woman died with illness third of people miss after — 실제로 일어난 일인데 처음 들으면 '진짜?' 소리가 나오는 충격적인 사건입니다. 누가, 어디서, 무엇을 했는지 분명히 나와 있고, 의료진의 무책임함과 안타까운 결과가 독자들에게 강한 인상을 줄 수 있습니다.",
-    "   예비 [서울신문] 썩어가던 농산물 ‘연 16억’ 매출로…농촌 마을 바꾼 30대 여성의 ‘기적’ [월드픽] — 중국의 30대 여성이 도시에서 고향 농촌으로 돌아가 썩어가던 농산물을 연 16억 원 매출로 바꾸어 농촌 마을을 변화시킨 실제 이야기로, 처음 들으면 '진짜?' 소리가 나올 만큼 신기하고 훈훈한 내용이다. 누가, 어디서, 무엇을 했는지가 분명히 나와 있어 독자들이 점심시간에 가볍게 읽기 좋다.",
-    "④ 검수   6 → 5건",
+    "① 수집   24시간 time window · 65건 · 소스 7곳 · 응답 없음 ['Indian Express']",
+    "② 선별   65 → 홍보 제외 63 → 라벨 제외 37 → 예선 2조 16 → 5건 + 예비 3 · 최근 발행 1",
+    "   선정 [서울신문] 불 붙은 풍등, 얼굴에 그대로 ‘퍽’…‘인생샷 명소’ 태국 축제서 관광객 봉변 [월드픽] — 태국 유명 축제에서 실제로 불붙은 풍등에 관광객이 얼굴을 맞는 사고가 발생해 처음 들으면 놀랍고, 현장 상황과 인물이 분명히 나와 있어 흥미롭다.",
+    "   선정 [Hindustan Times] 'Love the peace': Man takes 30% pay cut, returns t — 인도에서 한 남성이 30% 임금 삭감을 감수하고 고향으로 돌아가 재택근무를 시작한 이야기로, 훈훈하고 남에게 소개하기 좋은 내용이다.",
+    "   선정 [Good News Network] Hundreds Turn Out to Honor Army Veteran Who Died W — 영국에서 친척 없이 사망한 군인이 수백 명의 낯선 이들과 동료 군인들에 의해 따뜻하게 추모된 이야기로, 훈훈하고 감동적이다.",
+    "   선정 [Daily Star] Darts legend who lives in arrow-shaped mansion put — 영국의 다트 전설이 절단한 발가락을 경매에 내놓은 독특한 사건으로, 웃기고 신기하며 누가 무엇을 했는지가 분명하다.",
+    "   선정 [Daily Star] Xerox issues 'do not use' QR code warning as UK us — 영국에서 Xerox 프린터 QR코드가 중국 성인 사이트로 연결되는 문제가 발생해 긴급 경고가 나온 사건으로, 실제 일어난 일이며 누가 어디서 무엇을 했는지가 명확하다.",
+    "   예비 [Hindustan Times] From ‘Game of Thrones’ to real life: De-extinction — 실제로 멸종된 종을 부활시키는 일이 현실에서 일어났다는 점이 매우 놀랍고 흥미롭습니다. 'Game of Thrones' 팬이라면 특히 관심을 가질 만하며, 누가 어떤 종을 부활시켰는지 명확히 나와 있어 이야기거리로 좋습니다.",
+    "   예비 [Metro] 2,000-year-old statue of mystery woman unearthed i — 2000년 된 미스터리한 여성 조각상이 완벽한 상태로 발견되었다는 점이 신기하고 역사적 가치가 높아 흥미롭습니다. 발굴 장소와 발견 사실이 명확히 나와 있어 독자들이 가볍게 읽기 좋습니다.",
+    "   예비 [Good News Network] 50,000 Newly Planted Cypress Trees Will Help Bring — 텍사스 강의 대규모 재조림 프로젝트는 실제로 일어난 일이며, 환경 회복과 지역사회에 긍정적인 영향을 주는 훈훈한 이야기입니다. 누가, 어디서, 무엇을 했는지 명확히 나오고, 직장인들이 점심시간에 읽기 좋은 가벼운 내용입니다.",
+    "④ 검수   8 → 5건",
     "⑤ 발행   5건 · sent"
   ],
   "selection": {
-    "candidates": 68,
+    "candidates": 65,
     "already_sent": [],
-    "promo": [],
+    "promo": [
+      {
+        "source": "서울신문",
+        "title": "“막히기 전 3개월치 더”…日 정부 경고에도 도쿄 ‘마운자로 세트 할인’ 버젓",
+        "url": "https://www.seoul.co.kr/news/newsView.php?id=20261202500151",
+        "kind": null
+      },
+      {
+        "source": "서울신문",
+        "title": "“외국인은 벌금 할인” 30만원 뜯긴 韓 유튜버…“부패 경찰” 페루 발칵 [월드픽]",
+        "url": "https://www.seoul.co.kr/news/newsView.php?id=20261202500092",
+        "kind": null
+      }
+    ],
     "labels": {
+      "음식·물건": 3,
+      "비극·범죄": 12,
       "사람·도전": 14,
-      "비극·범죄": 13,
-      "일반 뉴스": 19,
-      "법·행정": 6,
-      "발견·장소": 3,
-      "연예·운세": 11,
-      "동물": 1,
-      "음식·물건": 1
+      "발견·장소": 4,
+      "일반 뉴스": 20,
+      "연예·운세": 8,
+      "법·행정": 2
     },
     "label_dropped": [
       {
-        "source": "Daily Star",
-        "title": "Britain 'must become space superpower' to 'compete with Russia' as war fears grow",
-        "url": "https://www.dailystar.co.uk/news/latest-news/britain-must-become-space-superpower-37929265",
+        "source": "Hindustan Times",
+        "title": "Nithin Kamath flags AI impact on fresher hiring, says companies are getting more done with fewer people",
+        "url": "https://www.hindustantimes.com/trending/nithin-kamath-flags-ai-impact-on-fresher-hiring-says-companies-are-getting-more-done-with-fewer-people-101796225960138.html",
         "kind": "일반 뉴스",
         "result": "버림(일반 뉴스)"
       },
       {
         "source": "Hindustan Times",
-        "title": "Indian founder's US traffic photo at 6:30 am sparks debate on different work cultures",
-        "url": "https://www.hindustantimes.com/trending/indian-founders-us-traffic-photo-at-6-30-am-sparks-debate-on-different-work-cultures-101796103220816.html",
+        "title": "Anand Mahindra pays tribute to Warren Buffett, says 'his wisdom went well beyond the world of investing'",
+        "url": "https://www.hindustantimes.com/trending/anand-mahindra-pays-tribute-to-warren-buffett-says-his-wisdom-went-well-beyond-the-world-of-investing-101796220814454.html",
         "kind": "일반 뉴스",
         "result": "버림(일반 뉴스)"
       },
       {
         "source": "Hindustan Times",
-        "title": "Ex-ISRO scientist, crypto firm founder raise  ₹700 crore for Bengaluru startup to build SpaceX-style reusable rockets",
-        "url": "https://www.hindustantimes.com/trending/exisro-scientist-crypto-firm-founder-raise-700-crore-for-bengaluru-startup-to-build-spacex-style-reusable-rockets-101796100835020.html",
+        "title": "Kerala founder compares Indian vs German work cultures, says 'you can't get 5 pm log-off without 9-to-5 discipline'",
+        "url": "https://www.hindustantimes.com/trending/kerala-founder-compares-indian-vs-german-work-cultures-says-you-cant-get-5-pm-log-off-without-9-to-5-discipline-101796206562247.html",
         "kind": "일반 뉴스",
         "result": "버림(일반 뉴스)"
       },
       {
         "source": "Hindustan Times",
-        "title": "Brazilian prince stripped of succession rights for marrying Italian aristocrat",
-        "url": "https://www.hindustantimes.com/trending/brazilian-prince-stripped-of-succession-rights-for-marrying-italian-aristocrat-101796091834640.html",
+        "title": "Amazon cuts white-collar jobs across company after 16,000 layoffs earlier this year",
+        "url": "https://www.hindustantimes.com/trending/amazon-cuts-white-collar-jobs-across-company-after-16-000-layoffs-earlier-this-year-101796194167022.html",
         "kind": "일반 뉴스",
         "result": "버림(일반 뉴스)"
       },
       {
         "source": "Hindustan Times",
-        "title": "Kiran Mazumdar-Shaw reacts to Vande Bharat in snow: ‘Spectacular winter wonderland’",
-        "url": "https://www.hindustantimes.com/trending/kiran-mazumdar-shaw-reacts-to-vande-bharat-in-snow-spectacular-winter-wonderland-101796089892989.html",
+        "title": "Pantone picks blue-green shade ‘Aqua Splash’ as Colour of the Year 2027",
+        "url": "https://www.hindustantimes.com/trending/pantone-picks-blue-green-shade-aqua-splash-as-colour-of-the-year-2027-101796191001287.html",
         "kind": "일반 뉴스",
         "result": "버림(일반 뉴스)"
       },
       {
         "source": "Hindustan Times",
-        "title": "‘Slopaganda’ becomes Oxford Word of the Year 2026: Meaning, 1920s roots and AI link",
-        "url": "https://www.hindustantimes.com/trending/slopaganda-becomes-oxford-word-of-the-year-2026-meaning-1920s-roots-and-ai-link-101796087147961.html",
+        "title": "Barack Obama remembers Warren Buffett’s grounded legacy: ‘He didn’t wear fancy suits or drive fancy cars’",
+        "url": "https://www.hindustantimes.com/trending/barack-obama-remembers-warren-buffett-s-grounded-legacy-he-didn-t-wear-fancy-suits-or-drive-fancy-cars-101796187717383.html",
         "kind": "일반 뉴스",
         "result": "버림(일반 뉴스)"
       },
       {
         "source": "Hindustan Times",
-        "title": "WhatsApp head Kunal Shah urges iPhone users on older iOS to update now: 'Important security alert'",
-        "url": "https://www.hindustantimes.com/trending/whatsapp-head-kunal-shah-urges-iphone-users-on-older-ios-to-update-now-important-security-alert-101796059521741.html",
+        "title": "‘Never shared publicly’: Airbnb CEO shares email he wrote to his team after meeting Warren Buffett in 2014",
+        "url": "https://www.hindustantimes.com/trending/never-shared-publicly-airbnb-ceo-shares-email-he-wrote-to-his-team-after-meeting-warren-buffett-in-2014-101796183300852.html",
         "kind": "일반 뉴스",
         "result": "버림(일반 뉴스)"
       },
       {
         "source": "Hindustan Times",
-        "title": "Vande Bharat passenger calls out family over their lack of civic sense: 'Large, loud and obnoxious'",
-        "url": "https://www.hindustantimes.com/trending/vande-bharat-passenger-calls-out-family-over-their-lack-of-civic-sense-large-loud-and-obnoxious-101796056529240.html",
+        "title": "Warren Buffett’s only trip to India was in 2011. He had joked about returning in 2030",
+        "url": "https://www.hindustantimes.com/trending/warren-buffett-s-only-trip-to-india-was-in-2011-he-had-joked-about-returning-in-2030-101796177378280.html",
         "kind": "일반 뉴스",
         "result": "버림(일반 뉴스)"
       },
       {
         "source": "Hindustan Times",
-        "title": "US CEO faces backlash for taking first-class upgrade while wife, children sit in economy",
-        "url": "https://www.hindustantimes.com/trending/us/us-ceo-faces-backlash-for-taking-first-class-upgrade-while-wife-children-sit-in-economy-101796051862615.html",
+        "title": "Sundar Pichai remembers Warren Buffett: ‘Extraordinary legacy that shaped modern business’",
+        "url": "https://www.hindustantimes.com/trending/sundar-pichai-remembers-warren-buffett-extraordinary-legacy-that-shaped-modern-business-101796175214036.html",
         "kind": "일반 뉴스",
         "result": "버림(일반 뉴스)"
       },
       {
         "source": "Hindustan Times",
-        "title": "Kiran Mazumdar-Shaw says AI could make Bengaluru the birthplace of the world’s next tech giants",
-        "url": "https://www.hindustantimes.com/trending/kiran-mazumdar-shaw-says-ai-could-make-bengaluru-the-birthplace-of-the-world-s-next-tech-giants-101796042032054.html",
+        "title": "Saying goodbye to Warren Buffett at 96: Satya Nadella, Tim Cook, Aravind Srinivas remember the ‘Oracle of Omaha’",
+        "url": "https://www.hindustantimes.com/trending/saying-goodbye-to-warren-buffett-at-96-satya-nadella-tim-cook-aravind-srinivas-remember-the-oracle-of-omaha-101796173269125.html",
         "kind": "일반 뉴스",
         "result": "버림(일반 뉴스)"
       },
       {
-        "source": "Hindustan Times",
-        "title": "Woman claims IndiGo closed boarding gate early on Hyderabad-Mangaluru flight, airline responds",
-        "url": "https://www.hindustantimes.com/trending/woman-claims-indigo-closed-boarding-gate-early-on-hyderabad-mangaluru-flight-airline-responds-101796032617477.html",
+        "source": "Vice",
+        "title": "Please Stop Doing This on Slack (Unless You Want Your Coworkers to Hate You)",
+        "url": "https://www.vice.com/en/article/please-stop-doing-this-on-slack-unless-you-want-your-coworkers-to-hate-you/",
+        "kind": "일반 뉴스",
+        "result": "버림(일반 뉴스)"
+      },
+      {
+        "source": "Good News Network",
+        "title": "Charities Set to Receive Billions as Warren Buffett (‘the People’s Billionaire’) Makes Good on Promise",
+        "url": "https://www.goodnewsnetwork.org/warren-buffett-philanthropy/",
         "kind": "일반 뉴스",
         "result": "버림(일반 뉴스)"
       },
       {
         "source": "서울신문",
-        "title": "AI가 만든 저질 선전물 ‘슬로파간다’… 옥스퍼드 올해의 단어 선정",
-        "url": "https://www.seoul.co.kr/news/newsView.php?id=20261202014001",
+        "title": "강경 이민 정책에… 美 인구 건국 이후 첫 감소 전망",
+        "url": "https://www.seoul.co.kr/news/newsView.php?id=20261203014008",
         "kind": "일반 뉴스",
         "result": "버림(일반 뉴스)"
       },
       {
         "source": "서울신문",
-        "title": "[속보] 김정은·시진핑, 베이징서 정상회담…환영만찬도 예정",
-        "url": "https://www.seoul.co.kr/news/newsView.php?id=20261201500297",
+        "title": "포드, 100년 만에 독일 떠난다",
+        "url": "https://www.seoul.co.kr/news/newsView.php?id=20261203014006",
         "kind": "일반 뉴스",
         "result": "버림(일반 뉴스)"
       },
       {
         "source": "서울신문",
-        "title": "중국 코앞 4km ‘대만의 최전선’…中 해경선, 2년간 89번이나 넘나들었다 [밀리터리노트]",
-        "url": "https://www.seoul.co.kr/news/newsView.php?id=20261201500283",
+        "title": "프랑스 “메이드 인 유럽에 한일이 웬 말이냐”",
+        "url": "https://www.seoul.co.kr/news/newsView.php?id=20261203014005",
         "kind": "일반 뉴스",
         "result": "버림(일반 뉴스)"
       },
       {
         "source": "서울신문",
-        "title": "김정은, 44년만의 국빈방문… 리설주 동반 베이징 도착",
-        "url": "https://www.seoul.co.kr/news/newsView.php?id=20261201500254",
+        "title": "“막히기 전 더 타가자”… 日단속 예고에 ‘스시자로’ 막차 행렬",
+        "url": "https://www.seoul.co.kr/news/newsView.php?id=20261203010004",
         "kind": "일반 뉴스",
         "result": "버림(일반 뉴스)"
       },
       {
         "source": "서울신문",
-        "title": "‘혈맹’ 북러 견제 나선 시진핑…대북 제재 근간 흔들리나",
-        "url": "https://www.seoul.co.kr/news/newsView.php?id=20261201500218",
-        "kind": "일반 뉴스",
-        "result": "버림(일반 뉴스)"
-      },
-      {
-        "source": "서울신문",
-        "title": "“韓아이돌 리센느도 다칠 뻔”…‘이런 게 유행이라고?’ 망신살 뻗친 일본 상황 [이슈픽]",
-        "url": "https://www.seoul.co.kr/news/newsView.php?id=20261201500015",
-        "kind": "일반 뉴스",
-        "result": "버림(일반 뉴스)"
-      },
-      {
-        "source": "서울신문",
-        "title": "충남도의회, ‘수도권 생활폐기물 직매립 금지’ 대응 조례 제정 나서",
-        "url": "https://www.seoul.co.kr/news/newsView.php?id=20261201500233",
+        "title": "전북도, 새만금신공항 기본계획 취소소송 항소심 상고 의견 전달",
+        "url": "https://www.seoul.co.kr/news/newsView.php?id=20261202500277",
         "kind": "법·행정",
         "result": "버림(국내)"
       },
       {
         "source": "서울신문",
-        "title": "법무법인 광장, 카카오 등 시세조종 사건 무죄 이끌어내",
-        "url": "https://www.seoul.co.kr/news/newsView.php?id=20261201500225",
-        "kind": "법·행정",
-        "result": "버림(국내)"
-      },
-      {
-        "source": "서울신문",
-        "title": "미국 장학생들, 호서대서 첫 준비",
-        "url": "https://www.seoul.co.kr/news/newsView.php?id=20261201500223",
-        "kind": "일반 뉴스",
-        "result": "버림(일반 뉴스)"
-      },
-      {
-        "source": "서울신문",
-        "title": "화성푸드통합지원센터, 중소벤처기업인증원 ‘인권경영’ 인증 최초 획득",
-        "url": "https://www.seoul.co.kr/news/newsView.php?id=20261201500219",
-        "kind": "법·행정",
-        "result": "버림(국내)"
-      },
-      {
-        "source": "서울신문",
-        "title": "“난 돈 벌어오는데” 육아 2시간 하고 생색내는 남편…“도와준다는 개념 불편”[사연잇슈]",
-        "url": "https://www.seoul.co.kr/news/newsView.php?id=20261201500217",
-        "kind": "사람·도전",
-        "result": "버림(국내)"
-      },
-      {
-        "source": "서울신문",
-        "title": "기저귀에 소변봤다고…3살 아들 돌침대에 내팽개쳐 숨지게 한 20대 아빠 ‘징역 30년’",
-        "url": "https://www.seoul.co.kr/news/newsView.php?id=20261201500215",
+        "title": "전 여친 보복하려는 남성에 집주소 넘긴 현직 경찰관…공소청 송치",
+        "url": "https://www.seoul.co.kr/news/newsView.php?id=20261202500274",
         "kind": "비극·범죄",
         "result": "버림(국내)"
       },
       {
         "source": "서울신문",
-        "title": "‘위세척 관 제대로 확인 안 해’ 환자 숨져…법원, 병원 책임 일부 인정",
-        "url": "https://www.seoul.co.kr/news/newsView.php?id=20261201500214",
+        "title": "[단독] 與, 계엄 2년 맞춰 공수처 개편 시동…‘사법권력 감시기구’로",
+        "url": "https://www.seoul.co.kr/news/newsView.php?id=20261202500266",
         "kind": "법·행정",
         "result": "버림(국내)"
       },
       {
         "source": "서울신문",
-        "title": "담소 영등포2호점, 인테리어 개선·보쌈 메뉴 도입으로 직장인 외식 수요 확대",
-        "url": "https://www.seoul.co.kr/news/newsView.php?id=20261201500132",
-        "kind": "음식·물건",
+        "title": "침몰 해광호 ‘화재 추정’ 흔적 확인…실종자는 못 찾아",
+        "url": "https://www.seoul.co.kr/news/newsView.php?id=20261202500254",
+        "kind": "비극·범죄",
         "result": "버림(국내)"
       },
       {
         "source": "서울신문",
-        "title": "“지금이 타이밍” 외쳤는데 3분의 1토막…JYP “책임감 느껴” [내가샀다]",
-        "url": "https://www.seoul.co.kr/news/newsView.php?id=20261201500130",
+        "title": "업무상 갈등에 앙심 품고 전 직장 대표 살해한 60대 중형",
+        "url": "https://www.seoul.co.kr/news/newsView.php?id=20261202500253",
+        "kind": "비극·범죄",
+        "result": "버림(국내)"
+      },
+      {
+        "source": "서울신문",
+        "title": "실내 루버시스템 도입… 에너지 효율 강화 [그린건설대상]",
+        "url": "https://www.seoul.co.kr/news/newsView.php?id=20261203022001",
         "kind": "일반 뉴스",
         "result": "버림(일반 뉴스)"
+      },
+      {
+        "source": "서울신문",
+        "title": "‘녹색 기술’ 빛난 8개 프로젝트 선정… 진아건설 종합대상 영예 [그린건설대상]",
+        "url": "https://www.seoul.co.kr/news/newsView.php?id=20261203021002",
+        "kind": "일반 뉴스",
+        "result": "버림(일반 뉴스)"
+      },
+      {
+        "source": "서울신문",
+        "title": "친환경·AI·상생 품은 주거공간 돋보여… 미래 건설 방향 제시 [그린건설대상]",
+        "url": "https://www.seoul.co.kr/news/newsView.php?id=20261203021001",
+        "kind": "일반 뉴스",
+        "result": "버림(일반 뉴스)"
+      },
+      {
+        "source": "서울신문",
+        "title": "103조 6000억 ‘역대 최대 철도망’… 지방 60% 배분·GTX-D·E·F 추진",
+        "url": "https://www.seoul.co.kr/news/newsView.php?id=20261203005002",
+        "kind": "일반 뉴스",
+        "result": "버림(일반 뉴스)"
+      },
+      {
+        "source": "서울신문",
+        "title": "버핏 두 번 한국 찾게 한 대구텍… 한복 입고 대구시민과 소통도",
+        "url": "https://www.seoul.co.kr/news/newsView.php?id=20261203002003",
+        "kind": "사람·도전",
+        "result": "버림(국내)"
       }
     ],
     "heats": [
       {
-        "size": 21,
+        "size": 19,
         "picks": [
           {
-            "source": "Hindustan Times",
-            "title": "US man searching for lost ring with metal detector finds potentially live explosive device instead",
-            "url": "https://www.hindustantimes.com/trending/us/us-man-searching-for-lost-ring-with-metal-detector-finds-potentially-live-explosive-device-instead-101796106516258.html",
+            "source": "Daily Star",
+            "title": "Xerox issues 'do not use' QR code warning as UK users sent to Chinese adult websites",
+            "url": "https://www.dailystar.co.uk/tech/news/xerox-issues-do-not-use-37936887",
             "kind": "비극·범죄",
-            "event": "us-metal-detector-explosive",
-            "reason": "미국 남성이 잃어버린 반지를 찾으려다 살아있을 가능성이 있는 폭발물을 발견한 사건은 매우 놀랍고 위험한 상황이라 처음 들으면 '진짜?'라는 반응이 나올 만하다. 누가, 어디서, 무엇을 했는지가 명확히 나와 있어 독자들이 흥미를 가질 만하다.",
+            "event": "uk-xerox-qr-porn-redirection",
+            "reason": "실제로 일어난 일이며, 영국에서 Xerox 프린터 QR 코드가 만료된 도메인으로 인해 중국 성인 사이트로 연결되는 황당한 사건이다. 처음 들으면 '진짜?' 소리가 나고, 웃기면서도 신기한 이야기라 직장인들이 점심시간에 가볍게 읽기 좋다.",
+            "result": "통과"
+          },
+          {
+            "source": "Hindustan Times",
+            "title": "From ‘Game of Thrones’ to real life: De-extinction company adds two more dire wolf pups, naming one Ghost",
+            "url": "https://www.hindustantimes.com/trending/from-game-of-thrones-to-real-life-de-extinction-company-adds-two-more-dire-wolf-pups-naming-one-ghost-101796181291772.html",
+            "kind": "발견·장소",
+            "event": "dire-wolf-deextinction",
+            "reason": "멸종된 디어 울프를 부활시키는 회사가 실제로 두 마리 새끼를 추가로 부활시켰다는 놀라운 소식이다. '왕좌의 게임' 팬들에게도 흥미롭고, 과학적 신기함과 훈훈함이 있어 공유하고 싶다.",
+            "result": "통과"
+          },
+          {
+            "source": "Hindustan Times",
+            "title": "A silver soup dish smashes records and sells for almost $16 million at auction",
+            "url": "https://www.hindustantimes.com/trending/a-silver-soup-dish-smashes-records-and-sells-for-almost-16-million-at-auction-101796208508803.html",
+            "kind": "음식·물건",
+            "event": "silver-soup-dish-auction",
+            "reason": "실버 수프 접시가 경매에서 1,600만 달러에 팔리며 최고가 기록을 세웠다는 신기한 사실이다. 고가의 예술품 경매 소식은 흥미롭고 이야기거리로 좋다.",
+            "result": "통과"
+          },
+          {
+            "source": "Metro",
+            "title": "2,000-year-old statue of mystery woman unearthed in impeccable condition",
+            "url": "https://metro.co.uk/2026/12/02/2-000-year-old-statue-mystery-woman-unearthed-impeccable-condition-29831753/",
+            "kind": "발견·장소",
+            "event": "2000-year-old-statue-discovery",
+            "reason": "2000년 된 미스터리 여성 조각상이 완벽한 상태로 발굴되었다는 고고학적 발견이다. 신기하고 오싹한 느낌도 있어 점심시간에 읽기 적합하다.",
+            "result": "통과"
+          },
+          {
+            "source": "Daily Star",
+            "title": "Darts legend who lives in arrow-shaped mansion puts his amputated toe up for auction",
+            "url": "https://www.dailystar.co.uk/sport/darts/darts-legend-who-lives-arrow-37936821",
+            "kind": "사람·도전",
+            "event": "darts-legend-auction-toe",
+            "reason": "다트 전설이 자신의 절단된 발가락을 보드카에 보존해 경매에 내놓는 독특한 사건이다. 웃기고 신기해서 주변에 이야기하기 좋다.",
+            "result": "통과"
+          },
+          {
+            "source": "Hindustan Times",
+            "title": "'Love the peace': Man takes 30% pay cut, returns to Bhopal after 16 years in Mumbai, Bengaluru",
+            "url": "https://www.hindustantimes.com/trending/love-the-peace-man-takes-30-pay-cut-returns-to-bhopal-after-16-years-in-mumbai-bengaluru-101796196676446.html",
+            "kind": "사람·도전",
+            "event": "man-returns-bhopal-pay-cut",
+            "reason": "16년 만에 고향으로 돌아가면서 급여 30% 삭감을 감수한 인도의 직장인 이야기로, 현실적이면서도 훈훈한 내용이라 공감과 이야기거리가 된다.",
             "result": "통과"
           },
           {
             "source": "Good News Network",
-            "title": "London Cabbies Volunteer to Take Sick Children on Tour of the City’s Christmas Lights",
-            "url": "https://www.goodnewsnetwork.org/london-cabbies-volunteer-to-take-sick-children-on-tour-of-the-citys-christmas-lights/",
+            "title": "Come Leave a Message After the Beep for Someone Who Needs Support–Or Listen if You Need One",
+            "url": "https://www.goodnewsnetwork.org/come-leave-a-message-after-the-beep-for-someone-who-needs-support-or-listen-if-you-need-one/",
             "kind": "사람·도전",
-            "event": "london-cabbies-christmas-lights",
-            "reason": "런던 택시 기사들이 병든 아이들을 위해 자발적으로 크리스마스 라이트 투어를 제공한 훈훈한 이야기로, 직장인들이 점심시간에 읽기 좋은 따뜻한 내용이다. 누가, 어디서, 무엇을 했는지가 분명하다.",
+            "event": "support-voicemail-project",
+            "reason": "영국에서 누군가에게 위로와 응원의 메시지를 남기고 듣는 프로젝트가 진행 중이라는 따뜻한 이야기로, 훈훈하고 공유하고 싶은 내용이다.",
             "result": "통과"
           },
           {
             "source": "Good News Network",
-            "title": "Service Dog Receives ‘Dogtorate,’ for Helping Owner Through University",
-            "url": "https://www.goodnewsnetwork.org/assistance-dog-receives-dogtorate/",
-            "kind": "동물",
-            "event": "service-dog-dogtorate",
-            "reason": "대학 졸업을 도운 서비스견이 'Dogtorate' 학위를 받은 훈훈하고 신기한 이야기로, 직장인들이 주변에 이야기해주고 싶을 만한 내용이다. 누가, 어디서, 무엇을 했는지가 명확하다.",
-            "result": "통과"
-          },
-          {
-            "source": "Hindustan Times",
-            "title": "Hippo kills Russian tourist at South African lodge",
-            "url": "https://www.hindustantimes.com/trending/hippo-kills-russian-tourist-at-south-african-lodge-101796104316360.html",
-            "kind": "비극·범죄",
-            "event": "hippo-kills-tourist-south-africa",
-            "reason": "남아프리카에서 하마가 러시아 관광객을 공격해 사망케 한 사건은 충격적이고 놀라운 실제 사건이다. 누가, 어디서, 무엇을 했는지가 분명히 나와 있어 흥미롭다.",
-            "result": "통과"
-          },
-          {
-            "source": "Hindustan Times",
-            "title": "Florida UPS worker accused of stealing $46,000 Pokémon cards, caught after trying to sell them",
-            "url": "https://www.hindustantimes.com/trending/florida-ups-worker-accused-of-stealing-46-000-pok-mon-cards-caught-after-trying-to-sell-them-101796110649011.html",
-            "kind": "비극·범죄",
-            "event": "florida-ups-pokemon-theft",
-            "reason": "미국 플로리다에서 UPS 직원이 고가의 포켓몬 카드 도난 사건에 연루된 실제 사건으로, 독특하고 흥미로운 범죄 이야기라 점심시간에 읽기 적합하다.",
-            "result": "통과"
-          },
-          {
-            "source": "Hindustan Times",
-            "title": "CEO buys lunch for employees almost every day, says eating together makes him a better leader",
-            "url": "https://www.hindustantimes.com/trending/ceo-buys-lunch-for-employees-almost-every-day-says-eating-together-makes-him-a-better-leader-101796115723479.html",
+            "title": "50,000 Newly Planted Cypress Trees Will Help Bring a Flood-Ravaged Texas River Back to Life",
+            "url": "https://www.goodnewsnetwork.org/50000-newly-planted-cypress-trees-will-help-bring-a-flood-ravaged-texas-river-back-to-life/",
             "kind": "사람·도전",
-            "event": "ceo-buys-lunch-for-employees",
-            "reason": "폴란드 CEO가 직원들과 매일 점심을 함께하며 리더십을 강화한 훈훈한 이야기로, 직장인 독자들이 공감하고 공유하고 싶어할 만한 내용이다.",
-            "result": "통과"
-          },
-          {
-            "source": "서울신문",
-            "title": "썩어가던 농산물 ‘연 16억’ 매출로…농촌 마을 바꾼 30대 여성의 ‘기적’ [월드픽]",
-            "url": "https://www.seoul.co.kr/news/newsView.php?id=20261201500153",
-            "kind": "사람·도전",
-            "event": "china-woman-revives-village",
-            "reason": "중국의 한 여성이 농촌 마을을 변화시킨 성공 스토리로, 훈훈하고 신기한 실제 사례이다. 누가, 어디서, 무엇을 했는지가 분명하다.",
-            "result": "통과"
-          },
-          {
-            "source": "Hindustan Times",
-            "title": "Man arrested in Bangkok for allegedly killing and dismembering wife over refusal to cook for him",
-            "url": "https://www.hindustantimes.com/trending/man-arrested-in-bangkok-for-allegedly-killing-and-dismembering-wife-over-refusal-to-cook-for-him-101796042931015.html",
-            "kind": "비극·범죄",
-            "event": "bangkok-husband-kills-wife",
-            "reason": "태국 방콕에서 남편이 아내를 살해하고 훼손한 충격적인 사건으로, 실제 발생한 사건이라 놀랍고 충격적이다. 누가, 어디서, 무엇을 했는지가 명확하다.",
+            "event": "texas-river-reforestation",
+            "reason": "텍사스 홍수 피해 지역에 5만 그루의 사이프러스 나무를 심어 자연을 복원하는 감동적인 환경 복구 이야기로, 훈훈하고 신기한 소식이다.",
             "result": "통과"
           }
         ]
       },
       {
-        "size": 21,
+        "size": 18,
         "picks": [
           {
-            "source": "Hindustan Times",
-            "title": "UP man walks 25 km daily selling chai in Mumbai, saves  ₹1 lakh to buy motorcycle for his father: 'For my family’s dignity'",
-            "url": "https://www.hindustantimes.com/trending/up-man-walks-25-km-daily-selling-chai-in-mumbai-saves-rs-1-lakh-to-buy-a-bike-for-his-father-for-my-family-s-dignity-101796048142383.html",
-            "kind": "사람·도전",
-            "event": "india-chai-seller-motorcycle-savings",
-            "reason": "인도 뭄바이에서 매일 25km를 걸으며 차를 팔아 아버지에게 줄 오토바이를 사기 위해 10만 루피를 모은 남성의 감동적인 이야기로, 실제 사건이며 훈훈해서 직장인들이 점심시간에 읽기 좋다.",
-            "result": "통과"
-          },
-          {
             "source": "Daily Star",
-            "title": "Woman died with illness third of people miss after doctors ignored her 29 times",
-            "url": "https://www.dailystar.co.uk/news/latest-news/woman-died-illness-third-people-37931265",
+            "title": "Six-year-old girl's kidneys almost failed after five-star holiday in Egypt",
+            "url": "https://www.dailystar.co.uk/news/latest-news/six-year-old-girls-kidneys-37936521",
             "kind": "비극·범죄",
-            "event": "uk-woman-missed-diagnosis-death",
-            "reason": "영국에서 의사들이 29번이나 무시한 병으로 여성이 사망한 사건으로, 충격적이고 안타까운 실제 사건이다. 누군가에게 알려주기 좋은 이야기다.",
+            "event": "egypt-holiday-kidney-failure",
+            "reason": "6살 어린이가 이집트 5성급 휴가 후 신장 기능이 거의 망가져 응급 투석과 한 달간 입원한 사건은 충격적이고 놀라워서 점심시간에 읽기에 적합하다. 누가, 어디서, 무엇을 했는지가 명확하다.",
+            "result": "통과"
+          },
+          {
+            "source": "서울신문",
+            "title": "“술에 몰래…눈 떠보니 수천만원 결제” 日유흥가 관광객 노린 범죄 경고음 [월드픽]",
+            "url": "https://www.seoul.co.kr/news/newsView.php?id=20261202500222",
+            "kind": "비극·범죄",
+            "event": "japan-drugged-tourist-fraud",
+            "reason": "일본 유흥가에서 관광객을 대상으로 술에 몰래 약을 타서 정신을 잃게 한 뒤 거액 결제 범죄가 증가해 주일 영국대사관이 경고한 사건은 실제 발생한 범죄로 흥미롭고 경각심을 줄 수 있다.",
+            "result": "통과"
+          },
+          {
+            "source": "서울신문",
+            "title": "불 붙은 풍등, 얼굴에 그대로 ‘퍽’…‘인생샷 명소’ 태국 축제서 관광객 봉변 [월드픽]",
+            "url": "https://www.seoul.co.kr/news/newsView.php?id=20261202500282",
+            "kind": "비극·범죄",
+            "event": "thailand-lantern-accident",
+            "reason": "태국 축제에서 불붙은 풍등이 관광객 얼굴에 떨어져 부상을 입힌 사고는 신기하고 오싹한 이야기로, 누가 어디서 무엇을 했는지가 분명하다.",
+            "result": "통과"
+          },
+          {
+            "source": "서울신문",
+            "title": "“200억 당첨, 평생 돈 걱정 없을 줄 알았는데”…‘행운의 여신’ 반전 근황 [월드픽]",
+            "url": "https://www.seoul.co.kr/news/newsView.php?id=20261202500101",
+            "kind": "사람·도전",
+            "event": "china-lottery-winner-spending",
+            "reason": "중국에서 200억원 상당 경품에 당첨된 여성이 당첨금을 모두 써버린 사연은 훈훈하고 흥미로워 주변에 이야기하기 좋다.",
             "result": "통과"
           },
           {
             "source": "Daily Star",
-            "title": "Man flew to Europe for day, visited seven Christmas markets and spent under £120",
-            "url": "https://www.dailystar.co.uk/news/latest-news/man-flew-europe-day-visited-37931281",
+            "title": "Brit doctor who 'died' for three minutes 'couldn't believe' what he saw in afterlife",
+            "url": "https://www.dailystar.co.uk/news/weird-news/brit-doctor-who-died-three-37932732",
             "kind": "사람·도전",
-            "event": "uk-man-europe-day-trip-christmas-markets",
-            "reason": "영국 남성이 하루 동안 유럽 7개 크리스마스 마켓을 방문하고 120파운드 이하로 여행한 신기한 경험담으로, 가볍게 읽기 좋고 흥미롭다.",
+            "event": "uk-doctor-afterlife-experience",
+            "reason": "영국의 27세 소아 영양 전문의가 3분간 죽은 후 경험한 사후세계 이야기는 신기하고 흥미로운 실제 사건이다.",
             "result": "통과"
           },
           {
-            "source": "Hindustan Times",
-            "title": "Air India flight attendant's mid-air duet with Shreya Ghoshal wins hearts: 'She is unbelievably humble'",
-            "url": "https://www.hindustantimes.com/trending/air-india-flight-attendants-mid-air-duet-with-shreya-ghoshal-wins-hearts-she-is-unbelievably-humble-101796035212229.html",
+            "source": "서울신문",
+            "title": "“동물 보면 손부터? 큰일”…새끼 하마 만지려던 40대, 어미 공격에 참변 [월드픽]",
+            "url": "https://www.seoul.co.kr/news/newsView.php?id=20261202500128",
+            "kind": "비극·범죄",
+            "event": "southafrica-hippo-attack",
+            "reason": "남아프리카공화국에서 새끼 하마를 만지려던 러시아 여성이 어미 하마의 공격으로 사망한 사건은 충격적이고 실제 발생한 일로 흥미롭다.",
+            "result": "통과"
+          },
+          {
+            "source": "서울신문",
+            "title": "미인대회 출신 23세女, 운전 중 생방송하다 마주 오던 차와 ‘쾅’…누리꾼 분노 [월드픽]",
+            "url": "https://www.seoul.co.kr/news/newsView.php?id=20261202500055",
+            "kind": "비극·범죄",
+            "event": "portugal-beauty-queen-live-crash",
+            "reason": "포르투갈 미인대회 출신 여성이 운전 중 SNS 생방송을 하다 정면충돌 사고를 낸 사건은 실제 일어난 일이며, 운전 중 스마트폰 사용 위험성을 알리는 흥미로운 사례다.",
+            "result": "통과"
+          },
+          {
+            "source": "Good News Network",
+            "title": "Hundreds Turn Out to Honor Army Veteran Who Died Without Relatives",
+            "url": "https://www.goodnewsnetwork.org/hundreds-turn-out-to-honor-army-veteran-who-died-without-relatives/",
             "kind": "사람·도전",
-            "event": "india-flight-attendant-duet-shreya-ghoshal",
-            "reason": "인도 항공 승무원이 유명 가수와 비행 중 듀엣을 한 훈훈한 이야기로, 실제 사건이며 듣는 이에게 감동과 재미를 준다.",
+            "event": "us-army-veteran-honored",
+            "reason": "미국에서 친척 없이 사망한 94세 군 베테랑을 수백 명의 낯선 사람들이 추모한 훈훈한 이야기는 직장인들이 점심시간에 읽기 좋은 감동적인 기사다.",
             "result": "통과"
           }
         ]
@@ -333,164 +383,197 @@
     ],
     "final": [
       {
-        "source": "Daily Star",
-        "title": "Man flew to Europe for day, visited seven Christmas markets and spent under £120",
-        "url": "https://www.dailystar.co.uk/news/latest-news/man-flew-europe-day-visited-37931281",
-        "kind": "사람·도전",
-        "event": "europe-christmas-markets-day-trip",
-        "reason": "실제로 일어난 일이며, 하루 동안 유럽 여러 크리스마스 마켓을 방문하고 120파운드 이하로 여행을 마친 이야기는 신기하고 흥미로워 점심시간 가볍게 읽기 좋다. 누가, 어디서, 무엇을 했는지 분명히 나온다.",
-        "result": "선정"
-      },
-      {
-        "source": "Good News Network",
-        "title": "London Cabbies Volunteer to Take Sick Children on Tour of the City’s Christmas Lights",
-        "url": "https://www.goodnewsnetwork.org/london-cabbies-volunteer-to-take-sick-children-on-tour-of-the-citys-christmas-lights/",
-        "kind": "사람·도전",
-        "event": "london-cabbies-christmas-lights",
-        "reason": "런던 택시 기사들이 자발적으로 병든 아이들을 크리스마스 라이트 투어에 데려간 훈훈한 이야기로, 국내 20~30대 직장인들이 남에게 이야기해주고 싶을 만큼 따뜻하다. 누가, 어디서, 무엇을 했는지 명확하다.",
-        "result": "선정"
-      },
-      {
-        "source": "Hindustan Times",
-        "title": "US man searching for lost ring with metal detector finds potentially live explosive device instead",
-        "url": "https://www.hindustantimes.com/trending/us/us-man-searching-for-lost-ring-with-metal-detector-finds-potentially-live-explosive-device-instead-101796106516258.html",
+        "source": "서울신문",
+        "title": "불 붙은 풍등, 얼굴에 그대로 ‘퍽’…‘인생샷 명소’ 태국 축제서 관광객 봉변 [월드픽]",
+        "url": "https://www.seoul.co.kr/news/newsView.php?id=20261202500282",
         "kind": "비극·범죄",
-        "event": "us-metal-detector-explosive",
-        "reason": "미국 남성이 잃어버린 반지를 찾다가 폭발물로 추정되는 위험한 물건을 발견한 사건은 놀랍고 오싹한 이야기로 흥미롭다. 누가, 어디서, 무엇을 했는지 분명히 나온다.",
-        "result": "선정"
-      },
-      {
-        "source": "Hindustan Times",
-        "title": "Hippo kills Russian tourist at South African lodge",
-        "url": "https://www.hindustantimes.com/trending/hippo-kills-russian-tourist-at-south-african-lodge-101796104316360.html",
-        "kind": "비극·범죄",
-        "event": "south-africa-hippo-attack",
-        "reason": "남아프리카에서 하마가 러시아 관광객을 공격해 사망한 사건은 충격적이고 진짜인지 의심스러운 이야기로, 누가, 어디서, 무엇을 했는지 명확하다.",
-        "result": "선정"
-      },
-      {
-        "source": "Good News Network",
-        "title": "Service Dog Receives ‘Dogtorate,’ for Helping Owner Through University",
-        "url": "https://www.goodnewsnetwork.org/assistance-dog-receives-dogtorate/",
-        "kind": "동물",
-        "event": "dogtorate-service-dog",
-        "reason": "대학 졸업을 도운 서비스견이 'Dogtorate' 학위를 받은 훈훈하고 신기한 이야기로, 직장인들이 점심시간에 읽기 좋고 남에게 이야기해주고 싶다. 누가, 어디서, 무엇을 했는지 분명하다.",
-        "result": "나라 상한"
-      },
-      {
-        "source": "Hindustan Times",
-        "title": "CEO buys lunch for employees almost every day, says eating together makes him a better leader",
-        "url": "https://www.hindustantimes.com/trending/ceo-buys-lunch-for-employees-almost-every-day-says-eating-together-makes-him-a-better-leader-101796115723479.html",
-        "kind": "사람·도전",
-        "event": "poland-ceo-lunch",
-        "reason": "폴란드 CEO가 직원들과 매일 점심을 함께 먹으며 리더십을 키운다는 훈훈한 이야기로, 직장인 독자들이 공감하고 남에게 이야기해주고 싶을 만하다. 누가, 어디서, 무엇을 했는지 명확하다.",
-        "result": "매체 상한"
-      },
-      {
-        "source": "Hindustan Times",
-        "title": "UP man walks 25 km daily selling chai in Mumbai, saves  ₹1 lakh to buy motorcycle for his father: 'For my family’s dignity'",
-        "url": "https://www.hindustantimes.com/trending/up-man-walks-25-km-daily-selling-chai-in-mumbai-saves-rs-1-lakh-to-buy-a-bike-for-his-father-for-my-family-s-dignity-101796048142383.html",
-        "kind": "사람·도전",
-        "event": "india-chai-seller-motorcycle",
-        "reason": "인도 뭄바이에서 매일 25km를 걸으며 차이를 팔아 아버지에게 오토바이를 사주기 위해 돈을 모은 사연은 감동적이고 훈훈하다. 누가, 어디서, 무엇을 했는지 분명하다.",
-        "result": "매체 상한"
-      },
-      {
-        "source": "Daily Star",
-        "title": "Woman died with illness third of people miss after doctors ignored her 29 times",
-        "url": "https://www.dailystar.co.uk/news/latest-news/woman-died-illness-third-people-37931265",
-        "kind": "비극·범죄",
-        "event": "woman-illness-doctors-ignored",
-        "reason": "실제로 일어난 일인데 처음 들으면 '진짜?' 소리가 나오는 충격적인 사건입니다. 누가, 어디서, 무엇을 했는지 분명히 나와 있고, 의료진의 무책임함과 안타까운 결과가 독자들에게 강한 인상을 줄 수 있습니다.",
+        "event": "thailand-lantern-festival-accident",
+        "reason": "태국 유명 축제에서 실제로 불붙은 풍등에 관광객이 얼굴을 맞는 사고가 발생해 처음 들으면 놀랍고, 현장 상황과 인물이 분명히 나와 있어 흥미롭다.",
         "result": "선정"
       },
       {
         "source": "서울신문",
-        "title": "썩어가던 농산물 ‘연 16억’ 매출로…농촌 마을 바꾼 30대 여성의 ‘기적’ [월드픽]",
-        "url": "https://www.seoul.co.kr/news/newsView.php?id=20261201500153",
+        "title": "“동물 보면 손부터? 큰일”…새끼 하마 만지려던 40대, 어미 공격에 참변 [월드픽]",
+        "url": "https://www.seoul.co.kr/news/newsView.php?id=20261202500128",
+        "kind": "비극·범죄",
+        "event": "south-africa-hippo-attack",
+        "reason": "남아공에서 새끼 하마를 만지려던 러시아 여성이 어미 하마에게 공격당해 사망한 사건으로, 실제 일어난 일이며 누가 어디서 무엇을 했는지가 명확하다.",
+        "result": "최근 발행"
+      },
+      {
+        "source": "서울신문",
+        "title": "미인대회 출신 23세女, 운전 중 생방송하다 마주 오던 차와 ‘쾅’…누리꾼 분노 [월드픽]",
+        "url": "https://www.seoul.co.kr/news/newsView.php?id=20261202500055",
+        "kind": "비극·범죄",
+        "event": "portugal-beauty-queen-driving-accident",
+        "reason": "포르투갈 미인대회 출신 여성이 운전 중 생방송을 하다 사고를 낸 사건으로, 실제 일어난 일이며 SNS 생중계라는 신기한 요소가 있어 이야기할 만하다.",
+        "result": "매체 상한"
+      },
+      {
+        "source": "서울신문",
+        "title": "“술에 몰래…눈 떠보니 수천만원 결제” 日유흥가 관광객 노린 범죄 경고음 [월드픽]",
+        "url": "https://www.seoul.co.kr/news/newsView.php?id=20261202500222",
+        "kind": "비극·범죄",
+        "event": "japan-drugged-tourist-crime",
+        "reason": "일본 유흥가에서 관광객을 노린 약물 범죄가 증가해 주일 영국대사관이 경고한 사건으로, 실제 일어난 일이며 누가 어디서 무엇을 했는지가 분명하다.",
+        "result": "매체 상한"
+      },
+      {
+        "source": "Hindustan Times",
+        "title": "'Love the peace': Man takes 30% pay cut, returns to Bhopal after 16 years in Mumbai, Bengaluru",
+        "url": "https://www.hindustantimes.com/trending/love-the-peace-man-takes-30-pay-cut-returns-to-bhopal-after-16-years-in-mumbai-bengaluru-101796196676446.html",
         "kind": "사람·도전",
-        "event": "china-rural-woman-16b-sales",
-        "reason": "중국의 30대 여성이 도시에서 고향 농촌으로 돌아가 썩어가던 농산물을 연 16억 원 매출로 바꾸어 농촌 마을을 변화시킨 실제 이야기로, 처음 들으면 '진짜?' 소리가 나올 만큼 신기하고 훈훈한 내용이다. 누가, 어디서, 무엇을 했는지가 분명히 나와 있어 독자들이 점심시간에 가볍게 읽기 좋다.",
+        "event": "india-man-returns-home-pay-cut",
+        "reason": "인도에서 한 남성이 30% 임금 삭감을 감수하고 고향으로 돌아가 재택근무를 시작한 이야기로, 훈훈하고 남에게 소개하기 좋은 내용이다.",
+        "result": "선정"
+      },
+      {
+        "source": "Good News Network",
+        "title": "Hundreds Turn Out to Honor Army Veteran Who Died Without Relatives",
+        "url": "https://www.goodnewsnetwork.org/hundreds-turn-out-to-honor-army-veteran-who-died-without-relatives/",
+        "kind": "사람·도전",
+        "event": "uk-army-veteran-honored",
+        "reason": "영국에서 친척 없이 사망한 군인이 수백 명의 낯선 이들과 동료 군인들에 의해 따뜻하게 추모된 이야기로, 훈훈하고 감동적이다.",
+        "result": "선정"
+      },
+      {
+        "source": "Daily Star",
+        "title": "Darts legend who lives in arrow-shaped mansion puts his amputated toe up for auction",
+        "url": "https://www.dailystar.co.uk/sport/darts/darts-legend-who-lives-arrow-37936821",
+        "kind": "사람·도전",
+        "event": "uk-darts-legend-auction-toe",
+        "reason": "영국의 다트 전설이 절단한 발가락을 경매에 내놓은 독특한 사건으로, 웃기고 신기하며 누가 무엇을 했는지가 분명하다.",
+        "result": "선정"
+      },
+      {
+        "source": "Daily Star",
+        "title": "Xerox issues 'do not use' QR code warning as UK users sent to Chinese adult websites",
+        "url": "https://www.dailystar.co.uk/tech/news/xerox-issues-do-not-use-37936887",
+        "kind": "비극·범죄",
+        "event": "uk-xerox-qr-code-issue",
+        "reason": "영국에서 Xerox 프린터 QR코드가 중국 성인 사이트로 연결되는 문제가 발생해 긴급 경고가 나온 사건으로, 실제 일어난 일이며 누가 어디서 무엇을 했는지가 명확하다.",
+        "result": "선정"
+      },
+      {
+        "source": "Hindustan Times",
+        "title": "From ‘Game of Thrones’ to real life: De-extinction company adds two more dire wolf pups, naming one Ghost",
+        "url": "https://www.hindustantimes.com/trending/from-game-of-thrones-to-real-life-de-extinction-company-adds-two-more-dire-wolf-pups-naming-one-ghost-101796181291772.html",
+        "kind": "발견·장소",
+        "event": "de-extinction-dire-wolf-pups",
+        "reason": "실제로 멸종된 종을 부활시키는 일이 현실에서 일어났다는 점이 매우 놀랍고 흥미롭습니다. 'Game of Thrones' 팬이라면 특히 관심을 가질 만하며, 누가 어떤 종을 부활시켰는지 명확히 나와 있어 이야기거리로 좋습니다.",
+        "result": "예비"
+      },
+      {
+        "source": "Hindustan Times",
+        "title": "A silver soup dish smashes records and sells for almost $16 million at auction",
+        "url": "https://www.hindustantimes.com/trending/a-silver-soup-dish-smashes-records-and-sells-for-almost-16-million-at-auction-101796208508803.html",
+        "kind": "음식·물건",
+        "event": "silver-soup-dish-auction",
+        "reason": "은으로 만든 수프 접시가 경매에서 역대 최고가를 기록했다는 사실이 신기하고, 예술품과 경매에 관심 있는 독자들에게 흥미로운 이야기입니다. 누가 어디서 팔았는지도 분명히 나와 있습니다.",
+        "result": "매체 상한"
+      },
+      {
+        "source": "Metro",
+        "title": "2,000-year-old statue of mystery woman unearthed in impeccable condition",
+        "url": "https://metro.co.uk/2026/12/02/2-000-year-old-statue-mystery-woman-unearthed-impeccable-condition-29831753/",
+        "kind": "발견·장소",
+        "event": "ancient-statue-discovery",
+        "reason": "2000년 된 미스터리한 여성 조각상이 완벽한 상태로 발견되었다는 점이 신기하고 역사적 가치가 높아 흥미롭습니다. 발굴 장소와 발견 사실이 명확히 나와 있어 독자들이 가볍게 읽기 좋습니다.",
+        "result": "예비"
+      },
+      {
+        "source": "Good News Network",
+        "title": "50,000 Newly Planted Cypress Trees Will Help Bring a Flood-Ravaged Texas River Back to Life",
+        "url": "https://www.goodnewsnetwork.org/50000-newly-planted-cypress-trees-will-help-bring-a-flood-ravaged-texas-river-back-to-life/",
+        "kind": "사람·도전",
+        "event": "texas-reforestation-2024",
+        "reason": "텍사스 강의 대규모 재조림 프로젝트는 실제로 일어난 일이며, 환경 회복과 지역사회에 긍정적인 영향을 주는 훈훈한 이야기입니다. 누가, 어디서, 무엇을 했는지 명확히 나오고, 직장인들이 점심시간에 읽기 좋은 가벼운 내용입니다.",
         "result": "예비"
       }
     ],
     "final_out": [
       {
-        "source": "Hindustan Times",
-        "title": "Air India flight attendant's mid-air duet with Shreya Ghoshal wins hearts: 'She is unbelievably humble'",
-        "url": "https://www.hindustantimes.com/trending/air-india-flight-attendants-mid-air-duet-with-shreya-ghoshal-wins-hearts-she-is-unbelievably-humble-101796035212229.html",
+        "source": "Daily Star",
+        "title": "Six-year-old girl's kidneys almost failed after five-star holiday in Egypt",
+        "url": "https://www.dailystar.co.uk/news/latest-news/six-year-old-girls-kidneys-37936521",
+        "kind": "비극·범죄"
+      },
+      {
+        "source": "Daily Star",
+        "title": "Brit doctor who 'died' for three minutes 'couldn't believe' what he saw in afterlife",
+        "url": "https://www.dailystar.co.uk/news/weird-news/brit-doctor-who-died-three-37932732",
         "kind": "사람·도전"
       },
       {
-        "source": "Hindustan Times",
-        "title": "Florida UPS worker accused of stealing $46,000 Pokémon cards, caught after trying to sell them",
-        "url": "https://www.hindustantimes.com/trending/florida-ups-worker-accused-of-stealing-46-000-pok-mon-cards-caught-after-trying-to-sell-them-101796110649011.html",
-        "kind": "비극·범죄"
+        "source": "Good News Network",
+        "title": "Come Leave a Message After the Beep for Someone Who Needs Support–Or Listen if You Need One",
+        "url": "https://www.goodnewsnetwork.org/come-leave-a-message-after-the-beep-for-someone-who-needs-support-or-listen-if-you-need-one/",
+        "kind": "사람·도전"
       },
       {
-        "source": "Hindustan Times",
-        "title": "Man arrested in Bangkok for allegedly killing and dismembering wife over refusal to cook for him",
-        "url": "https://www.hindustantimes.com/trending/man-arrested-in-bangkok-for-allegedly-killing-and-dismembering-wife-over-refusal-to-cook-for-him-101796042931015.html",
-        "kind": "비극·범죄"
+        "source": "서울신문",
+        "title": "“200억 당첨, 평생 돈 걱정 없을 줄 알았는데”…‘행운의 여신’ 반전 근황 [월드픽]",
+        "url": "https://www.seoul.co.kr/news/newsView.php?id=20261202500101",
+        "kind": "사람·도전"
       }
     ]
   },
   "rejected": [],
   "published": [
     {
-      "source": "Daily Star",
-      "headline": "영국 남성, 9시간 동안 유럽 크리스마스 마켓 7곳 방문하며 120파운드 미만 지출",
-      "url": "https://www.dailystar.co.uk/news/latest-news/man-flew-europe-day-visited-37931281",
-      "image": "https://i2-prod.dailystar.co.uk/article37931284.ece/ALTERNATES/s1200d/1_Jam_Press_JMP942008.jpg",
+      "source": "서울신문",
+      "headline": "태국 이펭 축제서 불붙은 풍등에 중국인 관광객 얼굴 화상",
+      "url": "https://www.seoul.co.kr/news/newsView.php?id=20261202500282",
+      "image": "https://img.seoul.co.kr//img/upload/2026/12/02/SSC_20261202175747_O2.jpg.webp",
+      "kind": "비극·범죄",
+      "topic": "사건·사고",
+      "event": "thailand-lantern-festival-accident",
+      "reason": "태국 유명 축제에서 실제로 불붙은 풍등에 관광객이 얼굴을 맞는 사고가 발생해 처음 들으면 놀랍고, 현장 상황과 인물이 분명히 나와 있어 흥미롭다.",
+      "why": "이펭 축제는 액운을 떨쳐내고 새해 복을 기원하는 불교 행사로 매년 11월 치앙마이에서 열립니다."
+    },
+    {
+      "source": "Hindustan Times",
+      "headline": "30% 급여 삭감에도 고향 보팔로 돌아간 IT 전문가, 도시 생활 대신 평화 선택",
+      "url": "https://www.hindustantimes.com/trending/love-the-peace-man-takes-30-pay-cut-returns-to-bhopal-after-16-years-in-mumbai-bengaluru-101796196676446.html",
+      "image": "https://www.hindustantimes.com/ht-img/img/2026/12/02/1600x900/logo/Bhopal_Mumbai_Bengaluru_Techie_Viral_1796198090074_bVKe_1796198090370_Hewo_bd01663c-489f-4565-8854-842d8d14f594_ZNlv.png",
       "kind": "사람·도전",
       "topic": "사람",
-      "event": "europe-christmas-markets-day-trip",
-      "reason": "실제로 일어난 일이며, 하루 동안 유럽 여러 크리스마스 마켓을 방문하고 120파운드 이하로 여행을 마친 이야기는 신기하고 흥미로워 점심시간 가볍게 읽기 좋다. 누가, 어디서, 무엇을 했는지 분명히 나온다.",
-      "why": "자그레브 크리스마스 마켓은 도보로 이동 가능한 거리에 여러 곳이 위치해 있어 짧은 시간에도 다양한 마켓을 방문할 수 있습니다."
+      "event": "india-man-returns-home-pay-cut",
+      "reason": "인도에서 한 남성이 30% 임금 삭감을 감수하고 고향으로 돌아가 재택근무를 시작한 이야기로, 훈훈하고 남에게 소개하기 좋은 내용이다.",
+      "why": "스와치 바유 서베크샨 조사에서 보팔은 192점으로 전국에서 네 번째로 깨끗한 도시로 선정되어 대기 오염이 심한 대도시보다 생활 환경이 우수함을 보여줍니다."
     },
     {
       "source": "Good News Network",
-      "headline": "런던 택시 28대, 병원 어린이 위한 크리스마스 라이트 투어로 변신",
-      "url": "https://www.goodnewsnetwork.org/london-cabbies-volunteer-to-take-sick-children-on-tour-of-the-citys-christmas-lights/",
-      "image": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/11/London-christmas-display-black-cab-unsplash.jpg",
+      "headline": "한국전 참전 용사 94세 고인, 400여 명의 낯선 이들과 함께한 장례식",
+      "url": "https://www.goodnewsnetwork.org/hundreds-turn-out-to-honor-army-veteran-who-died-without-relatives/",
+      "image": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/12/maxresdefault.jpg",
       "kind": "사람·도전",
       "topic": "사람",
-      "event": "london-cabbies-christmas-lights",
-      "reason": "런던 택시 기사들이 자발적으로 병든 아이들을 크리스마스 라이트 투어에 데려간 훈훈한 이야기로, 국내 20~30대 직장인들이 남에게 이야기해주고 싶을 만큼 따뜻하다. 누가, 어디서, 무엇을 했는지 명확하다.",
-      "why": "그레이트 오몬드 스트리트 병원은 매일 750명 이상의 중증 환아를 돌보며, 병상 점유율이 약 80%에 달해 가족들이 병원에서 보내는 시간이 많기 때문에 이 행사가 기획되었습니다."
-    },
-    {
-      "source": "Hindustan Times",
-      "headline": "미국 남성, 잃어버린 반지 찾다 폭발물 발견해 경찰 출동",
-      "url": "https://www.hindustantimes.com/trending/us/us-man-searching-for-lost-ring-with-metal-detector-finds-potentially-live-explosive-device-instead-101796106516258.html",
-      "image": "https://www.hindustantimes.com/ht-img/img/2026/12/01/1600x900/logo/bfbbgfcc_1796106947069_FyAj_1796106952768_Gya5_8815729e-b2a6-44df-924a-a3697414aa06_mxzm.jpg",
-      "kind": "비극·범죄",
-      "topic": "사건·사고",
-      "event": "us-metal-detector-explosive",
-      "reason": "미국 남성이 잃어버린 반지를 찾다가 폭발물로 추정되는 위험한 물건을 발견한 사건은 놀랍고 오싹한 이야기로 흥미롭다. 누가, 어디서, 무엇을 했는지 분명히 나온다.",
-      "why": "발견된 물체는 영어와 프랑스어로 'DANGER EXPLOSIVE'라고 적힌 상업용 발파 캡으로, 여전히 폭발 위험이 있을 수 있어 즉각적인 경찰 신고와 폭발물 처리반의 개입이 필요했습니다."
-    },
-    {
-      "source": "Hindustan Times",
-      "headline": "남아프리카공화국에서 하마가 러시아 관광객 공격해 사망",
-      "url": "https://www.hindustantimes.com/trending/hippo-kills-russian-tourist-at-south-african-lodge-101796104316360.html",
-      "image": "https://www.hindustantimes.com/ht-img/img/2026/12/01/1600x900/logo/pexels-photo-35327205_1796104372512_NA1s_1796104378378_0Nut_8a27644c-b35b-4f8f-8c66-452049861f81_7iGm.jpeg",
-      "kind": "비극·범죄",
-      "topic": "동물",
-      "event": "south-africa-hippo-attack",
-      "reason": "남아프리카에서 하마가 러시아 관광객을 공격해 사망한 사건은 충격적이고 진짜인지 의심스러운 이야기로, 누가, 어디서, 무엇을 했는지 명확하다.",
-      "why": "하마는 주로 초식동물이지만 매우 영역적이고 빠른 속도로 움직여 아프리카에서 매년 많은 인명 피해를 일으키는 위험한 동물입니다."
+      "event": "uk-army-veteran-honored",
+      "reason": "영국에서 친척 없이 사망한 군인이 수백 명의 낯선 이들과 동료 군인들에 의해 따뜻하게 추모된 이야기로, 훈훈하고 감동적이다.",
+      "why": "미국 재향군인부가 가족 연락을 시도했으나 실패해 장례식 주최 측이 공개적으로 조문객을 모집한 점이 이례적이었습니다."
     },
     {
       "source": "Daily Star",
-      "headline": "29번 병원 방문에도 진단 못 받은 셀리악병, 여성 사망 후 부검서야 밝혀져",
-      "url": "https://www.dailystar.co.uk/news/latest-news/woman-died-illness-third-people-37931265",
-      "image": "https://i2-prod.dailystar.co.uk/article37931268.ece/ALTERNATES/s1200d/1_Jam_Press_JMP938414.jpg",
+      "headline": "다트 전설 바비 조지, 절단한 발가락 보드카에 보존해 경매에 출품",
+      "url": "https://www.dailystar.co.uk/sport/darts/darts-legend-who-lives-arrow-37936821",
+      "image": "https://i2-prod.dailystar.co.uk/article37936820.ece/ALTERNATES/s1200d/0_Fitzdares-Darts-at-the-Arts.jpg",
+      "kind": "사람·도전",
+      "topic": "사람",
+      "event": "uk-darts-legend-auction-toe",
+      "reason": "영국의 다트 전설이 절단한 발가락을 경매에 내놓은 독특한 사건으로, 웃기고 신기하며 누가 무엇을 했는지가 분명하다.",
+      "why": "발가락은 원래 금테 장식 케이스에 보관되어 있으며, 바비 조지가 손님들에게 칵테일 대신 'cocktoe'를 권하는 농담으로 유명해졌기 때문입니다."
+    },
+    {
+      "source": "Daily Star",
+      "headline": "제록스, 만료된 QR 코드 경고 발령…영국 사용자들 중국 성인 사이트로 연결돼",
+      "url": "https://www.dailystar.co.uk/tech/news/xerox-issues-do-not-use-37936887",
+      "image": "https://i2-prod.dailystar.co.uk/article37936903.ece/ALTERNATES/s1200d/0_Businessman-using-Xerox-machine.jpg",
       "kind": "비극·범죄",
-      "topic": "사건·사고",
-      "event": "woman-illness-doctors-ignored",
-      "reason": "실제로 일어난 일인데 처음 들으면 '진짜?' 소리가 나오는 충격적인 사건입니다. 누가, 어디서, 무엇을 했는지 분명히 나와 있고, 의료진의 무책임함과 안타까운 결과가 독자들에게 강한 인상을 줄 수 있습니다.",
-      "why": "영국에서는 셀리악병 환자의 36%만이 진단받아 약 50만 명이 증상을 겪고 있지만 진단되지 않은 상태로 남아 있습니다."
+      "topic": "법·행정",
+      "event": "uk-xerox-qr-code-issue",
+      "reason": "영국에서 Xerox 프린터 QR코드가 중국 성인 사이트로 연결되는 문제가 발생해 긴급 경고가 나온 사건으로, 실제 일어난 일이며 누가 어디서 무엇을 했는지가 명확하다.",
+      "why": "문제의 원인은 제록스가 2020년 인수한 아레나 그룹의 지원 웹 도메인 등록이 만료되어 회사의 통제 밖으로 나갔기 때문입니다."
     }
   ]
 }

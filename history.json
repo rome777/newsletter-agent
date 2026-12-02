@@ -1,75 +1,5 @@
 [
  {
-  "date": "2026-11-17",
-  "source": "Daily Star",
-  "title": "Chef forced to cook 'human stew' for bloodthirsty gangsters at cannibal dinner parties",
-  "url": "https://www.dailystar.co.uk/news/latest-news/chef-forced-cook-human-stew-37881366",
-  "event": "colombia-chef-cannibal-gangster"
- },
- {
-  "date": "2026-11-17",
-  "source": "Metro",
-  "title": "Man wakes up in morgue covered in ‘corpse powder’ after being presumed dead",
-  "url": "https://metro.co.uk/2026/11/16/man-wakes-morgue-covered-corpse-powder-presumed-dead-29795982/",
-  "event": "morgue-wake-up"
- },
- {
-  "date": "2026-11-17",
-  "source": "Hindustan Times",
-  "title": "Florida man mails peanut butter-covered card to woman with deadly allergy, arrested",
-  "url": "https://www.hindustantimes.com/trending/florida-man-mails-peanut-butter-covered-card-to-woman-with-deadly-allergy-arrested-101794886952625.html",
-  "event": "florida-peanut-butter-card"
- },
- {
-  "date": "2026-11-17",
-  "source": "Vice",
-  "title": "Man Brings Two Horses Onto Detroit City Bus, Prompting Mandatory Driver Retraining",
-  "url": "https://www.vice.com/en/article/man-brings-two-horses-onto-detroit-city-bus-prompting-mandatory-driver-retraining/",
-  "event": "detroit-horses-bus"
- },
- {
-  "date": "2026-11-17",
-  "source": "Hindustan Times",
-  "title": "Japan’s famous Nara deer send record number of tourists to hospital, 70% foreigners",
-  "url": "https://www.hindustantimes.com/trending/japans-famous-nara-deer-send-record-number-of-tourists-to-hospital-70-foreigners-101794883106190.html",
-  "event": "japan-nara-deer-hospital"
- },
- {
-  "date": "2026-11-18",
-  "source": "Daily Star",
-  "title": "Man who ‘died’ in motorbike crash wakes up in morgue - and immediately lights fag",
-  "url": "https://www.dailystar.co.uk/news/latest-news/man-who-died-motorbike-crash-37885280",
-  "event": "motorbike-morgue-resurrection"
- },
- {
-  "date": "2026-11-18",
-  "source": "Good News Network",
-  "title": "West Coast’s First Ever Sea Turtle Hatchlings Released into the Pacific (LOOK)",
-  "url": "https://www.goodnewsnetwork.org/west-coasts-first-ever-sea-turtle-hatchlings-released-into-the-pacific-look/",
-  "event": "sea-turtle-hatchlings-release"
- },
- {
-  "date": "2026-11-18",
-  "source": "Daily Star",
-  "title": "'Thug monkey' savages woman in horror attack with neighbours left too scared to go outside",
-  "url": "https://www.dailystar.co.uk/news/latest-news/thug-monkey-savages-woman-horror-37886803",
-  "event": "monkey-attack"
- },
- {
-  "date": "2026-11-18",
-  "source": "서울신문",
-  "title": "‘마트보다 싸다!’…“1000원으로 싹쓸이” 요즘은 장보러 ‘여기’ 간다 [이런 日이]",
-  "url": "https://www.seoul.co.kr/news/newsView.php?id=20261117500307",
-  "event": "japan-vending-machine-shopping"
- },
- {
-  "date": "2026-11-18",
-  "source": "Hindustan Times",
-  "title": "Over 15,000 dancers perform traditional Karbi folk dance in Assam, set Guinness World Record",
-  "url": "https://www.hindustantimes.com/trending/over-15-000-dancers-perform-traditional-karbi-folk-dance-in-assam-set-guinness-world-record-101794913545836.html",
-  "event": "karbi-folk-dance-record"
- },
- {
   "date": "2026-11-19",
   "source": "Vice",
   "title": "Vince Vaughn Buys His Own Rock Hall Ticket, Gets Unexpected Seat With Red Hot Chili Peppers",
@@ -516,5 +446,40 @@
   "title": "Woman died with illness third of people miss after doctors ignored her 29 times",
   "url": "https://www.dailystar.co.uk/news/latest-news/woman-died-illness-third-people-37931265",
   "event": "woman-illness-doctors-ignored"
+ },
+ {
+  "date": "2026-12-03",
+  "source": "서울신문",
+  "title": "불 붙은 풍등, 얼굴에 그대로 ‘퍽’…‘인생샷 명소’ 태국 축제서 관광객 봉변 [월드픽]",
+  "url": "https://www.seoul.co.kr/news/newsView.php?id=20261202500282",
+  "event": "thailand-lantern-festival-accident"
+ },
+ {
+  "date": "2026-12-03",
+  "source": "Hindustan Times",
+  "title": "'Love the peace': Man takes 30% pay cut, returns to Bhopal after 16 years in Mumbai, Bengaluru",
+  "url": "https://www.hindustantimes.com/trending/love-the-peace-man-takes-30-pay-cut-returns-to-bhopal-after-16-years-in-mumbai-bengaluru-101796196676446.html",
+  "event": "india-man-returns-home-pay-cut"
+ },
+ {
+  "date": "2026-12-03",
+  "source": "Good News Network",
+  "title": "Hundreds Turn Out to Honor Army Veteran Who Died Without Relatives",
+  "url": "https://www.goodnewsnetwork.org/hundreds-turn-out-to-honor-army-veteran-who-died-without-relatives/",
+  "event": "uk-army-veteran-honored"
+ },
+ {
+  "date": "2026-12-03",
+  "source": "Daily Star",
+  "title": "Darts legend who lives in arrow-shaped mansion puts his amputated toe up for auction",
+  "url": "https://www.dailystar.co.uk/sport/darts/darts-legend-who-lives-arrow-37936821",
+  "event": "uk-darts-legend-auction-toe"
+ },
+ {
+  "date": "2026-12-03",
+  "source": "Daily Star",
+  "title": "Xerox issues 'do not use' QR code warning as UK users sent to Chinese adult websites",
+  "url": "https://www.dailystar.co.uk/tech/news/xerox-issues-do-not-use-37936887",
+  "event": "uk-xerox-qr-code-issue"
  }
 ]

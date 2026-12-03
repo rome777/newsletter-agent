@@ -1,40 +1,5 @@
 [
  {
-  "date": "2026-11-19",
-  "source": "Vice",
-  "title": "Vince Vaughn Buys His Own Rock Hall Ticket, Gets Unexpected Seat With Red Hot Chili Peppers",
-  "url": "https://www.vice.com/en/article/vince-vaughn-buys-his-own-rock-hall-ticket-gets-unexpected-seat-with-red-hot-chili-peppers/",
-  "event": "2026-rock-hall-vince-vaughn"
- },
- {
-  "date": "2026-11-19",
-  "source": "Hindustan Times",
-  "title": "59-year-old British TV anchor announces pregnancy on live TV, hits back at trolls",
-  "url": "https://www.hindustantimes.com/trending/59yearold-british-tv-anchor-announces-pregnancy-on-live-tv-hits-back-at-trolls-101794978508226.html",
-  "event": "british-tv-anchor-pregnancy"
- },
- {
-  "date": "2026-11-19",
-  "source": "서울신문",
-  "title": "집 고치다 철문과 ‘한 몸’ 된 손가락…2m 문짝 들고 병원 찾은 대만 여성 [월드픽]",
-  "url": "https://www.seoul.co.kr/news/newsView.php?id=20261118500291",
-  "event": "taiwan-woman-door-accident"
- },
- {
-  "date": "2026-11-19",
-  "source": "Vice",
-  "title": "Drake Surprises Mother and Son With $100,000 at NBA Game, Then Gives Them His Courtside Seats",
-  "url": "https://www.vice.com/en/article/drake-surprises-mother-and-son-with-100000-at-nba-game-then-gives-them-his-courtside-seats/",
-  "event": "drake-nba-surprise"
- },
- {
-  "date": "2026-11-19",
-  "source": "Good News Network",
-  "title": "Siblings Build 430-Step ‘Sky Ladder’ for Their Mother Who Refuses to Live in the City",
-  "url": "https://www.goodnewsnetwork.org/siblings-build-430-step-sky-ladder-for-their-mother-who-refuses-to-live-in-the-city/",
-  "event": "china-sky-ladder"
- },
- {
   "date": "2026-11-20",
   "source": "Good News Network",
   "title": "She Checked on Her ‘Loud’ Upstairs Neighbor, Inspiring Strangers to Raise More Than $100,000",
@@ -481,5 +446,40 @@
   "title": "Xerox issues 'do not use' QR code warning as UK users sent to Chinese adult websites",
   "url": "https://www.dailystar.co.uk/tech/news/xerox-issues-do-not-use-37936887",
   "event": "uk-xerox-qr-code-issue"
+ },
+ {
+  "date": "2026-12-04",
+  "source": "Good News Network",
+  "title": "Internet Raises over $119K for 79-year-old DoorDash Driver after Viral Video",
+  "url": "https://www.goodnewsnetwork.org/79-year-old-doordash-driver-115k-fundraiser/",
+  "event": "usa-doordash-driver-viral-support"
+ },
+ {
+  "date": "2026-12-04",
+  "source": "Hindustan Times",
+  "title": "South Dakota cat gets shipped nearly 965 km after hiding inside owner's Amazon return box",
+  "url": "https://www.hindustantimes.com/trending/south-dakota-cat-gets-shipped-nearly-965-km-after-hiding-inside-owners-amazon-return-box-101796297508396.html",
+  "event": "usa-cat-shipped-in-amazon-box"
+ },
+ {
+  "date": "2026-12-04",
+  "source": "Hindustan Times",
+  "title": "Switzerland moves 510-tonne historic building 50 metres without demolishing it",
+  "url": "https://www.hindustantimes.com/trending/switzerland-moves-510-tonne-historic-building-50-metres-without-demolishing-it-101796274670330.html",
+  "event": "switzerland-building-move"
+ },
+ {
+  "date": "2026-12-04",
+  "source": "Daily Star",
+  "title": "Dad says girl, 14, might stop school after project makes thousands in month",
+  "url": "https://www.dailystar.co.uk/news/latest-news/dad-says-girl-14-might-37939926",
+  "event": "uk-teen-entrepreneur-school"
+ },
+ {
+  "date": "2026-12-04",
+  "source": "Vice",
+  "title": "Metal Band Reveals It Recorded a Song by Slapping Their Own Butts",
+  "url": "https://www.vice.com/en/article/metal-band-reveals-it-recorded-a-song-by-slapping-their-own-butts/",
+  "event": "sweden-metal-band-butt-song"
  }
 ]

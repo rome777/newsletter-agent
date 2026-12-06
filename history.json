@@ -1,40 +1,5 @@
 [
  {
-  "date": "2026-11-21",
-  "source": "Hindustan Times",
-  "title": "'Will you marry me?': Australian MP proposes to partner in Parliament during farewell speech",
-  "url": "https://www.hindustantimes.com/trending/will-you-marry-me-australian-mp-proposes-to-partner-in-parliament-during-farewell-speech-101795173582271.html",
-  "event": "australia-mp-proposal-parliament"
- },
- {
-  "date": "2026-11-21",
-  "source": "Hindustan Times",
-  "title": "Italian firefighters spend 2 days looking for python, then realise photo is AI-generated",
-  "url": "https://www.hindustantimes.com/trending/italian-firefighters-spend-2-days-looking-for-python-then-realise-photo-is-aigenerated-101795164584711.html",
-  "event": "italy-ai-python-firefighters"
- },
- {
-  "date": "2026-11-21",
-  "source": "Indian Express",
-  "title": "Punjab farmer bought lottery tickets in secret for 15 years, finally wins Rs 12 crore",
-  "url": "https://indianexpress.com/article/trending/trending-in-india/punjab-farmer-bought-lottery-tickets-in-secret-for-15-years-finally-wins-rs-12-crore-10970925/",
-  "event": "india-lottery-farmer-win"
- },
- {
-  "date": "2026-11-21",
-  "source": "Good News Network",
-  "title": "33 Kids Wrote Letters to a Wounded Veteran. 50 Years Later, His Son Is Searching to Thank Each One",
-  "url": "https://www.goodnewsnetwork.org/__trashed-70/",
-  "event": "usa-veteran-letters-thank"
- },
- {
-  "date": "2026-11-21",
-  "source": "Daily Star",
-  "title": "Man who died watching TV brought back by wife with no memory of last five days",
-  "url": "https://www.dailystar.co.uk/news/latest-news/man-who-died-watching-tv-37897366",
-  "event": "uk-man-death-memory-loss"
- },
- {
   "date": "2026-11-22",
   "source": "Good News Network",
   "title": "Pub Owner Spends Thousands on Stunning Holiday Display–All to Cheer Up Depressed Locals",
@@ -481,5 +446,40 @@
   "title": "UK businessman Raja Hussain uses horse and cart after getting parking fine for 38-second stop",
   "url": "https://www.hindustantimes.com/trending/uk-businessman-raja-hussain-uses-horse-and-cart-after-getting-parking-fine-for-38-second-stop-101796375124061.html",
   "event": "horse-cart-parking-fine"
+ },
+ {
+  "date": "2026-12-06",
+  "source": "Hindustan Times",
+  "title": "Vietnamese man rescues unconscious biker from railway tracks seconds before train arrives, discovers he is an old friend",
+  "url": "https://www.hindustantimes.com/trending/vietnamese-man-rescues-unconscious-biker-from-railway-tracks-seconds-before-train-arrives-discovers-he-is-an-old-friend-101796465264593.html",
+  "event": "vietnam-rescue-old-friend"
+ },
+ {
+  "date": "2026-12-06",
+  "source": "Hindustan Times",
+  "title": "Malaysians turn CCTV footage of exam paper leak suspect into mock trigonometry question",
+  "url": "https://www.hindustantimes.com/trending/malaysians-turn-cctv-footage-of-exam-paper-leak-suspect-into-mock-trigonometry-question-101796485755413.html",
+  "event": "malaysia-exam-leak-humor"
+ },
+ {
+  "date": "2026-12-06",
+  "source": "Good News Network",
+  "title": "Pub Turns Car Crash Damage into Hilarious Festive Display",
+  "url": "https://www.goodnewsnetwork.org/pub-turns-car-crash-damage-into-hilarious-festive-display/",
+  "event": "uk-pub-car-crash-display"
+ },
+ {
+  "date": "2026-12-06",
+  "source": "Good News Network",
+  "title": "UK’s ‘Best Boss’ Stuns Employees with VERY Generous Christmas Gifts (WATCH)",
+  "url": "https://www.goodnewsnetwork.org/uk-best-boss-stuns-employees-with-very-generous-christmas-gifts/",
+  "event": "uk-best-boss-christmas-gifts"
+ },
+ {
+  "date": "2026-12-06",
+  "source": "Daily Star",
+  "title": "Woman died for two minutes and what she saw in afterlife changed her forever",
+  "url": "https://www.dailystar.co.uk/news/weird-news/woman-died-two-minutes-what-37948027",
+  "event": "afterlife-experience-1"
  }
 ]

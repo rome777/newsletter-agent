@@ -1,16 +1,17 @@
 {
-  "at": "2026-12-06T11:47:18",
+  "at": "2026-12-07T11:54:56",
   "sent": "sent",
   "log": [
     "① 수집   24시간 time window · 56건 · 소스 7곳 · 응답 없음 ['Indian Express'] · 0건 ['Metro']",
-    "② 선별   56 → 홍보 제외 56 → 라벨 제외 31 → 예선 2조 14 → 5건 + 예비 1 · 같은 사건 1",
-    "   선정 [Hindustan Times] Vietnamese man rescues unconscious biker from rail — 실제로 일어난 일이며, 극적으로 친구의 생명을 구한 이야기라서 '진짜?' 소리가 나고 훈훈해 남에게 말해주고 싶다. 누가, 어디서, 무엇을 했는지 분명히 나온다.",
-    "   선정 [Hindustan Times] Malaysians turn CCTV footage of exam paper leak su — 실제 사건을 유머러스하게 다뤄 웃기고 신기하며, 누가 어디서 무엇을 했는지 분명히 나온다. 직장인 점심시간 가벼운 읽을거리로 적합하다.",
-    "   선정 [Good News Network] Pub Turns Car Crash Damage into Hilarious Festive  — 실제 사고 후 유쾌하게 대처한 이야기로 웃기고 훈훈하며, 누가 어디서 무엇을 했는지 분명히 나온다.",
-    "   선정 [Good News Network] UK’s ‘Best Boss’ Stuns Employees with VERY Generou — 훈훈하고 남에게 자랑하고 싶은 이야기이며, 누가 어디서 무엇을 했는지 분명히 나온다. 같은 나라 이야기지만 다른 사건이라 허용한다.",
-    "   선정 [Daily Star] Woman died for two minutes and what she saw in aft — 실제로 임상적으로 죽은 후 경험한 이야기로 신기하고 오싹하며, 누가 어디서 무엇을 했는지 분명히 나온다.",
-    "   예비 [서울신문] “마시던 밀크티 속 ‘도마뱀붙이’ 한 마리가 통째로”…대만 ‘발칵’ [월드픽] — 대만의 유명 음식점에서 손님이 마시던 밀크티 속에 도마뱀붙이가 통째로 들어있는 사건은 실제로 일어난 일이며, 처음 들으면 '진짜?'라는 반응이 나올 만큼 신기하고 놀라운 일이다. 누가, 어디서, 무엇을 했는지가 명확히 기사에 나와 있어 점심시간에 가볍게 읽기 좋고, 주변에 이야기해주기에도 흥미로운 소재이다.",
-    "④ 검수   6 → 5건",
+    "② 선별   56 → 홍보 제외 56 → 라벨 제외 35 → 예선 2조 16 → 5건 + 예비 2 · 같은 사건 2 · 최근 발행 1",
+    "   선정 [Hindustan Times] Australian teenager stranded at sea for around 8 h — 호주 10대 소년이 제트스키 키를 잃어 바다에 8시간 동안 고립되었다가 마지막 신호탄으로 구조된 실제 사건으로, 신기하고 남에게 이야기할 만하다.",
+    "   선정 [서울신문] “축구공이 아들 살렸다”…배에 공 맞은 6살, 검사해보니 ‘4기 암’ [월드픽] — 호주에서 6살 소년이 축구공에 맞아 숨겨진 암이 발견되어 치료받은 훈훈하고 놀라운 실제 이야기이다.",
+    "   선정 [서울신문] “AI 알려준 지름길로 가다 죽을 뻔”…7.6m 아래로 추락한 美등산객 [월드픽] — 미국에서 AI가 알려준 지름길을 따라가다 절벽 아래로 추락한 등산객이 15시간 만에 구조된 실제 사건으로, 신기하고 오싹한 이야기이다.",
+    "   선정 [Hindustan Times] Woman buys abandoned house in rural Japan for $12, — 일본 시골에서 5만 달러 이하로 버려진 집을 산 여성의 실제 이야기로, 신기하고 남에게 이야기할 만하다.",
+    "   선정 [Good News Network] Teen Makes $20k Repairing and Reselling Gaming Con — 유튜브로 독학해 고장난 게임기를 수리해 2만 달러를 번 10대 소년의 실제 이야기로, 신기하고 훈훈하다.",
+    "   예비 [Daily Star] Author who experienced 'full physical death' in ca — 실제로 교통사고로 '완전한 육체적 죽음'을 경험한 작가가 신비한 인물을 만났다는 이야기는 처음 들으면 '진짜?'라는 반응을 불러일으키고, 신기하고 훈훈해서 주변에 이야기하고 싶어질 만한 내용입니다. 기사에 누가, 어디서, 무엇을 했는지가 분명히 나와 있습니다.",
+    "   예비 [Daily Star] People are 'today years old' after finally realisi — WD-40의 뜻을 이제야 알게 되었다는 이야기는 가볍고 웃기며, 직장인 점심시간에 읽기 좋은 내용입니다. 실제로 사람들이 경험한 일이며, 누가 어디서 했는지는 덜 중요하지만 일상에서 흔히 접하는 제품과 관련된 이야기라 친근합니다.",
+    "④ 검수   7 → 5건",
     "⑤ 발행   5건 · sent"
   ],
   "selection": {
@@ -18,325 +19,313 @@
     "already_sent": [],
     "promo": [],
     "labels": {
-      "비극·범죄": 8,
-      "사람·도전": 16,
-      "발견·장소": 4,
-      "일반 뉴스": 19,
-      "연예·운세": 5,
-      "기타": 2,
-      "동물": 1,
-      "음식·물건": 1
+      "사람·도전": 24,
+      "일반 뉴스": 21,
+      "비극·범죄": 5,
+      "발견·장소": 3,
+      "연예·운세": 2,
+      "동물": 1
     },
     "label_dropped": [
       {
-        "source": "Hindustan Times",
-        "title": "Narayana Murthy urges IT firms to ‘redeploy’ employees affected by AI, continue hiring freshers",
-        "url": "https://www.hindustantimes.com/trending/narayana-murthy-urges-it-firms-to-redeploy-employees-affected-by-ai-continue-hiring-freshers-101796471378383.html",
+        "source": "Daily Star",
+        "title": "Why sending messages into space could trigger attack on Earth from conquering aliens",
+        "url": "https://www.dailystar.co.uk/news/weird-news/sending-messages-space-could-trigger-37938568",
         "kind": "일반 뉴스",
         "result": "버림(일반 뉴스)"
       },
       {
         "source": "Hindustan Times",
-        "title": "Laid-off Meta employee leaves US for South Korea to save money, launches his own startup",
-        "url": "https://www.hindustantimes.com/trending/laidoff-meta-employee-leaves-us-for-south-korea-to-save-money-launches-his-own-startup-101796464977968.html",
-        "kind": "사람·도전",
-        "result": "버림(국내)"
-      },
-      {
-        "source": "Hindustan Times",
-        "title": "Kiran Mazumdar-Shaw shares take on WEF's Future of Jobs Report, says ‘AI may create as many jobs as it displaces’",
-        "url": "https://www.hindustantimes.com/trending/kiran-mazumdar-shaw-shares-take-on-wefs-future-of-jobs-report-says-ai-may-create-as-many-jobs-as-it-displaces-101796458869370.html",
+        "title": "Air India responds after passenger flags pilot’s conduct on Kolkata-Delhi flight: ‘The flight operated and landed normally’",
+        "url": "https://www.hindustantimes.com/trending/air-india-responds-after-passenger-flags-pilot-s-conduct-on-kolkata-delhi-flight-the-flight-operated-and-landed-normally-101796573077913.html",
         "kind": "일반 뉴스",
         "result": "버림(일반 뉴스)"
       },
       {
         "source": "Hindustan Times",
-        "title": "Elon Musk praises Google Gemini 4 Neon after Sundar Pichai reveals 100 trillion token milestone",
-        "url": "https://www.hindustantimes.com/trending/elon-musk-praises-google-gemini-4-neon-after-sundar-pichai-reveals-100-trillion-token-milestone-101796443785612.html",
+        "title": "Lost Pearl Harbor telegram announcing Japanese attack recovered after nearly 85 years",
+        "url": "https://www.hindustantimes.com/trending/lost-pearl-harbor-telegram-announcing-japanese-attack-recovered-after-nearly-85-years-101796542381441.html",
         "kind": "일반 뉴스",
         "result": "버림(일반 뉴스)"
       },
       {
         "source": "Vice",
-        "title": "Scientists Have Found a Troubling Link Between Herpes and Alzheimer’s Disease",
-        "url": "https://www.vice.com/en/article/scientists-have-found-a-troubling-link-between-herpes-and-alzheimers-disease/",
+        "title": "How China Is Trying to Clean Up Its Internet’s AI Slop Problem (And Why It’s Targeting Soap Operas)",
+        "url": "https://www.vice.com/en/article/how-china-is-trying-to-clean-up-its-internets-ai-slop-problem-and-why-its-targeting-soap-operas/",
         "kind": "일반 뉴스",
         "result": "버림(일반 뉴스)"
       },
       {
         "source": "Vice",
-        "title": "Scientists Just Invented Paint That Gets Its Color Without Using a Single Pigment. Here’s How It Works.",
-        "url": "https://www.vice.com/en/article/scientists-just-invented-paint-that-gets-its-color-without-using-a-single-pigment-heres-how-it-works/",
+        "title": "Researchers Use AI Facial Tracking To Spot Unhappy Marriages. Here’s How It Works.",
+        "url": "https://www.vice.com/en/article/researchers-use-ai-facial-tracking-to-spot-unhappy-marriages-heres-how-it-works/",
         "kind": "일반 뉴스",
         "result": "버림(일반 뉴스)"
       },
       {
         "source": "Vice",
-        "title": "AI Is Taking Over Santa Claus Hotlines, and It’s Every Bit as Depressing as It Sounds",
-        "url": "https://www.vice.com/en/article/ai-is-taking-over-santa-claus-hotlines-and-its-every-bit-as-depressing-as-it-sounds/",
+        "title": "Does Skipping Breakfast Actually Make You Dumber? Here’s What the Science Says.",
+        "url": "https://www.vice.com/en/article/does-skipping-breakfast-actually-make-you-dumber-heres-what-the-science-says/",
         "kind": "일반 뉴스",
         "result": "버림(일반 뉴스)"
       },
       {
         "source": "Vice",
-        "title": "How Much Fighting Is Too Much in a Relationship? Here’s What a Psychologist Says.",
-        "url": "https://www.vice.com/en/article/how-much-fighting-is-too-much-in-a-relationship-heres-what-a-psychologist-says/",
+        "title": "What Is ‘The Singularity’ and Should You Be Afraid?",
+        "url": "https://www.vice.com/en/article/what-is-the-singularity-and-should-you-be-afraid/",
+        "kind": "일반 뉴스",
+        "result": "버림(일반 뉴스)"
+      },
+      {
+        "source": "Vice",
+        "title": "Is Fortnite Infinite a New Game? Player Count Graph Explained",
+        "url": "https://www.vice.com/en/article/is-fortnite-infinite-a-new-game-player-count-graph/",
+        "kind": "일반 뉴스",
+        "result": "버림(일반 뉴스)"
+      },
+      {
+        "source": "Vice",
+        "title": "All Investigate the Photos Locations in GTA 6 – Serial Killer Quest Explained",
+        "url": "https://www.vice.com/en/article/gta-6-investigate-the-photos-locations/",
+        "kind": "일반 뉴스",
+        "result": "버림(일반 뉴스)"
+      },
+      {
+        "source": "Good News Network",
+        "title": "Father Joe’s Villages Breaks Ground on 124 Affordable Homes in Downtown San Diego",
+        "url": "https://www.goodnewsnetwork.org/father-joes-villages-launches-124-affordable-homes-in-san-diego/",
         "kind": "일반 뉴스",
         "result": "버림(일반 뉴스)"
       },
       {
         "source": "서울신문",
-        "title": "이란군 “美 F-16이 또 다른 F-16 격추”…미국 ‘팀킬’이었나",
-        "url": "https://www.seoul.co.kr/news/newsView.php?id=20261205500025",
+        "title": "트럼프에 등 돌린 공화… 11명 이탈 땐 탄핵 가시화",
+        "url": "https://www.seoul.co.kr/news/newsView.php?id=20261207008002",
         "kind": "일반 뉴스",
         "result": "버림(일반 뉴스)"
       },
       {
         "source": "서울신문",
-        "title": "트럼프 압박에도…SK하닉, 60조원 美 투자계획 철회한 이유",
-        "url": "https://www.seoul.co.kr/news/newsView.php?id=20261205500022",
+        "title": "“30m 코앞에서 물대포 직격”…남중국해서 1시간 넘게 벌어진 中·필리핀 아찔한 대치 [밀리터리노트]",
+        "url": "https://www.seoul.co.kr/news/newsView.php?id=20261206500119",
         "kind": "일반 뉴스",
         "result": "버림(일반 뉴스)"
       },
       {
         "source": "서울신문",
-        "title": "“日 당뇨환자 걱정된다” 한국인 싹쓸이에 마운자로 제조사도 ‘경고’",
-        "url": "https://www.seoul.co.kr/news/newsView.php?id=20261205500021",
+        "title": "‘AI 19금 여친’에 홀딱 빠진 남성들…대화 45%에 숨은 ‘반전’ [월드픽]",
+        "url": "https://www.seoul.co.kr/news/newsView.php?id=20261206500042",
         "kind": "일반 뉴스",
         "result": "버림(일반 뉴스)"
       },
       {
         "source": "서울신문",
-        "title": "미 F-16, 호르무즈 인근서 추락 “이란군 미사일에 격추된 듯”…‘조용한 전쟁’ 격화 [배틀라인]",
-        "url": "https://www.seoul.co.kr/news/newsView.php?id=20261205500019",
+        "title": "여수시 오천산단 공장 화재 발생…다량의 연기 퍼져",
+        "url": "https://www.seoul.co.kr/news/newsView.php?id=20261207500030",
         "kind": "일반 뉴스",
         "result": "버림(일반 뉴스)"
       },
       {
         "source": "서울신문",
-        "title": "충남 고교서 중간고사 ‘AI 부정’ 인증글…경찰 수사 착수",
-        "url": "https://www.seoul.co.kr/news/newsView.php?id=20261206500019",
-        "kind": "비극·범죄",
-        "result": "버림(국내)"
-      },
-      {
-        "source": "서울신문",
-        "title": "해남군, 국·시비 3,901억 확보… 박지원 의원 초청 정책간담회 개최",
-        "url": "https://www.seoul.co.kr/news/newsView.php?id=20261206500015",
+        "title": "이경수 코스맥스 회장 금탑산업훈장… 업계 최초 ‘3억불 수출의 탑’",
+        "url": "https://www.seoul.co.kr/news/newsView.php?id=20261207500025",
         "kind": "일반 뉴스",
         "result": "버림(일반 뉴스)"
       },
       {
         "source": "서울신문",
-        "title": "“호남 반도체 ‘법·예산 선투자’에 사활 걸어야”",
-        "url": "https://www.seoul.co.kr/news/newsView.php?id=20261206500014",
+        "title": "수중드론 띄우고 마약수사과 신설…해경청,  해상 마약 원천 차단 전면전",
+        "url": "https://www.seoul.co.kr/news/newsView.php?id=20261207500024",
         "kind": "일반 뉴스",
         "result": "버림(일반 뉴스)"
       },
       {
         "source": "서울신문",
-        "title": "대구·경북 곳곳에 폭우…캠핑카 고립 후 시민 3명 구조",
-        "url": "https://www.seoul.co.kr/news/newsView.php?id=20261206500011",
+        "title": "BBQ, 남아공 이어 동아프리카 4개국 진출… K치킨 영토 넓힌다",
+        "url": "https://www.seoul.co.kr/news/newsView.php?id=20261207500018",
         "kind": "일반 뉴스",
         "result": "버림(일반 뉴스)"
       },
       {
         "source": "서울신문",
-        "title": "광주·전남에 낙뢰 432회 폭우…고속도로 빗길 사고 잇따라",
-        "url": "https://www.seoul.co.kr/news/newsView.php?id=20261206500010",
+        "title": "“자살 고위험군 발굴부터 사후관리까지… 관건은 부처 간 공조”",
+        "url": "https://www.seoul.co.kr/news/newsView.php?id=20261207014001",
         "kind": "일반 뉴스",
         "result": "버림(일반 뉴스)"
       },
       {
         "source": "서울신문",
-        "title": "“광주중앙공원을 첫 국가도시공원으로” 시민 걷기행사",
-        "url": "https://www.seoul.co.kr/news/newsView.php?id=20261206500009",
-        "kind": "발견·장소",
-        "result": "버림(국내)"
-      },
-      {
-        "source": "서울신문",
-        "title": "나주시, 내년 국비 5552억 확정… 5년 연속 ‘국고 증액’ 결실",
-        "url": "https://www.seoul.co.kr/news/newsView.php?id=20261206500008",
+        "title": "영끌해 산 집, 더이상 이자 낼 돈이 없다...주담대 연체 1.8조",
+        "url": "https://www.seoul.co.kr/news/newsView.php?id=20261206500115",
         "kind": "일반 뉴스",
         "result": "버림(일반 뉴스)"
       },
       {
         "source": "서울신문",
-        "title": "제주 강풍에 항공편 52편 결항·183편 지연… 간판 떨어지고 지붕 날아가",
-        "url": "https://www.seoul.co.kr/news/newsView.php?id=20261206500007",
+        "title": "로보택시 경쟁, 기술서 운영 생태계로…車업계 “차량·기술·플랫폼·운송 함께 키워야”",
+        "url": "https://www.seoul.co.kr/news/newsView.php?id=20261206500113",
         "kind": "일반 뉴스",
         "result": "버림(일반 뉴스)"
       },
       {
         "source": "서울신문",
-        "title": "“주차 중 페달 착각” 70대가 몰던 SUV, 음식점 대기실로 돌진",
-        "url": "https://www.seoul.co.kr/news/newsView.php?id=20261205500027",
-        "kind": "비극·범죄",
-        "result": "버림(국내)"
-      },
-      {
-        "source": "서울신문",
-        "title": "‘대한민국 AI 수도 충남’ 민간 동참…인재 양성·교육 확대",
-        "url": "https://www.seoul.co.kr/news/newsView.php?id=20261205500026",
+        "title": "물가 반영하니 20대 실질임금 5년새 ‘뒷걸음질’…비정규직·저임금 청년층부터 타격",
+        "url": "https://www.seoul.co.kr/news/newsView.php?id=20261206500110",
         "kind": "일반 뉴스",
         "result": "버림(일반 뉴스)"
-      },
-      {
-        "source": "서울신문",
-        "title": "냉전 속 태동한 영문 학술지…경남대 ‘Asian Perspective’ 창간 50주년",
-        "url": "https://www.seoul.co.kr/news/newsView.php?id=20261205500024",
-        "kind": "일반 뉴스",
-        "result": "버림(일반 뉴스)"
-      },
-      {
-        "source": "서울신문",
-        "title": "토스트 굽는 영상 올리자 ‘500만원’ 포상…‘천만뷰’ 화제의 알바생 정체",
-        "url": "https://www.seoul.co.kr/news/newsView.php?id=20261205500023",
-        "kind": "사람·도전",
-        "result": "버림(국내)"
-      },
-      {
-        "source": "서울신문",
-        "title": "캠핑장서 앉아있던 어린이 3명 SUV에 치여…6세 여아 사망",
-        "url": "https://www.seoul.co.kr/news/newsView.php?id=20261205500020",
-        "kind": "비극·범죄",
-        "result": "버림(국내)"
       }
     ],
     "heats": [
       {
-        "size": 16,
+        "size": 18,
         "picks": [
           {
-            "source": "Hindustan Times",
-            "title": "Vietnamese man rescues unconscious biker from railway tracks seconds before train arrives, discovers he is an old friend",
-            "url": "https://www.hindustantimes.com/trending/vietnamese-man-rescues-unconscious-biker-from-railway-tracks-seconds-before-train-arrives-discovers-he-is-an-old-friend-101796465264593.html",
+            "source": "Good News Network",
+            "title": "Teen Makes $20k Repairing and Reselling Gaming Consoles–And Learned it All on YouTube",
+            "url": "https://www.goodnewsnetwork.org/teen-makes-20k-repairing-and-reselling-gaming-consoles/",
             "kind": "사람·도전",
-            "event": "vietnam-railway-rescue-heroism",
-            "reason": "실제로 일어난 일이며, 기차가 곧 지나갈 때 무의식 상태의 오토바이 운전자를 구한 베트남 남성의 이야기로, 구출 후 그가 오랜 친구임을 알게 되어 훈훈하고 감동적이다. 누가, 어디서, 무엇을 했는지가 분명히 나온다.",
+            "event": "teen-gaming-console-business",
+            "reason": "10대가 유튜브로 독학해 고장 난 게임기를 수리하고 되팔아 2만 달러를 벌었다는 이야기로, 젊은 직장인들이 흥미롭게 읽을 만한 신기하고 훈훈한 성공 사례이다.",
             "result": "통과"
           },
           {
             "source": "Hindustan Times",
-            "title": "Skydiver misses landing target in UK, gets stranded in tree before being rescued by firefighters",
-            "url": "https://www.hindustantimes.com/trending/skydiver-misses-landing-target-in-uk-gets-stranded-in-tree-before-being-rescued-by-firefighters-101796479830443.html",
+            "title": "Amazon delivery driver sings Christmas song outside customer’s home in US, strangers raise over $4,000 for him",
+            "url": "https://www.hindustantimes.com/trending/us/amazon-delivery-driver-sings-christmas-song-outside-customer-s-home-in-us-strangers-raise-over-4-000-for-him-101796604321320.html",
             "kind": "사람·도전",
-            "event": "uk-skydiver-tree-rescue",
-            "reason": "영국에서 스카이다이버가 착지 목표를 놓쳐 나무에 갇히고 소방관에게 구조된 실제 사건으로, 처음 들으면 '진짜?'라는 반응이 나올 만한 신기한 이야기이다.",
-            "result": "통과"
-          },
-          {
-            "source": "Hindustan Times",
-            "title": "Vlogger thinks Ukrainian man is filming Goa beach litter to mock India, sees him cleaning up instead",
-            "url": "https://www.hindustantimes.com/trending/vlogger-thinks-ukrainian-man-is-filming-goa-beach-litter-to-mock-india-sees-him-cleaning-up-instead-101796458183596.html",
-            "kind": "사람·도전",
-            "event": "india-goa-beach-cleanup-misunderstanding",
-            "reason": "인도 고아 해변에서 우크라이나 남성이 쓰레기를 촬영해 인도를 조롱하는 줄 알았는데 실제로는 청소하는 모습을 보고 함께 청소에 참여한 이야기로, 훈훈하고 남에게 말해주고 싶은 내용이다.",
-            "result": "통과"
-          },
-          {
-            "source": "Daily Star",
-            "title": "Woman died for 11 minutes and will 'never get over' what she saw in afterlife",
-            "url": "https://www.dailystar.co.uk/news/weird-news/woman-died-11-minutes-never-37947024",
-            "kind": "사람·도전",
-            "event": "uk-afterlife-experience",
-            "reason": "영국 여성의 임상적 사망 후 11분간의 사후세계 체험 이야기로, 신기하고 오싹한 이야기이며 누가 어디서 무엇을 했는지가 분명히 나온다.",
-            "result": "통과"
-          },
-          {
-            "source": "Hindustan Times",
-            "title": "From selling his father's shoes on eBay at 12 to building a $4.1 billion AI company: The story of Ali Ansari",
-            "url": "https://www.hindustantimes.com/trending/from-selling-his-fathers-shoes-on-ebay-at-12-to-building-a-4-1-billion-ai-company-the-story-of-ali-ansari-101796474664346.html",
-            "kind": "사람·도전",
-            "event": "us-ai-entrepreneur-success",
-            "reason": "미국에서 12살에 아버지 신발을 팔던 소년이 41억 달러 규모 AI 회사를 세운 성공 스토리로, 실제 인물과 사건이 분명하며 훈훈하고 흥미롭다.",
-            "result": "통과"
-          },
-          {
-            "source": "Hindustan Times",
-            "title": "Madhuri Dixit celebrates son’s Y Combinator win and the internet brings its best jokes",
-            "url": "https://www.hindustantimes.com/trending/madhuri-dixit-celebrates-son-s-y-combinator-win-and-the-internet-brings-its-best-jokes-101796448492574.html",
-            "kind": "연예·운세",
-            "event": "india-ycombinator-ai-startup",
-            "reason": "인도 배우 마두리 딕싯의 아들이 AI 기반 스타트업으로 Y Combinator 지원을 받은 이야기로, 실제 인물과 사건이 분명하며 훈훈하고 흥미롭다.",
+            "event": "amazon-driver-christmas-song",
+            "reason": "미국 아마존 배달원이 크리스마스 노래를 부르는 영상이 화제가 되어 낯선 사람들이 4,000달러 이상을 모금해준 훈훈한 이야기로, 직장인들이 점심시간에 읽기 좋은 따뜻한 뉴스이다.",
             "result": "통과"
           },
           {
             "source": "서울신문",
-            "title": "“마시던 밀크티 속 ‘도마뱀붙이’ 한 마리가 통째로”…대만 ‘발칵’ [월드픽]",
-            "url": "https://www.seoul.co.kr/news/newsView.php?id=20261206500029",
-            "kind": "음식·물건",
-            "event": "taiwan-milktea-gecko-incident",
-            "reason": "대만 유명 음식점에서 손님이 마시던 밀크티 속에 도마뱀붙이가 들어있는 실제 사건으로, 처음 들으면 '진짜?'라는 반응이 나올 만한 신기하고 웃긴 이야기이다. 누가, 어디서, 무엇을 했는지가 분명히 나온다.",
+            "title": "“축구공이 아들 살렸다”…배에 공 맞은 6살, 검사해보니 ‘4기 암’ [월드픽]",
+            "url": "https://www.seoul.co.kr/news/newsView.php?id=20261206500069",
+            "kind": "사람·도전",
+            "event": "soccer-ball-cancer-discovery",
+            "reason": "호주 6살 아이가 축구공에 맞아 4기 암을 조기 발견해 치료받은 놀랍고 감동적인 이야기로, 직장인들이 주변에 공유하고 싶어할 만한 훈훈한 사건이다.",
+            "result": "통과"
+          },
+          {
+            "source": "서울신문",
+            "title": "“AI 알려준 지름길로 가다 죽을 뻔”…7.6m 아래로 추락한 美등산객 [월드픽]",
+            "url": "https://www.seoul.co.kr/news/newsView.php?id=20261206500050",
+            "kind": "사람·도전",
+            "event": "ai-hiking-accident",
+            "reason": "미국 등산객이 AI가 알려준 지름길을 따라가다 절벽 아래로 추락한 실제 사건으로, 신기하고 오싹한 이야기라 흥미를 끌기에 충분하다.",
+            "result": "통과"
+          },
+          {
+            "source": "Daily Star",
+            "title": "Author who experienced 'full physical death' in car crash 'met mysterious figure'",
+            "url": "https://www.dailystar.co.uk/news/weird-news/experienced-full-physical-death-met-37949877",
+            "kind": "사람·도전",
+            "event": "author-near-death-experience",
+            "reason": "차 사고로 완전한 육체적 죽음을 경험한 작가가 신비한 존재를 만났다는 이야기로, 신기하고 흥미로운 초자연적 체험 사례이다.",
+            "result": "통과"
+          },
+          {
+            "source": "Hindustan Times",
+            "title": "NASA astronaut Anil Menon completes 42.2-km marathon aboard International Space Station",
+            "url": "https://www.hindustantimes.com/trending/nasa-astronaut-anil-menon-completes-42-2-km-marathon-aboard-international-space-station-101796535876520.html",
+            "kind": "사람·도전",
+            "event": "iss-marathon",
+            "reason": "NASA 우주비행사가 국제우주정거장에서 마라톤을 완주한 이야기로, 신기하고 흥미로운 우주 관련 뉴스이다.",
+            "result": "통과"
+          },
+          {
+            "source": "Daily Star",
+            "title": "People are 'today years old' after finally realising what WD-40 means",
+            "url": "https://www.dailystar.co.uk/real-life/people-today-years-old-after-37944517",
+            "kind": "사람·도전",
+            "event": "wd40-meaning",
+            "reason": "많은 사람이 WD-40의 뜻을 이제야 알게 되었다는 재미있고 신기한 상식 뉴스로, 가볍게 읽기 좋다.",
+            "result": "통과"
+          },
+          {
+            "source": "Hindustan Times",
+            "title": "Botswana's 1,098-carat Star diamond to go on world tour before Geneva auction in 2027",
+            "url": "https://www.hindustantimes.com/trending/botswanas-1-098-carat-star-diamond-to-go-on-world-tour-before-geneva-auction-in-2027-101796525768802.html",
+            "kind": "발견·장소",
+            "event": "botswana-star-diamond",
+            "reason": "보츠와나에서 발견된 1,098캐럿 다이아몬드가 세계 투어를 앞두고 있다는 신기한 보석 관련 뉴스로, 흥미를 끌 만하다.",
             "result": "통과"
           }
         ]
       },
       {
-        "size": 15,
+        "size": 17,
         "picks": [
           {
             "source": "Hindustan Times",
-            "title": "Malaysians turn CCTV footage of exam paper leak suspect into mock trigonometry question",
-            "url": "https://www.hindustantimes.com/trending/malaysians-turn-cctv-footage-of-exam-paper-leak-suspect-into-mock-trigonometry-question-101796485755413.html",
+            "title": "Australian teenager stranded at sea for around 8 hours after losing jet ski key, rescued after firing his last flare",
+            "url": "https://www.hindustantimes.com/trending/australian-teenager-stranded-at-sea-for-around-8-hours-after-losing-jet-ski-key-rescued-after-firing-his-last-flare-101796607137399.html",
             "kind": "사람·도전",
-            "event": "malaysia-exam-leak-mock-question",
-            "reason": "말레이시아에서 시험지 유출 용의자의 CCTV 영상을 삼각법 문제로 만든 사건은 신기하고 웃긴 이야기로, 직장인들이 점심시간에 가볍게 읽고 주변에 이야기하기 좋습니다. 누가, 어디서, 무엇을 했는지가 분명히 나옵니다.",
+            "event": "australia-teenager-sea-rescue",
+            "reason": "호주 10대가 제트스키 키를 잃어 바다에 8시간 동안 고립되었다가 마지막 신호탄을 쏘아 구조된 사건으로, 실제로 일어난 일이며 긴박하고 흥미로운 이야기라 점심시간에 읽기 좋다.",
             "result": "통과"
           },
           {
             "source": "Hindustan Times",
-            "title": "World's tallest Christmas tree was so tall it needed its own aircraft-warning lights",
-            "url": "https://www.hindustantimes.com/trending/worlds-tallest-christmas-tree-was-so-tall-it-needed-its-own-aircraft-warning-lights-101796520367642.html",
-            "kind": "발견·장소",
-            "event": "world-tallest-christmas-tree",
-            "reason": "1950년에 세계에서 가장 큰 크리스마스 트리가 비행기 경고등까지 필요할 정도로 높았다는 사실은 처음 들으면 '진짜?' 소리가 나오는 신기한 이야기입니다. 명확한 장소와 사건이 나와 있습니다.",
+            "title": "Woman buys abandoned house in rural Japan for $12,000 after travelling to 50 countries",
+            "url": "https://www.hindustantimes.com/trending/i-found-a-place-i-didn-t-want-to-leave-woman-buys-abandoned-house-in-rural-japan-for-12000-101796550628296.html",
+            "kind": "사람·도전",
+            "event": "japan-abandoned-house-purchase",
+            "reason": "여성이 50개국을 여행한 후 일본 시골의 버려진 집을 1만 2천 달러에 산 이야기로, 신기하고 훈훈한 내용이며 누가 어디서 무엇을 했는지 명확하다.",
             "result": "통과"
           },
           {
             "source": "Good News Network",
-            "title": "UK’s ‘Best Boss’ Stuns Employees with VERY Generous Christmas Gifts (WATCH)",
-            "url": "https://www.goodnewsnetwork.org/uk-best-boss-stuns-employees-with-very-generous-christmas-gifts/",
+            "title": "Amazon Delivery Driver who Sang a Christmas Greeting to Doorbell Cam Gets Huge Surprise (MUST-SEE)",
+            "url": "https://www.goodnewsnetwork.org/amazon-driver-who-sang-christmas-greeting-to-camera-gets-huge-surprise/",
             "kind": "사람·도전",
-            "event": "uk-best-boss-christmas-gifts",
-            "reason": "영국의 '최고의 상사'가 직원들에게 엄청난 크리스마스 선물을 준 이야기는 훈훈하고 남에게 자랑하고 싶은 내용입니다. 누가 어디서 무엇을 했는지가 분명합니다.",
-            "result": "통과"
-          },
-          {
-            "source": "Good News Network",
-            "title": "Pub Turns Car Crash Damage into Hilarious Festive Display",
-            "url": "https://www.goodnewsnetwork.org/pub-turns-car-crash-damage-into-hilarious-festive-display/",
-            "kind": "사람·도전",
-            "event": "pub-car-crash-festive-display",
-            "reason": "영국의 한 펍이 차 사고로 생긴 피해를 재미있는 크리스마스 장식으로 바꾼 이야기는 웃기고 신기한 사례로, 직장인들이 점심시간에 읽기 좋습니다. 누가 어디서 무엇을 했는지가 명확합니다.",
-            "result": "통과"
-          },
-          {
-            "source": "Hindustan Times",
-            "title": "Melbourne teacher builds world's smallest film camera measuring just 2.48 cm that can take pictures",
-            "url": "https://www.hindustantimes.com/trending/melbourne-teacher-builds-worlds-smallest-film-camera-measuring-just-2-48-cm-that-can-take-pictures-101796453611929.html",
-            "kind": "사람·도전",
-            "event": "world-smallest-film-camera",
-            "reason": "호주 멜버른의 교사가 세계에서 가장 작은 필름 카메라를 만든 이야기는 신기하고 흥미로운 기술 이야기지만, 일반적인 기술 소식과 달리 개인의 도전과 성취가 분명해 읽을 만합니다.",
+            "event": "amazon-driver-christmas-surprise",
+            "reason": "아마존 배달원이 크리스마스 인사를 노래하다가 큰 선물을 받은 훈훈한 이야기로, 웃기고 남에게 말해주고 싶은 내용이다.",
             "result": "통과"
           },
           {
             "source": "Daily Star",
-            "title": "Woman died for two minutes and what she saw in afterlife changed her forever",
-            "url": "https://www.dailystar.co.uk/news/weird-news/woman-died-two-minutes-what-37948027",
+            "title": "Woman who 'died' says she knows what happens after death – and it's a 'relief'",
+            "url": "https://www.dailystar.co.uk/news/weird-news/woman-who-died-says-knows-37942388",
             "kind": "사람·도전",
-            "event": "woman-afterlife-experience",
-            "reason": "그리스 병원에서 2분간 임사체험을 한 여성이 경험한 이야기는 오싹하고 신기한 이야기로, 직장인들이 점심시간에 흥미롭게 읽을 수 있습니다. 누가 어디서 무엇을 했는지가 분명합니다.",
+            "event": "near-death-experience-story",
+            "reason": "죽음 직전 경험을 한 여성이 사후 세계에 대해 이야기하는 신기하고 흥미로운 이야기로, 실제 인물과 사건이 분명하다.",
             "result": "통과"
           },
           {
-            "source": "Good News Network",
-            "title": "New Hope for World’s Most Threatened Bird–the Fatu Hiva Monarch–as 4 Chicks Boost the Total to 22",
-            "url": "https://www.goodnewsnetwork.org/new-hope-for-worlds-most-threatened-bird-the-fatu-hiva-monarch/",
+            "source": "Hindustan Times",
+            "title": "US school takes Class 8 students on two-week trip to Antarctica to work as citizen scientists",
+            "url": "https://www.hindustantimes.com/trending/us/us-school-takes-class-8-students-on-two-week-trip-to-antarctica-to-work-as-citizen-scientists-101796532604852.html",
+            "kind": "사람·도전",
+            "event": "us-students-antarctica-trip",
+            "reason": "미국 학생들이 남극으로 2주간 탐사 여행을 간 이야기로, 신기하고 긍정적인 내용이며 누가 어디서 무엇을 했는지 명확하다.",
+            "result": "통과"
+          },
+          {
+            "source": "Hindustan Times",
+            "title": "‘I know what it's like to need help’: UK man who lived in car with daughter now works at food charity",
+            "url": "https://www.hindustantimes.com/trending/i-know-what-its-like-to-need-help-uk-man-who-lived-in-car-with-daughter-now-works-at-food-charity-101796546812189.html",
+            "kind": "사람·도전",
+            "event": "uk-man-food-charity",
+            "reason": "차에서 딸과 살던 영국 남성이 음식 자선단체에서 일하게 된 훈훈한 이야기로, 실제 인물과 사건이 분명하며 남에게 전하고 싶은 내용이다.",
+            "result": "통과"
+          },
+          {
+            "source": "서울신문",
+            "title": "“귓속에 바퀴벌레가!” 기겁했는데…정체는 양파처럼 쌓인 ‘거대 ○○’ [월드픽]",
+            "url": "https://www.seoul.co.kr/news/newsView.php?id=20261206500086",
             "kind": "동물",
-            "event": "fatu-hiva-monarch-conservation",
-            "reason": "세계에서 가장 위협받는 새인 파투 히바 군주새의 번식 성공 소식은 훈훈하고 희망적인 이야기로, 직장인들이 점심시간에 읽기 좋습니다. 누가 어디서 무엇을 했는지가 분명합니다.",
+            "event": "taiwan-ear-wax-story",
+            "reason": "대만 여성의 귀에서 바퀴벌레로 오해받은 거대한 귀지 덩어리가 발견된 신기하고 웃긴 사건으로, 누가 어디서 무엇을 했는지 분명하다.",
+            "result": "통과"
+          },
+          {
+            "source": "Hindustan Times",
+            "title": "US woman quits corporate job, invests $30,000 to turn lifelong bookstore dream into reality",
+            "url": "https://www.hindustantimes.com/trending/us/us-woman-quits-corporate-job-invests-30-000-to-turn-lifelong-bookstore-dream-into-reality-101796561188604.html",
+            "kind": "사람·도전",
+            "event": "us-woman-bookstore-dream",
+            "reason": "미국 여성이 직장을 그만두고 평생 꿈인 서점을 열기 위해 투자한 이야기로, 실제 인물과 사건이 분명하며 훈훈하고 영감을 주는 내용이다.",
             "result": "통과"
           }
         ]
@@ -344,114 +333,135 @@
     ],
     "final": [
       {
-        "source": "Hindustan Times",
-        "title": "Vietnamese man rescues unconscious biker from railway tracks seconds before train arrives, discovers he is an old friend",
-        "url": "https://www.hindustantimes.com/trending/vietnamese-man-rescues-unconscious-biker-from-railway-tracks-seconds-before-train-arrives-discovers-he-is-an-old-friend-101796465264593.html",
+        "source": "Good News Network",
+        "title": "Amazon Delivery Driver who Sang a Christmas Greeting to Doorbell Cam Gets Huge Surprise (MUST-SEE)",
+        "url": "https://www.goodnewsnetwork.org/amazon-driver-who-sang-christmas-greeting-to-camera-gets-huge-surprise/",
         "kind": "사람·도전",
-        "event": "vietnam-rescue-old-friend",
-        "reason": "실제로 일어난 일이며, 극적으로 친구의 생명을 구한 이야기라서 '진짜?' 소리가 나고 훈훈해 남에게 말해주고 싶다. 누가, 어디서, 무엇을 했는지 분명히 나온다.",
+        "event": "amazon-delivery-driver-christmas-song",
+        "reason": "미국 조지아주에서 아마존 배달 기사가 크리스마스 인사를 노래하다가 가족의 선물로 감동받은 이야기로, 실제로 일어난 일이며 훈훈하고 남에게 이야기해주고 싶은 내용이다.",
+        "result": "최근 발행"
+      },
+      {
+        "source": "Hindustan Times",
+        "title": "Amazon delivery driver sings Christmas song outside customer’s home in US, strangers raise over $4,000 for him",
+        "url": "https://www.hindustantimes.com/trending/us/amazon-delivery-driver-sings-christmas-song-outside-customer-s-home-in-us-strangers-raise-over-4-000-for-him-101796604321320.html",
+        "kind": "사람·도전",
+        "event": "amazon-delivery-driver-christmas-song",
+        "reason": "같은 사건으로, 미국에서 배달 기사가 노래한 영상이 화제가 되어 모금이 이루어진 훈훈한 이야기이다.",
+        "result": "같은 사건"
+      },
+      {
+        "source": "Hindustan Times",
+        "title": "Australian teenager stranded at sea for around 8 hours after losing jet ski key, rescued after firing his last flare",
+        "url": "https://www.hindustantimes.com/trending/australian-teenager-stranded-at-sea-for-around-8-hours-after-losing-jet-ski-key-rescued-after-firing-his-last-flare-101796607137399.html",
+        "kind": "사람·도전",
+        "event": "australian-teenager-sea-rescue",
+        "reason": "호주 10대 소년이 제트스키 키를 잃어 바다에 8시간 동안 고립되었다가 마지막 신호탄으로 구조된 실제 사건으로, 신기하고 남에게 이야기할 만하다.",
+        "result": "선정"
+      },
+      {
+        "source": "서울신문",
+        "title": "“축구공이 아들 살렸다”…배에 공 맞은 6살, 검사해보니 ‘4기 암’ [월드픽]",
+        "url": "https://www.seoul.co.kr/news/newsView.php?id=20261206500069",
+        "kind": "사람·도전",
+        "event": "australian-boy-saved-by-soccer-ball",
+        "reason": "호주에서 6살 소년이 축구공에 맞아 숨겨진 암이 발견되어 치료받은 훈훈하고 놀라운 실제 이야기이다.",
+        "result": "선정"
+      },
+      {
+        "source": "서울신문",
+        "title": "“AI 알려준 지름길로 가다 죽을 뻔”…7.6m 아래로 추락한 美등산객 [월드픽]",
+        "url": "https://www.seoul.co.kr/news/newsView.php?id=20261206500050",
+        "kind": "사람·도전",
+        "event": "us-hiker-falls-following-ai",
+        "reason": "미국에서 AI가 알려준 지름길을 따라가다 절벽 아래로 추락한 등산객이 15시간 만에 구조된 실제 사건으로, 신기하고 오싹한 이야기이다.",
         "result": "선정"
       },
       {
         "source": "Hindustan Times",
-        "title": "Malaysians turn CCTV footage of exam paper leak suspect into mock trigonometry question",
-        "url": "https://www.hindustantimes.com/trending/malaysians-turn-cctv-footage-of-exam-paper-leak-suspect-into-mock-trigonometry-question-101796485755413.html",
+        "title": "Woman buys abandoned house in rural Japan for $12,000 after travelling to 50 countries",
+        "url": "https://www.hindustantimes.com/trending/i-found-a-place-i-didn-t-want-to-leave-woman-buys-abandoned-house-in-rural-japan-for-12000-101796550628296.html",
         "kind": "사람·도전",
-        "event": "malaysia-exam-leak-humor",
-        "reason": "실제 사건을 유머러스하게 다뤄 웃기고 신기하며, 누가 어디서 무엇을 했는지 분명히 나온다. 직장인 점심시간 가벼운 읽을거리로 적합하다.",
+        "event": "woman-buys-abandoned-house-japan",
+        "reason": "일본 시골에서 5만 달러 이하로 버려진 집을 산 여성의 실제 이야기로, 신기하고 남에게 이야기할 만하다.",
         "result": "선정"
       },
       {
         "source": "Good News Network",
-        "title": "Pub Turns Car Crash Damage into Hilarious Festive Display",
-        "url": "https://www.goodnewsnetwork.org/pub-turns-car-crash-damage-into-hilarious-festive-display/",
+        "title": "Teen Makes $20k Repairing and Reselling Gaming Consoles–And Learned it All on YouTube",
+        "url": "https://www.goodnewsnetwork.org/teen-makes-20k-repairing-and-reselling-gaming-consoles/",
         "kind": "사람·도전",
-        "event": "uk-pub-car-crash-display",
-        "reason": "실제 사고 후 유쾌하게 대처한 이야기로 웃기고 훈훈하며, 누가 어디서 무엇을 했는지 분명히 나온다.",
-        "result": "선정"
-      },
-      {
-        "source": "Good News Network",
-        "title": "UK’s ‘Best Boss’ Stuns Employees with VERY Generous Christmas Gifts (WATCH)",
-        "url": "https://www.goodnewsnetwork.org/uk-best-boss-stuns-employees-with-very-generous-christmas-gifts/",
-        "kind": "사람·도전",
-        "event": "uk-best-boss-christmas-gifts",
-        "reason": "훈훈하고 남에게 자랑하고 싶은 이야기이며, 누가 어디서 무엇을 했는지 분명히 나온다. 같은 나라 이야기지만 다른 사건이라 허용한다.",
+        "event": "teen-earnings-gaming-consoles",
+        "reason": "유튜브로 독학해 고장난 게임기를 수리해 2만 달러를 번 10대 소년의 실제 이야기로, 신기하고 훈훈하다.",
         "result": "선정"
       },
       {
         "source": "Hindustan Times",
-        "title": "Melbourne teacher builds world's smallest film camera measuring just 2.48 cm that can take pictures",
-        "url": "https://www.hindustantimes.com/trending/melbourne-teacher-builds-worlds-smallest-film-camera-measuring-just-2-48-cm-that-can-take-pictures-101796453611929.html",
+        "title": "‘I know what it's like to need help’: UK man who lived in car with daughter now works at food charity",
+        "url": "https://www.hindustantimes.com/trending/i-know-what-its-like-to-need-help-uk-man-who-lived-in-car-with-daughter-now-works-at-food-charity-101796546812189.html",
         "kind": "사람·도전",
-        "event": "australia-smallest-film-camera",
-        "reason": "신기한 발명 이야기로 직장인 점심시간 읽을거리로 적합하며, 누가 어디서 무엇을 했는지 분명히 나온다.",
+        "event": "uk-man-from-homelessness-to-charity",
+        "reason": "영국에서 차에서 딸과 살던 남성이 음식 자선단체에서 일하게 된 훈훈한 실제 이야기로, 남에게 이야기해주기 좋다.",
         "result": "매체 상한"
       },
       {
         "source": "Daily Star",
-        "title": "Woman died for two minutes and what she saw in afterlife changed her forever",
-        "url": "https://www.dailystar.co.uk/news/weird-news/woman-died-two-minutes-what-37948027",
+        "title": "Author who experienced 'full physical death' in car crash 'met mysterious figure'",
+        "url": "https://www.dailystar.co.uk/news/weird-news/experienced-full-physical-death-met-37949877",
         "kind": "사람·도전",
-        "event": "afterlife-experience-1",
-        "reason": "실제로 임상적으로 죽은 후 경험한 이야기로 신기하고 오싹하며, 누가 어디서 무엇을 했는지 분명히 나온다.",
-        "result": "선정"
+        "event": "near-death-experience-encounter",
+        "reason": "실제로 교통사고로 '완전한 육체적 죽음'을 경험한 작가가 신비한 인물을 만났다는 이야기는 처음 들으면 '진짜?'라는 반응을 불러일으키고, 신기하고 훈훈해서 주변에 이야기하고 싶어질 만한 내용입니다. 기사에 누가, 어디서, 무엇을 했는지가 분명히 나와 있습니다.",
+        "result": "예비"
       },
       {
         "source": "Daily Star",
-        "title": "Woman died for 11 minutes and will 'never get over' what she saw in afterlife",
-        "url": "https://www.dailystar.co.uk/news/weird-news/woman-died-11-minutes-never-37947024",
+        "title": "Woman who 'died' says she knows what happens after death – and it's a 'relief'",
+        "url": "https://www.dailystar.co.uk/news/weird-news/woman-who-died-says-knows-37942388",
         "kind": "사람·도전",
-        "event": "afterlife-experience-2",
-        "reason": "위와 비슷한 임상적 사망 후 경험 이야기로 신기하고 오싹하며, 누가 어디서 무엇을 했는지 분명히 나온다. 같은 유형이지만 다른 인물 이야기라 허용한다.",
+        "event": "near-death-experience-encounter",
+        "reason": "2008년에 갑작스러운 패혈증으로 거의 죽음에 이른 여성이 사후 세계를 경험하고 그 경험을 통해 삶의 의미를 알게 되었다는 이야기는 신기하고 훈훈해서 공유할 가치가 있습니다. 누가, 언제, 무엇을 했는지가 명확히 나옵니다. 같은 사건 범주이지만 다른 인물의 이야기로 두 건 모두 흥미롭습니다.",
         "result": "같은 사건"
       },
       {
-        "source": "서울신문",
-        "title": "“마시던 밀크티 속 ‘도마뱀붙이’ 한 마리가 통째로”…대만 ‘발칵’ [월드픽]",
-        "url": "https://www.seoul.co.kr/news/newsView.php?id=20261206500029",
-        "kind": "음식·물건",
-        "event": "taiwan-milk-tea-lizard",
-        "reason": "대만의 유명 음식점에서 손님이 마시던 밀크티 속에 도마뱀붙이가 통째로 들어있는 사건은 실제로 일어난 일이며, 처음 들으면 '진짜?'라는 반응이 나올 만큼 신기하고 놀라운 일이다. 누가, 어디서, 무엇을 했는지가 명확히 기사에 나와 있어 점심시간에 가볍게 읽기 좋고, 주변에 이야기해주기에도 흥미로운 소재이다.",
+        "source": "Daily Star",
+        "title": "People are 'today years old' after finally realising what WD-40 means",
+        "url": "https://www.dailystar.co.uk/real-life/people-today-years-old-after-37944517",
+        "kind": "사람·도전",
+        "event": "wd40-meaning-revelation",
+        "reason": "WD-40의 뜻을 이제야 알게 되었다는 이야기는 가볍고 웃기며, 직장인 점심시간에 읽기 좋은 내용입니다. 실제로 사람들이 경험한 일이며, 누가 어디서 했는지는 덜 중요하지만 일상에서 흔히 접하는 제품과 관련된 이야기라 친근합니다.",
         "result": "예비"
       }
     ],
     "final_out": [
       {
-        "source": "Good News Network",
-        "title": "New Hope for World’s Most Threatened Bird–the Fatu Hiva Monarch–as 4 Chicks Boost the Total to 22",
-        "url": "https://www.goodnewsnetwork.org/new-hope-for-worlds-most-threatened-bird-the-fatu-hiva-monarch/",
+        "source": "Hindustan Times",
+        "title": "US school takes Class 8 students on two-week trip to Antarctica to work as citizen scientists",
+        "url": "https://www.hindustantimes.com/trending/us/us-school-takes-class-8-students-on-two-week-trip-to-antarctica-to-work-as-citizen-scientists-101796532604852.html",
+        "kind": "사람·도전"
+      },
+      {
+        "source": "Hindustan Times",
+        "title": "NASA astronaut Anil Menon completes 42.2-km marathon aboard International Space Station",
+        "url": "https://www.hindustantimes.com/trending/nasa-astronaut-anil-menon-completes-42-2-km-marathon-aboard-international-space-station-101796535876520.html",
+        "kind": "사람·도전"
+      },
+      {
+        "source": "Hindustan Times",
+        "title": "US woman quits corporate job, invests $30,000 to turn lifelong bookstore dream into reality",
+        "url": "https://www.hindustantimes.com/trending/us/us-woman-quits-corporate-job-invests-30-000-to-turn-lifelong-bookstore-dream-into-reality-101796561188604.html",
+        "kind": "사람·도전"
+      },
+      {
+        "source": "서울신문",
+        "title": "“귓속에 바퀴벌레가!” 기겁했는데…정체는 양파처럼 쌓인 ‘거대 ○○’ [월드픽]",
+        "url": "https://www.seoul.co.kr/news/newsView.php?id=20261206500086",
         "kind": "동물"
       },
       {
         "source": "Hindustan Times",
-        "title": "Vlogger thinks Ukrainian man is filming Goa beach litter to mock India, sees him cleaning up instead",
-        "url": "https://www.hindustantimes.com/trending/vlogger-thinks-ukrainian-man-is-filming-goa-beach-litter-to-mock-india-sees-him-cleaning-up-instead-101796458183596.html",
-        "kind": "사람·도전"
-      },
-      {
-        "source": "Hindustan Times",
-        "title": "Madhuri Dixit celebrates son’s Y Combinator win and the internet brings its best jokes",
-        "url": "https://www.hindustantimes.com/trending/madhuri-dixit-celebrates-son-s-y-combinator-win-and-the-internet-brings-its-best-jokes-101796448492574.html",
-        "kind": "연예·운세"
-      },
-      {
-        "source": "Hindustan Times",
-        "title": "From selling his father's shoes on eBay at 12 to building a $4.1 billion AI company: The story of Ali Ansari",
-        "url": "https://www.hindustantimes.com/trending/from-selling-his-fathers-shoes-on-ebay-at-12-to-building-a-4-1-billion-ai-company-the-story-of-ali-ansari-101796474664346.html",
-        "kind": "사람·도전"
-      },
-      {
-        "source": "Hindustan Times",
-        "title": "World's tallest Christmas tree was so tall it needed its own aircraft-warning lights",
-        "url": "https://www.hindustantimes.com/trending/worlds-tallest-christmas-tree-was-so-tall-it-needed-its-own-aircraft-warning-lights-101796520367642.html",
+        "title": "Botswana's 1,098-carat Star diamond to go on world tour before Geneva auction in 2027",
+        "url": "https://www.hindustantimes.com/trending/botswanas-1-098-carat-star-diamond-to-go-on-world-tour-before-geneva-auction-in-2027-101796525768802.html",
         "kind": "발견·장소"
-      },
-      {
-        "source": "Hindustan Times",
-        "title": "Skydiver misses landing target in UK, gets stranded in tree before being rescued by firefighters",
-        "url": "https://www.hindustantimes.com/trending/skydiver-misses-landing-target-in-uk-gets-stranded-in-tree-before-being-rescued-by-firefighters-101796479830443.html",
-        "kind": "사람·도전"
       }
     ]
   },
@@ -459,58 +469,58 @@
   "published": [
     {
       "source": "Hindustan Times",
-      "headline": "베트남 남성, 기차 지나가기 1초 전 의식 잃은 오토바이 운전자 구해내며 오랜 친구임을 알아차려",
-      "url": "https://www.hindustantimes.com/trending/vietnamese-man-rescues-unconscious-biker-from-railway-tracks-seconds-before-train-arrives-discovers-he-is-an-old-friend-101796465264593.html",
-      "image": "https://www.hindustantimes.com/ht-img/img/2026/12/05/1600x900/logo/VIETNAM-ACCIDENT-TRANSPORT-1_1796466232431_nr0t_1796466274688_tWDM_629f07f7-8de8-4ec8-81b3-dc442afb10b2_DB58.jpg",
+      "headline": "호주 19세 청소년, 제트스키 키 분실 후 8시간 해상 표류하다 마지막 신호탄으로 구조",
+      "url": "https://www.hindustantimes.com/trending/australian-teenager-stranded-at-sea-for-around-8-hours-after-losing-jet-ski-key-rescued-after-firing-his-last-flare-101796607137399.html",
+      "image": "https://www.hindustantimes.com/ht-img/img/2026/12/07/1600x900/logo/Flare_Signal_Across_the_Open_Sea_1796607415659_gNMr_1796607421821_7Nbx_c81ca06b-cd36-41e9-8101-d4d23c5d7c44_9TLe.png",
       "kind": "사람·도전",
       "topic": "사건·사고",
-      "event": "vietnam-rescue-old-friend",
-      "reason": "실제로 일어난 일이며, 극적으로 친구의 생명을 구한 이야기라서 '진짜?' 소리가 나고 훈훈해 남에게 말해주고 싶다. 누가, 어디서, 무엇을 했는지 분명히 나온다.",
-      "why": "구조자는 사고 당시 즉각적인 도움을 주기 위해 망설임 없이 행동했으며, 현지 당국은 그의 용기를 인정해 표창장을 수여하고 대통령 훈장 수여를 제안했습니다."
+      "event": "australian-teenager-sea-rescue",
+      "reason": "호주 10대 소년이 제트스키 키를 잃어 바다에 8시간 동안 고립되었다가 마지막 신호탄으로 구조된 실제 사건으로, 신기하고 남에게 이야기할 만하다.",
+      "why": "청소년이 안전 조끼 대신 손목에 안전 코드를 감아 떨어졌고, 휴대전화 배터리 방전과 통신 불량으로 구조 요청이 늦어졌기 때문입니다."
+    },
+    {
+      "source": "서울신문",
+      "headline": "호주 6세 소년, 축구공 맞은 뒤 4기 암 조기 발견해 치료 성공",
+      "url": "https://www.seoul.co.kr/news/newsView.php?id=20261206500069",
+      "image": "https://img.seoul.co.kr//img/upload/2026/12/06/SSC_20261206150432_O2.jpg.webp",
+      "kind": "사람·도전",
+      "topic": "사람",
+      "event": "australian-boy-saved-by-soccer-ball",
+      "reason": "호주에서 6살 소년이 축구공에 맞아 숨겨진 암이 발견되어 치료받은 훈훈하고 놀라운 실제 이야기이다.",
+      "why": "의료진은 축구공에 맞은 사고가 암을 조기에 발견하는 계기가 되어 소년이 늦지 않게 치료를 받을 수 있었다고 설명했습니다."
+    },
+    {
+      "source": "서울신문",
+      "headline": "AI 추천 비공식 경로 따라 하산하다 추락한 미국 등산객, 15시간 만에 구조",
+      "url": "https://www.seoul.co.kr/news/newsView.php?id=20261206500050",
+      "image": "https://img.seoul.co.kr//img/upload/2026/12/06/SSC_20261206125945_O2.jpg.webp",
+      "kind": "사람·도전",
+      "topic": "사건·사고",
+      "event": "us-hiker-falls-following-ai",
+      "reason": "미국에서 AI가 알려준 지름길을 따라가다 절벽 아래로 추락한 등산객이 15시간 만에 구조된 실제 사건으로, 신기하고 오싹한 이야기이다.",
+      "why": "AI 챗봇이 지도에 표시되지 않은 비공식 경로를 ‘현지인 루트’라고 소개해 등산객이 이를 신뢰하고 따라간 점이 사고 원인으로 작용했습니다."
     },
     {
       "source": "Hindustan Times",
-      "headline": "말레이시아 CCTV 시험지 유출 용의자 영상, 삼각법 문제로 패러디돼",
-      "url": "https://www.hindustantimes.com/trending/malaysians-turn-cctv-footage-of-exam-paper-leak-suspect-into-mock-trigonometry-question-101796485755413.html",
-      "image": "https://www.hindustantimes.com/ht-img/img/2026/12/05/1600x900/logo/dvbdffggbgf_1796486906808_Q2vl_1796486907014_R3k0_2dae6986-c4ed-4472-a147-488d2ffad21c_Slgq.jpg",
+      "headline": "일본 시골에서 1만 2천 달러에 버려진 집 산 여성, 현지서 사업도 시작",
+      "url": "https://www.hindustantimes.com/trending/i-found-a-place-i-didn-t-want-to-leave-woman-buys-abandoned-house-in-rural-japan-for-12000-101796550628296.html",
+      "image": "https://www.hindustantimes.com/ht-img/img/2026/12/06/1600x900/logo/Untitled_Design_1796552163327_hmx1_1796552166388_lwmX_815b791e-785c-42e3-b241-166bfa60e316_7IUb.png",
       "kind": "사람·도전",
-      "topic": "사건·사고",
-      "event": "malaysia-exam-leak-humor",
-      "reason": "실제 사건을 유머러스하게 다뤄 웃기고 신기하며, 누가 어디서 무엇을 했는지 분명히 나온다. 직장인 점심시간 가벼운 읽을거리로 적합하다.",
-      "why": "패러디된 삼각법 문제는 CCTV 카메라와 용의자 간 거리와 각도를 계산하는 내용으로, 실제 시험 문제 형식을 모방해 제작됐습니다."
+      "topic": "사람",
+      "event": "woman-buys-abandoned-house-japan",
+      "reason": "일본 시골에서 5만 달러 이하로 버려진 집을 산 여성의 실제 이야기로, 신기하고 남에게 이야기할 만하다.",
+      "why": "일본의 아키야 뱅크라는 빈집 광고 시스템을 통해 15년간 비어 있던 집을 발견했고, 전 주인의 아들이 계속 관리해온 집을 구매했습니다."
     },
     {
       "source": "Good News Network",
-      "headline": "영국 역사적 펍, 차량 충돌로 생긴 구멍에 크리스마스 장식 선보여",
-      "url": "https://www.goodnewsnetwork.org/pub-turns-car-crash-damage-into-hilarious-festive-display/",
-      "image": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/12/Car-accident-and-Christmas-banner-mashup-via-The-Anchor-Inn-via-SWNS.jpg",
-      "kind": "사람·도전",
-      "topic": "사건·사고",
-      "event": "uk-pub-car-crash-display",
-      "reason": "실제 사고 후 유쾌하게 대처한 이야기로 웃기고 훈훈하며, 누가 어디서 무엇을 했는지 분명히 나온다.",
-      "why": "이 펍은 2대 차량 충돌 사고로 7월에 차량이 건물에 박혀 벽이 손상되었으나, 구조적 피해는 없었고 수리는 아직 완료되지 않아 임시로 배너를 설치했습니다."
-    },
-    {
-      "source": "Good News Network",
-      "headline": "영국 최고 상사, 직원들에게 6년째 대규모 크리스마스 선물과 파티 선사",
-      "url": "https://www.goodnewsnetwork.org/uk-best-boss-stuns-employees-with-very-generous-christmas-gifts/",
-      "image": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/12/Office-party-from-Benjy-Leslie-by-SWNS.jpeg",
+      "headline": "자기주도 학습 10대, 고장 난 게임기 수리해 2만 달러 벌어",
+      "url": "https://www.goodnewsnetwork.org/teen-makes-20k-repairing-and-reselling-gaming-consoles/",
+      "image": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/12/Zeeshan-Naveed-circuit-board-via-SWNS.jpeg",
       "kind": "사람·도전",
       "topic": "사람",
-      "event": "uk-best-boss-christmas-gifts",
-      "reason": "훈훈하고 남에게 자랑하고 싶은 이야기이며, 누가 어디서 무엇을 했는지 분명히 나온다. 같은 나라 이야기지만 다른 사건이라 허용한다.",
-      "why": "직원들이 원하는 선물을 설문조사로 받아 반영하며, 매일 추첨을 통해 다양한 상품을 나눠주고 있습니다."
-    },
-    {
-      "source": "Daily Star",
-      "headline": "임신 손실 후 2분간 임상적 사망한 여성, 사후세계 경험 고백",
-      "url": "https://www.dailystar.co.uk/news/weird-news/woman-died-two-minutes-what-37948027",
-      "image": "https://i2-prod.dailystar.co.uk/article35570577.ece/ALTERNATES/s1200d/0_Jam_Press_JMP713525.jpg",
-      "kind": "사람·도전",
-      "topic": "사람",
-      "event": "afterlife-experience-1",
-      "reason": "실제로 임상적으로 죽은 후 경험한 이야기로 신기하고 오싹하며, 누가 어디서 무엇을 했는지 분명히 나온다.",
-      "why": "니콜은 자신이 아이를 가질 운명이 아니며, 대신 살아있는 이들에게 사후세계에 대해 가르치기 위해 태어났다는 메시지를 받았다고 전했습니다."
+      "event": "teen-earnings-gaming-consoles",
+      "reason": "유튜브로 독학해 고장난 게임기를 수리해 2만 달러를 번 10대 소년의 실제 이야기로, 신기하고 훈훈하다.",
+      "why": "그는 고장 난 게임기 부품을 저렴하게 구입해 수리 후 재판매하는 방식으로 수익을 창출하며, 특히 GTA 6 출시로 PS5 수요가 높아 판매가 활발했습니다."
     }
   ]
 }

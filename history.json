@@ -1,40 +1,5 @@
 [
  {
-  "date": "2026-11-22",
-  "source": "Good News Network",
-  "title": "Pub Owner Spends Thousands on Stunning Holiday Display–All to Cheer Up Depressed Locals",
-  "url": "https://www.goodnewsnetwork.org/pub-owner-spends-thousands-on-stunning-holiday-display-all-to-cheer-up-depressed-locals/",
-  "event": "uk-pub-owner-holiday-display"
- },
- {
-  "date": "2026-11-22",
-  "source": "Hindustan Times",
-  "title": "UK police recovers £799 orangutan statue two months after thief stole it on bicycle",
-  "url": "https://www.hindustantimes.com/trending/uk-police-recovers-799-orangutan-statue-two-months-after-thief-stole-it-on-bicycle-101795237139487.html",
-  "event": "uk-orangutan-statue-theft"
- },
- {
-  "date": "2026-11-22",
-  "source": "Good News Network",
-  "title": "Breath of a Whale Captured by Drone Allows Full Genome Sequencing Without Intrusion",
-  "url": "https://www.goodnewsnetwork.org/breath-of-whale-captured-via-drone-to-complete-genome-sequence/",
-  "event": "whale-genome-drone"
- },
- {
-  "date": "2026-11-22",
-  "source": "Daily Star",
-  "title": "Mum who 'died' in crash that killed woman now 'knows what happens' when we pass",
-  "url": "https://www.dailystar.co.uk/news/weird-news/mum-who-died-crash-killed-37901619",
-  "event": "near-death-experience-mum"
- },
- {
-  "date": "2026-11-22",
-  "source": "Hindustan Times",
-  "title": "US police officer rescues 86-year-old man who fell on railway tracks after walker got stuck",
-  "url": "https://www.hindustantimes.com/trending/us/us-police-officer-rescues-86-year-old-man-who-fell-on-railway-tracks-after-walker-got-stuck-101795242620587.html",
-  "event": "us-police-rescue-elderly"
- },
- {
   "date": "2026-11-23",
   "source": "Hindustan Times",
   "title": "New Zealand woman swallows fork while trying to induce vomiting, forcing doctors to operate",
@@ -481,5 +446,40 @@
   "title": "Woman died for two minutes and what she saw in afterlife changed her forever",
   "url": "https://www.dailystar.co.uk/news/weird-news/woman-died-two-minutes-what-37948027",
   "event": "afterlife-experience-1"
+ },
+ {
+  "date": "2026-12-07",
+  "source": "Hindustan Times",
+  "title": "Australian teenager stranded at sea for around 8 hours after losing jet ski key, rescued after firing his last flare",
+  "url": "https://www.hindustantimes.com/trending/australian-teenager-stranded-at-sea-for-around-8-hours-after-losing-jet-ski-key-rescued-after-firing-his-last-flare-101796607137399.html",
+  "event": "australian-teenager-sea-rescue"
+ },
+ {
+  "date": "2026-12-07",
+  "source": "서울신문",
+  "title": "“축구공이 아들 살렸다”…배에 공 맞은 6살, 검사해보니 ‘4기 암’ [월드픽]",
+  "url": "https://www.seoul.co.kr/news/newsView.php?id=20261206500069",
+  "event": "australian-boy-saved-by-soccer-ball"
+ },
+ {
+  "date": "2026-12-07",
+  "source": "서울신문",
+  "title": "“AI 알려준 지름길로 가다 죽을 뻔”…7.6m 아래로 추락한 美등산객 [월드픽]",
+  "url": "https://www.seoul.co.kr/news/newsView.php?id=20261206500050",
+  "event": "us-hiker-falls-following-ai"
+ },
+ {
+  "date": "2026-12-07",
+  "source": "Hindustan Times",
+  "title": "Woman buys abandoned house in rural Japan for $12,000 after travelling to 50 countries",
+  "url": "https://www.hindustantimes.com/trending/i-found-a-place-i-didn-t-want-to-leave-woman-buys-abandoned-house-in-rural-japan-for-12000-101796550628296.html",
+  "event": "woman-buys-abandoned-house-japan"
+ },
+ {
+  "date": "2026-12-07",
+  "source": "Good News Network",
+  "title": "Teen Makes $20k Repairing and Reselling Gaming Consoles–And Learned it All on YouTube",
+  "url": "https://www.goodnewsnetwork.org/teen-makes-20k-repairing-and-reselling-gaming-consoles/",
+  "event": "teen-earnings-gaming-consoles"
  }
 ]

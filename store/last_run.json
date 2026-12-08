@@ -1,331 +1,342 @@
 {
-  "at": "2026-12-07T11:54:56",
+  "at": "2026-12-08T16:19:00",
   "sent": "sent",
   "log": [
-    "① 수집   24시간 time window · 56건 · 소스 7곳 · 응답 없음 ['Indian Express'] · 0건 ['Metro']",
-    "② 선별   56 → 홍보 제외 56 → 라벨 제외 35 → 예선 2조 16 → 5건 + 예비 2 · 같은 사건 2 · 최근 발행 1",
-    "   선정 [Hindustan Times] Australian teenager stranded at sea for around 8 h — 호주 10대 소년이 제트스키 키를 잃어 바다에 8시간 동안 고립되었다가 마지막 신호탄으로 구조된 실제 사건으로, 신기하고 남에게 이야기할 만하다.",
-    "   선정 [서울신문] “축구공이 아들 살렸다”…배에 공 맞은 6살, 검사해보니 ‘4기 암’ [월드픽] — 호주에서 6살 소년이 축구공에 맞아 숨겨진 암이 발견되어 치료받은 훈훈하고 놀라운 실제 이야기이다.",
-    "   선정 [서울신문] “AI 알려준 지름길로 가다 죽을 뻔”…7.6m 아래로 추락한 美등산객 [월드픽] — 미국에서 AI가 알려준 지름길을 따라가다 절벽 아래로 추락한 등산객이 15시간 만에 구조된 실제 사건으로, 신기하고 오싹한 이야기이다.",
-    "   선정 [Hindustan Times] Woman buys abandoned house in rural Japan for $12, — 일본 시골에서 5만 달러 이하로 버려진 집을 산 여성의 실제 이야기로, 신기하고 남에게 이야기할 만하다.",
-    "   선정 [Good News Network] Teen Makes $20k Repairing and Reselling Gaming Con — 유튜브로 독학해 고장난 게임기를 수리해 2만 달러를 번 10대 소년의 실제 이야기로, 신기하고 훈훈하다.",
-    "   예비 [Daily Star] Author who experienced 'full physical death' in ca — 실제로 교통사고로 '완전한 육체적 죽음'을 경험한 작가가 신비한 인물을 만났다는 이야기는 처음 들으면 '진짜?'라는 반응을 불러일으키고, 신기하고 훈훈해서 주변에 이야기하고 싶어질 만한 내용입니다. 기사에 누가, 어디서, 무엇을 했는지가 분명히 나와 있습니다.",
-    "   예비 [Daily Star] People are 'today years old' after finally realisi — WD-40의 뜻을 이제야 알게 되었다는 이야기는 가볍고 웃기며, 직장인 점심시간에 읽기 좋은 내용입니다. 실제로 사람들이 경험한 일이며, 누가 어디서 했는지는 덜 중요하지만 일상에서 흔히 접하는 제품과 관련된 이야기라 친근합니다.",
-    "④ 검수   7 → 5건",
+    "① 수집   24시간 time window · 52건 · 소스 7곳 · 응답 없음 ['Indian Express'] · 0건 ['Good News Network']",
+    "② 선별   52 → 홍보 제외 52 → 라벨 제외 23 → 예선 2조 11 → 5건 · 최근 발행 1",
+    "   선정 [Hindustan Times] US woman allegedly faked cancer for years, collect — 실제로 일어난 충격적인 사기 사건으로, 미국 여성 한 명이 수년간 암 환자인 척하며 가족과 친구들로부터 20만 달러를 모금했다는 내용이다. 피해자가 24명이나 되고, 구체적인 인물과 장소가 명확해 독자들이 주변에 이야기하기 좋은 소재다.",
+    "   선정 [서울신문] 친구들은 다 화려한 파티하는데…아빠 쓰레기차 앞에서 생일 축하한 15세女 ‘감동 사연’ [ — 멕시코 15세 소녀가 아버지의 쓰레기 수거 트럭 앞에서 생일을 축하한 감동적인 사연이다. 국내 뉴스지만 해외 이야기로 분류 가능하며, 훈훈하고 남에게 이야기해주기 좋은 내용이다.",
+    "   선정 [Hindustan Times] Dutch man embarks on hitchhiking journey from Engl — 네덜란드 남성이 영국에서 북한까지 히치하이킹 여행을 떠난다는 독특하고 신기한 이야기다. 구체적인 인물과 장소가 명확하며, 재미있고 흥미로운 소재다.",
+    "   선정 [Vice] 42,000 Years Ago, Humans Were Taking Wallabies on  — 4만 2천년 전 인류가 바다 여행에 왈라비를 데려갔다는 고고학적 발견이다. 신기하고 흥미로운 과학 이야기로, 국내외 독자 모두에게 흥미를 끌 수 있다.",
+    "   선정 [Vice] 4 Prehistoric Animals That Sound Completely Made U — 믿기 어려운 선사시대 동물 4종을 소개하는 기사로, 신기하고 재미있는 내용이다. 과학적 근거가 있는 이야기라 신뢰성도 높다.",
+    "④ 검수   5 → 5건",
     "⑤ 발행   5건 · sent"
   ],
   "selection": {
-    "candidates": 56,
+    "candidates": 52,
     "already_sent": [],
     "promo": [],
     "labels": {
-      "사람·도전": 24,
-      "일반 뉴스": 21,
-      "비극·범죄": 5,
+      "사람·도전": 9,
+      "일반 뉴스": 26,
+      "동물": 2,
       "발견·장소": 3,
-      "연예·운세": 2,
-      "동물": 1
+      "비극·범죄": 7,
+      "연예·운세": 3,
+      "법·행정": 1,
+      "없음": 1
     },
     "label_dropped": [
       {
         "source": "Daily Star",
-        "title": "Why sending messages into space could trigger attack on Earth from conquering aliens",
-        "url": "https://www.dailystar.co.uk/news/weird-news/sending-messages-space-could-trigger-37938568",
+        "title": "Doctor Amir Khan urges hot water bottle users to follow vital rule or risk danger",
+        "url": "https://www.dailystar.co.uk/health/doctor-amir-khan-urges-hot-37951324",
         "kind": "일반 뉴스",
         "result": "버림(일반 뉴스)"
       },
       {
         "source": "Hindustan Times",
-        "title": "Air India responds after passenger flags pilot’s conduct on Kolkata-Delhi flight: ‘The flight operated and landed normally’",
-        "url": "https://www.hindustantimes.com/trending/air-india-responds-after-passenger-flags-pilot-s-conduct-on-kolkata-delhi-flight-the-flight-operated-and-landed-normally-101796573077913.html",
+        "title": "Japanese PM Sanae Takaichi defends spending over  ₹10 lakh on makeup, hairstyling during campaign",
+        "url": "https://www.hindustantimes.com/trending/japanese-pm-sanae-takaichi-defends-spending-over-10-lakh-on-makeup-hairstyling-during-campaign-101796710766246.html",
         "kind": "일반 뉴스",
         "result": "버림(일반 뉴스)"
       },
       {
         "source": "Hindustan Times",
-        "title": "Lost Pearl Harbor telegram announcing Japanese attack recovered after nearly 85 years",
-        "url": "https://www.hindustantimes.com/trending/lost-pearl-harbor-telegram-announcing-japanese-attack-recovered-after-nearly-85-years-101796542381441.html",
+        "title": "Manish Sharma named Accenture Americas CEO: His journey from University of Mumbai to top roles",
+        "url": "https://www.hindustantimes.com/trending/indianorigin-manish-sharma-named-accenture-americas-ceo-his-journey-from-university-of-mumbai-to-top-roles-101796703307295.html",
+        "kind": "일반 뉴스",
+        "result": "버림(일반 뉴스)"
+      },
+      {
+        "source": "Hindustan Times",
+        "title": "ChatGPT 2026 ‘Wrapped’ prompt: Make a retro ’80s yearbook poster of your chat habits",
+        "url": "https://www.hindustantimes.com/trending/chatgpt-2026-wrapped-prompt-make-a-retro-80s-yearbook-poster-of-your-chat-habits-101796700804908.html",
+        "kind": "일반 뉴스",
+        "result": "버림(일반 뉴스)"
+      },
+      {
+        "source": "Hindustan Times",
+        "title": "McKinsey gives 35,000 employees Spotify Wrapped-style recap for their AI use in 2026",
+        "url": "https://www.hindustantimes.com/trending/us/mckinsey-gives-35-000-employees-spotify-wrapped-style-recap-for-their-ai-use-in-2026-101796642685455.html",
+        "kind": "일반 뉴스",
+        "result": "버림(일반 뉴스)"
+      },
+      {
+        "source": "Hindustan Times",
+        "title": "UK woman spends £145,000 on seaside cottage in Norfolk, then learns it could be demolished",
+        "url": "https://www.hindustantimes.com/trending/uk-woman-spends-145-000-on-seaside-cottage-in-norfolk-then-learns-it-could-be-demolished-101796635077522.html",
         "kind": "일반 뉴스",
         "result": "버림(일반 뉴스)"
       },
       {
         "source": "Vice",
-        "title": "How China Is Trying to Clean Up Its Internet’s AI Slop Problem (And Why It’s Targeting Soap Operas)",
-        "url": "https://www.vice.com/en/article/how-china-is-trying-to-clean-up-its-internets-ai-slop-problem-and-why-its-targeting-soap-operas/",
+        "title": "This Bulletproof Material Could Make Car Crashes a Lot Less Dangerous. Here’s How It Works.",
+        "url": "https://www.vice.com/en/article/this-bulletproof-material-could-make-car-crashes-a-lot-less-dangerous-heres-how-it-works/",
         "kind": "일반 뉴스",
         "result": "버림(일반 뉴스)"
       },
       {
         "source": "Vice",
-        "title": "Researchers Use AI Facial Tracking To Spot Unhappy Marriages. Here’s How It Works.",
-        "url": "https://www.vice.com/en/article/researchers-use-ai-facial-tracking-to-spot-unhappy-marriages-heres-how-it-works/",
+        "title": "Why Scientists Think They Can Tell How Good You Are at Throwing Things Just by Looking at Your Face",
+        "url": "https://www.vice.com/en/article/why-scientists-think-they-can-tell-how-good-you-are-at-throwing-things-just-by-looking-at-your-face/",
         "kind": "일반 뉴스",
         "result": "버림(일반 뉴스)"
       },
       {
         "source": "Vice",
-        "title": "Does Skipping Breakfast Actually Make You Dumber? Here’s What the Science Says.",
-        "url": "https://www.vice.com/en/article/does-skipping-breakfast-actually-make-you-dumber-heres-what-the-science-says/",
-        "kind": "일반 뉴스",
-        "result": "버림(일반 뉴스)"
-      },
-      {
-        "source": "Vice",
-        "title": "What Is ‘The Singularity’ and Should You Be Afraid?",
-        "url": "https://www.vice.com/en/article/what-is-the-singularity-and-should-you-be-afraid/",
-        "kind": "일반 뉴스",
-        "result": "버림(일반 뉴스)"
-      },
-      {
-        "source": "Vice",
-        "title": "Is Fortnite Infinite a New Game? Player Count Graph Explained",
-        "url": "https://www.vice.com/en/article/is-fortnite-infinite-a-new-game-player-count-graph/",
-        "kind": "일반 뉴스",
-        "result": "버림(일반 뉴스)"
-      },
-      {
-        "source": "Vice",
-        "title": "All Investigate the Photos Locations in GTA 6 – Serial Killer Quest Explained",
-        "url": "https://www.vice.com/en/article/gta-6-investigate-the-photos-locations/",
-        "kind": "일반 뉴스",
-        "result": "버림(일반 뉴스)"
-      },
-      {
-        "source": "Good News Network",
-        "title": "Father Joe’s Villages Breaks Ground on 124 Affordable Homes in Downtown San Diego",
-        "url": "https://www.goodnewsnetwork.org/father-joes-villages-launches-124-affordable-homes-in-san-diego/",
+        "title": "Did This Popular ’90s Beer Really Hide an NSFW Image of Batman in Its Logo?",
+        "url": "https://www.vice.com/en/article/did-this-popular-90s-beer-really-hide-an-nsfw-image-of-batman-in-its-logo/",
         "kind": "일반 뉴스",
         "result": "버림(일반 뉴스)"
       },
       {
         "source": "서울신문",
-        "title": "트럼프에 등 돌린 공화… 11명 이탈 땐 탄핵 가시화",
-        "url": "https://www.seoul.co.kr/news/newsView.php?id=20261207008002",
+        "title": "“기업가치 평가 등 합의 실패”…테슬라·스페이스X 합병 불발",
+        "url": "https://www.seoul.co.kr/news/newsView.php?id=20261208012009",
         "kind": "일반 뉴스",
         "result": "버림(일반 뉴스)"
       },
       {
         "source": "서울신문",
-        "title": "“30m 코앞에서 물대포 직격”…남중국해서 1시간 넘게 벌어진 中·필리핀 아찔한 대치 [밀리터리노트]",
-        "url": "https://www.seoul.co.kr/news/newsView.php?id=20261206500119",
+        "title": "연정 진통 잦은 이스라엘, 국정 운영까진 ‘험로’",
+        "url": "https://www.seoul.co.kr/news/newsView.php?id=20261208012007",
         "kind": "일반 뉴스",
         "result": "버림(일반 뉴스)"
       },
       {
         "source": "서울신문",
-        "title": "‘AI 19금 여친’에 홀딱 빠진 남성들…대화 45%에 숨은 ‘반전’ [월드픽]",
-        "url": "https://www.seoul.co.kr/news/newsView.php?id=20261206500042",
+        "title": "CIA “푸틴, 올겨울도 종전 생각 없어”",
+        "url": "https://www.seoul.co.kr/news/newsView.php?id=20261208012002",
         "kind": "일반 뉴스",
         "result": "버림(일반 뉴스)"
       },
       {
         "source": "서울신문",
-        "title": "여수시 오천산단 공장 화재 발생…다량의 연기 퍼져",
-        "url": "https://www.seoul.co.kr/news/newsView.php?id=20261207500030",
+        "title": "中 상하이·항저우 12월에 30도 넘어… 日도 더위·폭우로 마라톤 ‘줄취소’",
+        "url": "https://www.seoul.co.kr/news/newsView.php?id=20261208008002",
         "kind": "일반 뉴스",
         "result": "버림(일반 뉴스)"
       },
       {
         "source": "서울신문",
-        "title": "이경수 코스맥스 회장 금탑산업훈장… 업계 최초 ‘3억불 수출의 탑’",
-        "url": "https://www.seoul.co.kr/news/newsView.php?id=20261207500025",
+        "title": "이스라엘 ‘아이젠코트 시대’, 중동 전쟁 판도 바뀌나",
+        "url": "https://www.seoul.co.kr/news/newsView.php?id=20261207500267",
         "kind": "일반 뉴스",
         "result": "버림(일반 뉴스)"
       },
       {
         "source": "서울신문",
-        "title": "수중드론 띄우고 마약수사과 신설…해경청,  해상 마약 원천 차단 전면전",
-        "url": "https://www.seoul.co.kr/news/newsView.php?id=20261207500024",
+        "title": "日여성들 ‘원정 성매매’ 몰려간 ‘이 나라’…“현대판 노예” 경고음, 무슨 일 [월드픽]",
+        "url": "https://www.seoul.co.kr/news/newsView.php?id=20261207500250",
         "kind": "일반 뉴스",
         "result": "버림(일반 뉴스)"
       },
       {
         "source": "서울신문",
-        "title": "BBQ, 남아공 이어 동아프리카 4개국 진출… K치킨 영토 넓힌다",
-        "url": "https://www.seoul.co.kr/news/newsView.php?id=20261207500018",
+        "title": "北이 거대AI 손에 넣는다면…“교묘한 여론공작 시도할지도” [안보 리포트]",
+        "url": "https://www.seoul.co.kr/news/newsView.php?id=20261207500245",
         "kind": "일반 뉴스",
         "result": "버림(일반 뉴스)"
       },
       {
         "source": "서울신문",
-        "title": "“자살 고위험군 발굴부터 사후관리까지… 관건은 부처 간 공조”",
-        "url": "https://www.seoul.co.kr/news/newsView.php?id=20261207014001",
+        "title": "“이론을 보육 현장에”… 동덕여대 박사과정 용금화씨, 국회의원 표창 수상",
+        "url": "https://www.seoul.co.kr/news/newsView.php?id=20261208500200",
+        "kind": "사람·도전",
+        "result": "버림(국내)"
+      },
+      {
+        "source": "서울신문",
+        "title": "명현관 해남군수 “국제학교·컨벤션센터 유치 총력”",
+        "url": "https://www.seoul.co.kr/news/newsView.php?id=20261208500199",
         "kind": "일반 뉴스",
         "result": "버림(일반 뉴스)"
       },
       {
         "source": "서울신문",
-        "title": "영끌해 산 집, 더이상 이자 낼 돈이 없다...주담대 연체 1.8조",
-        "url": "https://www.seoul.co.kr/news/newsView.php?id=20261206500115",
+        "title": "전북 5개 시·군 30분대 생활권 된다…광역교통망 구축",
+        "url": "https://www.seoul.co.kr/news/newsView.php?id=20261208500197",
         "kind": "일반 뉴스",
         "result": "버림(일반 뉴스)"
       },
       {
         "source": "서울신문",
-        "title": "로보택시 경쟁, 기술서 운영 생태계로…車업계 “차량·기술·플랫폼·운송 함께 키워야”",
-        "url": "https://www.seoul.co.kr/news/newsView.php?id=20261206500113",
+        "title": "한라대학교, 지역인재육성지원사업 ‘2027학년도 프리컬리지 캠프’ 강릉권 성공리 끝마쳐",
+        "url": "https://www.seoul.co.kr/news/newsView.php?id=20261208500194",
         "kind": "일반 뉴스",
         "result": "버림(일반 뉴스)"
       },
       {
         "source": "서울신문",
-        "title": "물가 반영하니 20대 실질임금 5년새 ‘뒷걸음질’…비정규직·저임금 청년층부터 타격",
-        "url": "https://www.seoul.co.kr/news/newsView.php?id=20261206500110",
+        "title": "‘이정근·노웅래에 불법 정치자금’ 사업가…징역 1년5개월 확정",
+        "url": "https://www.seoul.co.kr/news/newsView.php?id=20261208500183",
+        "kind": "비극·범죄",
+        "result": "버림(국내)"
+      },
+      {
+        "source": "서울신문",
+        "title": "제주서 일가족 3명 숨진 채 발견… 이 대통령 “빚 때문에 …” 울컥",
+        "url": "https://www.seoul.co.kr/news/newsView.php?id=20261208500182",
+        "kind": "비극·범죄",
+        "result": "버림(국내)"
+      },
+      {
+        "source": "서울신문",
+        "title": "한 달 약값 5500만원…‘살 수’ 있는 약이 있어도 ‘살 수’ 없는 환자들",
+        "url": "https://www.seoul.co.kr/news/newsView.php?id=20261208500180",
+        "kind": "일반 뉴스",
+        "result": "버림(일반 뉴스)"
+      },
+      {
+        "source": "서울신문",
+        "title": "‘회동저수지’ 유실에…영덕군, 관내 재해취약시설 전수점검",
+        "url": "https://www.seoul.co.kr/news/newsView.php?id=20261208500179",
+        "kind": "일반 뉴스",
+        "result": "버림(일반 뉴스)"
+      },
+      {
+        "source": "서울신문",
+        "title": "대구는 오지 않고 얼음은 얼지 않고…기후변화에 겨울 특수 실종",
+        "url": "https://www.seoul.co.kr/news/newsView.php?id=20261208500169",
+        "kind": "일반 뉴스",
+        "result": "버림(일반 뉴스)"
+      },
+      {
+        "source": "서울신문",
+        "title": "줄 서서 먹던 ‘한정선’ 위생불량…유명 치킨집도 적발",
+        "url": "https://www.seoul.co.kr/news/newsView.php?id=20261208500165",
+        "kind": "일반 뉴스",
+        "result": "버림(일반 뉴스)"
+      },
+      {
+        "source": "서울신문",
+        "title": "부산관광공사, 지역 사회공헌 인정제 4년 연속 획득",
+        "url": "https://www.seoul.co.kr/news/newsView.php?id=20261208500164",
+        "kind": "일반 뉴스",
+        "result": "버림(일반 뉴스)"
+      },
+      {
+        "source": "서울신문",
+        "title": "[서울데이터랩] 코스닥, 외국인·기관 매도에 696.09로 하락…개별 종목 장세 뚜렷",
+        "url": "https://www.seoul.co.kr/news/newsView.php?id=20261208500038",
+        "kind": "일반 뉴스",
+        "result": "버림(일반 뉴스)"
+      },
+      {
+        "source": "서울신문",
+        "title": "호반그룹, 제2회 AI 실무 활용 공모전 시상…업무 혁신 역량 강화",
+        "url": "https://www.seoul.co.kr/news/newsView.php?id=20261208500026",
         "kind": "일반 뉴스",
         "result": "버림(일반 뉴스)"
       }
     ],
     "heats": [
       {
-        "size": 18,
+        "size": 12,
         "picks": [
           {
-            "source": "Good News Network",
-            "title": "Teen Makes $20k Repairing and Reselling Gaming Consoles–And Learned it All on YouTube",
-            "url": "https://www.goodnewsnetwork.org/teen-makes-20k-repairing-and-reselling-gaming-consoles/",
-            "kind": "사람·도전",
-            "event": "teen-gaming-console-business",
-            "reason": "10대가 유튜브로 독학해 고장 난 게임기를 수리하고 되팔아 2만 달러를 벌었다는 이야기로, 젊은 직장인들이 흥미롭게 읽을 만한 신기하고 훈훈한 성공 사례이다.",
-            "result": "통과"
-          },
-          {
             "source": "Hindustan Times",
-            "title": "Amazon delivery driver sings Christmas song outside customer’s home in US, strangers raise over $4,000 for him",
-            "url": "https://www.hindustantimes.com/trending/us/amazon-delivery-driver-sings-christmas-song-outside-customer-s-home-in-us-strangers-raise-over-4-000-for-him-101796604321320.html",
-            "kind": "사람·도전",
-            "event": "amazon-driver-christmas-song",
-            "reason": "미국 아마존 배달원이 크리스마스 노래를 부르는 영상이 화제가 되어 낯선 사람들이 4,000달러 이상을 모금해준 훈훈한 이야기로, 직장인들이 점심시간에 읽기 좋은 따뜻한 뉴스이다.",
+            "title": "US woman allegedly faked cancer for years, collected $200,000 from friends and family for treatment",
+            "url": "https://www.hindustantimes.com/trending/us/us-woman-allegedly-faked-cancer-for-years-collected-200-000-from-friends-and-family-for-treatment-101796647864545.html",
+            "kind": "비극·범죄",
+            "event": "us-fake-cancer-fraud-2024",
+            "reason": "미국에서 한 여성이 수년간 암을 가장해 가족과 친구들로부터 20만 달러를 받아낸 사건으로, 실제로 일어난 일이며 충격적이고 남에게 이야기하기 좋은 내용이다.",
             "result": "통과"
           },
           {
             "source": "서울신문",
-            "title": "“축구공이 아들 살렸다”…배에 공 맞은 6살, 검사해보니 ‘4기 암’ [월드픽]",
-            "url": "https://www.seoul.co.kr/news/newsView.php?id=20261206500069",
+            "title": "친구들은 다 화려한 파티하는데…아빠 쓰레기차 앞에서 생일 축하한 15세女 ‘감동 사연’ [월드픽]",
+            "url": "https://www.seoul.co.kr/news/newsView.php?id=20261208500010",
             "kind": "사람·도전",
-            "event": "soccer-ball-cancer-discovery",
-            "reason": "호주 6살 아이가 축구공에 맞아 4기 암을 조기 발견해 치료받은 놀랍고 감동적인 이야기로, 직장인들이 주변에 공유하고 싶어할 만한 훈훈한 사건이다.",
-            "result": "통과"
-          },
-          {
-            "source": "서울신문",
-            "title": "“AI 알려준 지름길로 가다 죽을 뻔”…7.6m 아래로 추락한 美등산객 [월드픽]",
-            "url": "https://www.seoul.co.kr/news/newsView.php?id=20261206500050",
-            "kind": "사람·도전",
-            "event": "ai-hiking-accident",
-            "reason": "미국 등산객이 AI가 알려준 지름길을 따라가다 절벽 아래로 추락한 실제 사건으로, 신기하고 오싹한 이야기라 흥미를 끌기에 충분하다.",
-            "result": "통과"
-          },
-          {
-            "source": "Daily Star",
-            "title": "Author who experienced 'full physical death' in car crash 'met mysterious figure'",
-            "url": "https://www.dailystar.co.uk/news/weird-news/experienced-full-physical-death-met-37949877",
-            "kind": "사람·도전",
-            "event": "author-near-death-experience",
-            "reason": "차 사고로 완전한 육체적 죽음을 경험한 작가가 신비한 존재를 만났다는 이야기로, 신기하고 흥미로운 초자연적 체험 사례이다.",
+            "event": "mexico-birthday-trashtruck-2024",
+            "reason": "멕시코 15세 소녀가 아버지의 쓰레기차 앞에서 생일을 축하한 감동적인 사연으로, 훈훈하고 국내외 직장인들이 점심시간에 읽기 좋은 이야기이다.",
             "result": "통과"
           },
           {
             "source": "Hindustan Times",
-            "title": "NASA astronaut Anil Menon completes 42.2-km marathon aboard International Space Station",
-            "url": "https://www.hindustantimes.com/trending/nasa-astronaut-anil-menon-completes-42-2-km-marathon-aboard-international-space-station-101796535876520.html",
+            "title": "US man laid off 6 times, including twice by Microsoft, says savings and retirement funds are nearly gone",
+            "url": "https://www.hindustantimes.com/trending/us/us-man-laid-off-6-times-including-twice-by-microsoft-says-savings-and-retirement-funds-are-nearly-gone-101796652965310.html",
             "kind": "사람·도전",
-            "event": "iss-marathon",
-            "reason": "NASA 우주비행사가 국제우주정거장에서 마라톤을 완주한 이야기로, 신기하고 흥미로운 우주 관련 뉴스이다.",
+            "event": "us-man-laidoff-2024",
+            "reason": "미국 남성이 30년간 6번 해고당한 경험을 공유한 이야기로, 현실적이면서도 놀랍고 공감할 수 있는 내용이다.",
             "result": "통과"
           },
           {
             "source": "Daily Star",
-            "title": "People are 'today years old' after finally realising what WD-40 means",
-            "url": "https://www.dailystar.co.uk/real-life/people-today-years-old-after-37944517",
+            "title": "'I stopped breathing after neck surgery - I saw the truth about death'",
+            "url": "https://www.dailystar.co.uk/news/weird-news/i-stopped-breathing-after-neck-37952163",
             "kind": "사람·도전",
-            "event": "wd40-meaning",
-            "reason": "많은 사람이 WD-40의 뜻을 이제야 알게 되었다는 재미있고 신기한 상식 뉴스로, 가볍게 읽기 좋다.",
+            "event": "uk-psychotherapist-neardeath-2024",
+            "reason": "영국 심리치료사가 목 수술 후 숨이 멎는 경험을 하며 죽음에 대해 깨달은 이야기는 신기하고 흥미로워 점심시간에 읽기 적합하다.",
             "result": "통과"
           },
           {
-            "source": "Hindustan Times",
-            "title": "Botswana's 1,098-carat Star diamond to go on world tour before Geneva auction in 2027",
-            "url": "https://www.hindustantimes.com/trending/botswanas-1-098-carat-star-diamond-to-go-on-world-tour-before-geneva-auction-in-2027-101796525768802.html",
+            "source": "Vice",
+            "title": "4 Prehistoric Animals That Sound Completely Made Up (But Actually Existed)",
+            "url": "https://www.vice.com/en/article/4-prehistoric-animals-that-sound-completely-made-up-but-actually-existed/",
+            "kind": "동물",
+            "event": "prehistoric-animals-2024",
+            "reason": "실제로 존재했지만 믿기 어려운 선사시대 동물들에 관한 이야기로, 신기하고 재미있어 직장인들이 가볍게 읽기 좋다.",
+            "result": "통과"
+          },
+          {
+            "source": "Vice",
+            "title": "42,000 Years Ago, Humans Were Taking Wallabies on Ocean Voyages (And Scientists Think They Know Why)",
+            "url": "https://www.vice.com/en/article/42000-years-ago-humans-were-taking-wallabies-on-ocean-voyages-and-scientists-think-they-know-why/",
             "kind": "발견·장소",
-            "event": "botswana-star-diamond",
-            "reason": "보츠와나에서 발견된 1,098캐럿 다이아몬드가 세계 투어를 앞두고 있다는 신기한 보석 관련 뉴스로, 흥미를 끌 만하다.",
+            "event": "ancient-human-wallaby-2024",
+            "reason": "4만 2천년 전 인간이 바다 여행에 왈라비를 데려갔다는 과학적 연구 이야기로, 신기하고 흥미로운 해외 사건이다.",
             "result": "통과"
           }
         ]
       },
       {
-        "size": 17,
+        "size": 11,
         "picks": [
           {
             "source": "Hindustan Times",
-            "title": "Australian teenager stranded at sea for around 8 hours after losing jet ski key, rescued after firing his last flare",
-            "url": "https://www.hindustantimes.com/trending/australian-teenager-stranded-at-sea-for-around-8-hours-after-losing-jet-ski-key-rescued-after-firing-his-last-flare-101796607137399.html",
+            "title": "Dutch man embarks on hitchhiking journey from England to North Korea because it ‘sounded kind of funny’",
+            "url": "https://www.hindustantimes.com/trending/dutch-man-embarks-on-hitchhiking-journey-from-england-to-north-korea-because-it-sounded-kind-of-funny-101796660031425.html",
             "kind": "사람·도전",
-            "event": "australia-teenager-sea-rescue",
-            "reason": "호주 10대가 제트스키 키를 잃어 바다에 8시간 동안 고립되었다가 마지막 신호탄을 쏘아 구조된 사건으로, 실제로 일어난 일이며 긴박하고 흥미로운 이야기라 점심시간에 읽기 좋다.",
+            "event": "england-northkorea-hitchhiking",
+            "reason": "영국에서 북한까지 히치하이킹을 간다는 발상 자체가 매우 특이하고 신기하며, 누가 어디서 무엇을 했는지가 분명히 나와 있어 점심시간에 읽기 좋은 흥미로운 이야기입니다.",
+            "result": "통과"
+          },
+          {
+            "source": "Vice",
+            "title": "Bethesda Gives Fan With Cancer an Early Look at Elder Scrolls 6: ‘A Dream Come True’",
+            "url": "https://www.vice.com/en/article/bethesda-gives-fan-with-cancer-an-early-look-at-elder-scrolls-6-a-dream-come-true/",
+            "kind": "사람·도전",
+            "event": "bethesda-cancer-fan",
+            "reason": "암 환자 팬에게 게임을 미리 보여준 훈훈한 이야기로, 누가 어디서 무엇을 했는지가 명확하며 직장인들이 남에게 이야기해주고 싶을 만한 감동적인 내용입니다.",
             "result": "통과"
           },
           {
             "source": "Hindustan Times",
-            "title": "Woman buys abandoned house in rural Japan for $12,000 after travelling to 50 countries",
-            "url": "https://www.hindustantimes.com/trending/i-found-a-place-i-didn-t-want-to-leave-woman-buys-abandoned-house-in-rural-japan-for-12000-101796550628296.html",
-            "kind": "사람·도전",
-            "event": "japan-abandoned-house-purchase",
-            "reason": "여성이 50개국을 여행한 후 일본 시골의 버려진 집을 1만 2천 달러에 산 이야기로, 신기하고 훈훈한 내용이며 누가 어디서 무엇을 했는지 명확하다.",
-            "result": "통과"
-          },
-          {
-            "source": "Good News Network",
-            "title": "Amazon Delivery Driver who Sang a Christmas Greeting to Doorbell Cam Gets Huge Surprise (MUST-SEE)",
-            "url": "https://www.goodnewsnetwork.org/amazon-driver-who-sang-christmas-greeting-to-camera-gets-huge-surprise/",
-            "kind": "사람·도전",
-            "event": "amazon-driver-christmas-surprise",
-            "reason": "아마존 배달원이 크리스마스 인사를 노래하다가 큰 선물을 받은 훈훈한 이야기로, 웃기고 남에게 말해주고 싶은 내용이다.",
-            "result": "통과"
-          },
-          {
-            "source": "Daily Star",
-            "title": "Woman who 'died' says she knows what happens after death – and it's a 'relief'",
-            "url": "https://www.dailystar.co.uk/news/weird-news/woman-who-died-says-knows-37942388",
-            "kind": "사람·도전",
-            "event": "near-death-experience-story",
-            "reason": "죽음 직전 경험을 한 여성이 사후 세계에 대해 이야기하는 신기하고 흥미로운 이야기로, 실제 인물과 사건이 분명하다.",
+            "title": "19-year-old man in Alaska dies after accidentally shooting himself while showing gun to a friend on FaceTime",
+            "url": "https://www.hindustantimes.com/trending/us/19yearold-man-in-alaska-dies-after-accidentally-shooting-himself-while-showing-gun-to-a-friend-on-facetime-101796663382124.html",
+            "kind": "비극·범죄",
+            "event": "alaska-accidental-shooting",
+            "reason": "알래스카에서 19세 남성이 페이스타임 중 실수로 총을 쏴 사망한 사건으로, 실제 일어난 일이며 누가 어디서 무엇을 했는지가 분명해 충격적이고 놀라운 이야기입니다.",
             "result": "통과"
           },
           {
             "source": "Hindustan Times",
-            "title": "US school takes Class 8 students on two-week trip to Antarctica to work as citizen scientists",
-            "url": "https://www.hindustantimes.com/trending/us/us-school-takes-class-8-students-on-two-week-trip-to-antarctica-to-work-as-citizen-scientists-101796532604852.html",
-            "kind": "사람·도전",
-            "event": "us-students-antarctica-trip",
-            "reason": "미국 학생들이 남극으로 2주간 탐사 여행을 간 이야기로, 신기하고 긍정적인 내용이며 누가 어디서 무엇을 했는지 명확하다.",
+            "title": "UAE museum displays remains of extinct wild camels discovered in Dubai and Abu Dhabi",
+            "url": "https://www.hindustantimes.com/trending/uae-museum-displays-remains-of-extinct-wild-camels-discovered-in-dubai-and-abu-dhabi-101796641303154.html",
+            "kind": "발견·장소",
+            "event": "uae-extinct-camels",
+            "reason": "두바이와 아부다비에서 발견된 멸종된 야생 낙타의 뼈를 박물관에서 전시한다는 신기한 사실로, 누가 어디서 무엇을 했는지가 명확해 흥미롭습니다.",
             "result": "통과"
           },
           {
-            "source": "Hindustan Times",
-            "title": "‘I know what it's like to need help’: UK man who lived in car with daughter now works at food charity",
-            "url": "https://www.hindustantimes.com/trending/i-know-what-its-like-to-need-help-uk-man-who-lived-in-car-with-daughter-now-works-at-food-charity-101796546812189.html",
-            "kind": "사람·도전",
-            "event": "uk-man-food-charity",
-            "reason": "차에서 딸과 살던 영국 남성이 음식 자선단체에서 일하게 된 훈훈한 이야기로, 실제 인물과 사건이 분명하며 남에게 전하고 싶은 내용이다.",
-            "result": "통과"
-          },
-          {
-            "source": "서울신문",
-            "title": "“귓속에 바퀴벌레가!” 기겁했는데…정체는 양파처럼 쌓인 ‘거대 ○○’ [월드픽]",
-            "url": "https://www.seoul.co.kr/news/newsView.php?id=20261206500086",
-            "kind": "동물",
-            "event": "taiwan-ear-wax-story",
-            "reason": "대만 여성의 귀에서 바퀴벌레로 오해받은 거대한 귀지 덩어리가 발견된 신기하고 웃긴 사건으로, 누가 어디서 무엇을 했는지 분명하다.",
-            "result": "통과"
-          },
-          {
-            "source": "Hindustan Times",
-            "title": "US woman quits corporate job, invests $30,000 to turn lifelong bookstore dream into reality",
-            "url": "https://www.hindustantimes.com/trending/us/us-woman-quits-corporate-job-invests-30-000-to-turn-lifelong-bookstore-dream-into-reality-101796561188604.html",
-            "kind": "사람·도전",
-            "event": "us-woman-bookstore-dream",
-            "reason": "미국 여성이 직장을 그만두고 평생 꿈인 서점을 열기 위해 투자한 이야기로, 실제 인물과 사건이 분명하며 훈훈하고 영감을 주는 내용이다.",
+            "source": "Vice",
+            "title": "This GTA 6 Voice Actor Recorded Over 15,000 Lines of Dialogue, and He Hasn’t Even Played the Game Yet",
+            "url": "https://www.vice.com/en/article/this-gta-6-voice-actor-recorded-over-15000-lines-of-dialogue-and-he-hasnt-even-played-the-game-yet/",
+            "kind": "연예·운세",
+            "event": "gta6-voice-actor",
+            "reason": "GTA 6의 성우가 게임을 플레이하지도 않고 15,000줄 이상의 대사를 녹음했다는 신기한 사실로, 누가 무엇을 했는지가 분명해 재미있고 흥미로운 이야기입니다.",
             "result": "통과"
           }
         ]
@@ -333,135 +344,96 @@
     ],
     "final": [
       {
-        "source": "Good News Network",
-        "title": "Amazon Delivery Driver who Sang a Christmas Greeting to Doorbell Cam Gets Huge Surprise (MUST-SEE)",
-        "url": "https://www.goodnewsnetwork.org/amazon-driver-who-sang-christmas-greeting-to-camera-gets-huge-surprise/",
+        "source": "Hindustan Times",
+        "title": "US woman allegedly faked cancer for years, collected $200,000 from friends and family for treatment",
+        "url": "https://www.hindustantimes.com/trending/us/us-woman-allegedly-faked-cancer-for-years-collected-200-000-from-friends-and-family-for-treatment-101796647864545.html",
+        "kind": "비극·범죄",
+        "event": "us-fake-cancer-fraud",
+        "reason": "실제로 일어난 충격적인 사기 사건으로, 미국 여성 한 명이 수년간 암 환자인 척하며 가족과 친구들로부터 20만 달러를 모금했다는 내용이다. 피해자가 24명이나 되고, 구체적인 인물과 장소가 명확해 독자들이 주변에 이야기하기 좋은 소재다.",
+        "result": "선정"
+      },
+      {
+        "source": "Daily Star",
+        "title": "'I stopped breathing after neck surgery - I saw the truth about death'",
+        "url": "https://www.dailystar.co.uk/news/weird-news/i-stopped-breathing-after-neck-37952163",
         "kind": "사람·도전",
-        "event": "amazon-delivery-driver-christmas-song",
-        "reason": "미국 조지아주에서 아마존 배달 기사가 크리스마스 인사를 노래하다가 가족의 선물로 감동받은 이야기로, 실제로 일어난 일이며 훈훈하고 남에게 이야기해주고 싶은 내용이다.",
+        "event": "uk-near-death-experience",
+        "reason": "영국의 심리치료사가 목 수술 후 기도 폐쇄로 거의 죽음에 이르렀다가 겪은 임사체험을 이야기한다. 죽음에 대한 신비롭고 훈훈한 경험담으로, 점심시간에 읽기 좋고 주변에 공유할 만하다.",
         "result": "최근 발행"
       },
       {
-        "source": "Hindustan Times",
-        "title": "Amazon delivery driver sings Christmas song outside customer’s home in US, strangers raise over $4,000 for him",
-        "url": "https://www.hindustantimes.com/trending/us/amazon-delivery-driver-sings-christmas-song-outside-customer-s-home-in-us-strangers-raise-over-4-000-for-him-101796604321320.html",
-        "kind": "사람·도전",
-        "event": "amazon-delivery-driver-christmas-song",
-        "reason": "같은 사건으로, 미국에서 배달 기사가 노래한 영상이 화제가 되어 모금이 이루어진 훈훈한 이야기이다.",
-        "result": "같은 사건"
-      },
-      {
-        "source": "Hindustan Times",
-        "title": "Australian teenager stranded at sea for around 8 hours after losing jet ski key, rescued after firing his last flare",
-        "url": "https://www.hindustantimes.com/trending/australian-teenager-stranded-at-sea-for-around-8-hours-after-losing-jet-ski-key-rescued-after-firing-his-last-flare-101796607137399.html",
-        "kind": "사람·도전",
-        "event": "australian-teenager-sea-rescue",
-        "reason": "호주 10대 소년이 제트스키 키를 잃어 바다에 8시간 동안 고립되었다가 마지막 신호탄으로 구조된 실제 사건으로, 신기하고 남에게 이야기할 만하다.",
-        "result": "선정"
-      },
-      {
         "source": "서울신문",
-        "title": "“축구공이 아들 살렸다”…배에 공 맞은 6살, 검사해보니 ‘4기 암’ [월드픽]",
-        "url": "https://www.seoul.co.kr/news/newsView.php?id=20261206500069",
+        "title": "친구들은 다 화려한 파티하는데…아빠 쓰레기차 앞에서 생일 축하한 15세女 ‘감동 사연’ [월드픽]",
+        "url": "https://www.seoul.co.kr/news/newsView.php?id=20261208500010",
         "kind": "사람·도전",
-        "event": "australian-boy-saved-by-soccer-ball",
-        "reason": "호주에서 6살 소년이 축구공에 맞아 숨겨진 암이 발견되어 치료받은 훈훈하고 놀라운 실제 이야기이다.",
-        "result": "선정"
-      },
-      {
-        "source": "서울신문",
-        "title": "“AI 알려준 지름길로 가다 죽을 뻔”…7.6m 아래로 추락한 美등산객 [월드픽]",
-        "url": "https://www.seoul.co.kr/news/newsView.php?id=20261206500050",
-        "kind": "사람·도전",
-        "event": "us-hiker-falls-following-ai",
-        "reason": "미국에서 AI가 알려준 지름길을 따라가다 절벽 아래로 추락한 등산객이 15시간 만에 구조된 실제 사건으로, 신기하고 오싹한 이야기이다.",
+        "event": "mexico-birthday-trash-truck",
+        "reason": "멕시코 15세 소녀가 아버지의 쓰레기 수거 트럭 앞에서 생일을 축하한 감동적인 사연이다. 국내 뉴스지만 해외 이야기로 분류 가능하며, 훈훈하고 남에게 이야기해주기 좋은 내용이다.",
         "result": "선정"
       },
       {
         "source": "Hindustan Times",
-        "title": "Woman buys abandoned house in rural Japan for $12,000 after travelling to 50 countries",
-        "url": "https://www.hindustantimes.com/trending/i-found-a-place-i-didn-t-want-to-leave-woman-buys-abandoned-house-in-rural-japan-for-12000-101796550628296.html",
+        "title": "Dutch man embarks on hitchhiking journey from England to North Korea because it ‘sounded kind of funny’",
+        "url": "https://www.hindustantimes.com/trending/dutch-man-embarks-on-hitchhiking-journey-from-england-to-north-korea-because-it-sounded-kind-of-funny-101796660031425.html",
         "kind": "사람·도전",
-        "event": "woman-buys-abandoned-house-japan",
-        "reason": "일본 시골에서 5만 달러 이하로 버려진 집을 산 여성의 실제 이야기로, 신기하고 남에게 이야기할 만하다.",
-        "result": "선정"
-      },
-      {
-        "source": "Good News Network",
-        "title": "Teen Makes $20k Repairing and Reselling Gaming Consoles–And Learned it All on YouTube",
-        "url": "https://www.goodnewsnetwork.org/teen-makes-20k-repairing-and-reselling-gaming-consoles/",
-        "kind": "사람·도전",
-        "event": "teen-earnings-gaming-consoles",
-        "reason": "유튜브로 독학해 고장난 게임기를 수리해 2만 달러를 번 10대 소년의 실제 이야기로, 신기하고 훈훈하다.",
+        "event": "netherlands-hitchhiking-north-korea",
+        "reason": "네덜란드 남성이 영국에서 북한까지 히치하이킹 여행을 떠난다는 독특하고 신기한 이야기다. 구체적인 인물과 장소가 명확하며, 재미있고 흥미로운 소재다.",
         "result": "선정"
       },
       {
         "source": "Hindustan Times",
-        "title": "‘I know what it's like to need help’: UK man who lived in car with daughter now works at food charity",
-        "url": "https://www.hindustantimes.com/trending/i-know-what-its-like-to-need-help-uk-man-who-lived-in-car-with-daughter-now-works-at-food-charity-101796546812189.html",
-        "kind": "사람·도전",
-        "event": "uk-man-from-homelessness-to-charity",
-        "reason": "영국에서 차에서 딸과 살던 남성이 음식 자선단체에서 일하게 된 훈훈한 실제 이야기로, 남에게 이야기해주기 좋다.",
+        "title": "19-year-old man in Alaska dies after accidentally shooting himself while showing gun to a friend on FaceTime",
+        "url": "https://www.hindustantimes.com/trending/us/19yearold-man-in-alaska-dies-after-accidentally-shooting-himself-while-showing-gun-to-a-friend-on-facetime-101796663382124.html",
+        "kind": "비극·범죄",
+        "event": "us-alaska-accidental-shooting",
+        "reason": "미국 알래스카에서 19세 남성이 친구에게 총을 보여주다 실수로 자신을 쏴 사망한 사건이다. 실제 사건이며, 구체적인 인물과 장소가 명확해 충격적이고 이야기할 만하다.",
         "result": "매체 상한"
       },
       {
-        "source": "Daily Star",
-        "title": "Author who experienced 'full physical death' in car crash 'met mysterious figure'",
-        "url": "https://www.dailystar.co.uk/news/weird-news/experienced-full-physical-death-met-37949877",
-        "kind": "사람·도전",
-        "event": "near-death-experience-encounter",
-        "reason": "실제로 교통사고로 '완전한 육체적 죽음'을 경험한 작가가 신비한 인물을 만났다는 이야기는 처음 들으면 '진짜?'라는 반응을 불러일으키고, 신기하고 훈훈해서 주변에 이야기하고 싶어질 만한 내용입니다. 기사에 누가, 어디서, 무엇을 했는지가 분명히 나와 있습니다.",
-        "result": "예비"
+        "source": "Vice",
+        "title": "42,000 Years Ago, Humans Were Taking Wallabies on Ocean Voyages (And Scientists Think They Know Why)",
+        "url": "https://www.vice.com/en/article/42000-years-ago-humans-were-taking-wallabies-on-ocean-voyages-and-scientists-think-they-know-why/",
+        "kind": "발견·장소",
+        "event": "prehistoric-wallaby-voyage",
+        "reason": "4만 2천년 전 인류가 바다 여행에 왈라비를 데려갔다는 고고학적 발견이다. 신기하고 흥미로운 과학 이야기로, 국내외 독자 모두에게 흥미를 끌 수 있다.",
+        "result": "선정"
       },
       {
-        "source": "Daily Star",
-        "title": "Woman who 'died' says she knows what happens after death – and it's a 'relief'",
-        "url": "https://www.dailystar.co.uk/news/weird-news/woman-who-died-says-knows-37942388",
-        "kind": "사람·도전",
-        "event": "near-death-experience-encounter",
-        "reason": "2008년에 갑작스러운 패혈증으로 거의 죽음에 이른 여성이 사후 세계를 경험하고 그 경험을 통해 삶의 의미를 알게 되었다는 이야기는 신기하고 훈훈해서 공유할 가치가 있습니다. 누가, 언제, 무엇을 했는지가 명확히 나옵니다. 같은 사건 범주이지만 다른 인물의 이야기로 두 건 모두 흥미롭습니다.",
-        "result": "같은 사건"
+        "source": "Vice",
+        "title": "4 Prehistoric Animals That Sound Completely Made Up (But Actually Existed)",
+        "url": "https://www.vice.com/en/article/4-prehistoric-animals-that-sound-completely-made-up-but-actually-existed/",
+        "kind": "동물",
+        "event": "prehistoric-animals",
+        "reason": "믿기 어려운 선사시대 동물 4종을 소개하는 기사로, 신기하고 재미있는 내용이다. 과학적 근거가 있는 이야기라 신뢰성도 높다.",
+        "result": "선정"
       },
       {
-        "source": "Daily Star",
-        "title": "People are 'today years old' after finally realising what WD-40 means",
-        "url": "https://www.dailystar.co.uk/real-life/people-today-years-old-after-37944517",
+        "source": "Vice",
+        "title": "Bethesda Gives Fan With Cancer an Early Look at Elder Scrolls 6: ‘A Dream Come True’",
+        "url": "https://www.vice.com/en/article/bethesda-gives-fan-with-cancer-an-early-look-at-elder-scrolls-6-a-dream-come-true/",
         "kind": "사람·도전",
-        "event": "wd40-meaning-revelation",
-        "reason": "WD-40의 뜻을 이제야 알게 되었다는 이야기는 가볍고 웃기며, 직장인 점심시간에 읽기 좋은 내용입니다. 실제로 사람들이 경험한 일이며, 누가 어디서 했는지는 덜 중요하지만 일상에서 흔히 접하는 제품과 관련된 이야기라 친근합니다.",
-        "result": "예비"
+        "event": "bethesda-cancer-fan-early-access",
+        "reason": "암 환자 팬에게 게임 개발사가 특별히 신작 게임을 미리 보여준 훈훈한 이야기다. 게임과 인간적인 감동이 결합되어 있어 공유할 만하다.",
+        "result": "매체 상한"
       }
     ],
     "final_out": [
       {
         "source": "Hindustan Times",
-        "title": "US school takes Class 8 students on two-week trip to Antarctica to work as citizen scientists",
-        "url": "https://www.hindustantimes.com/trending/us/us-school-takes-class-8-students-on-two-week-trip-to-antarctica-to-work-as-citizen-scientists-101796532604852.html",
+        "title": "US man laid off 6 times, including twice by Microsoft, says savings and retirement funds are nearly gone",
+        "url": "https://www.hindustantimes.com/trending/us/us-man-laid-off-6-times-including-twice-by-microsoft-says-savings-and-retirement-funds-are-nearly-gone-101796652965310.html",
         "kind": "사람·도전"
       },
       {
         "source": "Hindustan Times",
-        "title": "NASA astronaut Anil Menon completes 42.2-km marathon aboard International Space Station",
-        "url": "https://www.hindustantimes.com/trending/nasa-astronaut-anil-menon-completes-42-2-km-marathon-aboard-international-space-station-101796535876520.html",
-        "kind": "사람·도전"
-      },
-      {
-        "source": "Hindustan Times",
-        "title": "US woman quits corporate job, invests $30,000 to turn lifelong bookstore dream into reality",
-        "url": "https://www.hindustantimes.com/trending/us/us-woman-quits-corporate-job-invests-30-000-to-turn-lifelong-bookstore-dream-into-reality-101796561188604.html",
-        "kind": "사람·도전"
-      },
-      {
-        "source": "서울신문",
-        "title": "“귓속에 바퀴벌레가!” 기겁했는데…정체는 양파처럼 쌓인 ‘거대 ○○’ [월드픽]",
-        "url": "https://www.seoul.co.kr/news/newsView.php?id=20261206500086",
-        "kind": "동물"
-      },
-      {
-        "source": "Hindustan Times",
-        "title": "Botswana's 1,098-carat Star diamond to go on world tour before Geneva auction in 2027",
-        "url": "https://www.hindustantimes.com/trending/botswanas-1-098-carat-star-diamond-to-go-on-world-tour-before-geneva-auction-in-2027-101796525768802.html",
+        "title": "UAE museum displays remains of extinct wild camels discovered in Dubai and Abu Dhabi",
+        "url": "https://www.hindustantimes.com/trending/uae-museum-displays-remains-of-extinct-wild-camels-discovered-in-dubai-and-abu-dhabi-101796641303154.html",
         "kind": "발견·장소"
+      },
+      {
+        "source": "Vice",
+        "title": "This GTA 6 Voice Actor Recorded Over 15,000 Lines of Dialogue, and He Hasn’t Even Played the Game Yet",
+        "url": "https://www.vice.com/en/article/this-gta-6-voice-actor-recorded-over-15000-lines-of-dialogue-and-he-hasnt-even-played-the-game-yet/",
+        "kind": "연예·운세"
       }
     ]
   },
@@ -469,58 +441,58 @@
   "published": [
     {
       "source": "Hindustan Times",
-      "headline": "호주 19세 청소년, 제트스키 키 분실 후 8시간 해상 표류하다 마지막 신호탄으로 구조",
-      "url": "https://www.hindustantimes.com/trending/australian-teenager-stranded-at-sea-for-around-8-hours-after-losing-jet-ski-key-rescued-after-firing-his-last-flare-101796607137399.html",
-      "image": "https://www.hindustantimes.com/ht-img/img/2026/12/07/1600x900/logo/Flare_Signal_Across_the_Open_Sea_1796607415659_gNMr_1796607421821_7Nbx_c81ca06b-cd36-41e9-8101-d4d23c5d7c44_9TLe.png",
-      "kind": "사람·도전",
+      "headline": "미국 여성, 암 투병 거짓말로 20만 달러 모금 후 사기 혐의 기소",
+      "url": "https://www.hindustantimes.com/trending/us/us-woman-allegedly-faked-cancer-for-years-collected-200-000-from-friends-and-family-for-treatment-101796647864545.html",
+      "image": "https://www.hindustantimes.com/ht-img/img/2026/12/07/1600x900/logo/lexi_thomas_1796648469568_jhk9_1796648545037_wEg1_7a7544aa-01c1-467d-81de-62e24d1d154e_7KPF.jpg",
+      "kind": "비극·범죄",
       "topic": "사건·사고",
-      "event": "australian-teenager-sea-rescue",
-      "reason": "호주 10대 소년이 제트스키 키를 잃어 바다에 8시간 동안 고립되었다가 마지막 신호탄으로 구조된 실제 사건으로, 신기하고 남에게 이야기할 만하다.",
-      "why": "청소년이 안전 조끼 대신 손목에 안전 코드를 감아 떨어졌고, 휴대전화 배터리 방전과 통신 불량으로 구조 요청이 늦어졌기 때문입니다."
+      "event": "us-fake-cancer-fraud",
+      "reason": "실제로 일어난 충격적인 사기 사건으로, 미국 여성 한 명이 수년간 암 환자인 척하며 가족과 친구들로부터 20만 달러를 모금했다는 내용이다. 피해자가 24명이나 되고, 구체적인 인물과 장소가 명확해 독자들이 주변에 이야기하기 좋은 소재다.",
+      "why": "검찰은 예비 회계 조사 결과 모금된 돈이 치료 시설에 단 한 푼도 사용되지 않았다고 밝혔습니다."
     },
     {
       "source": "서울신문",
-      "headline": "호주 6세 소년, 축구공 맞은 뒤 4기 암 조기 발견해 치료 성공",
-      "url": "https://www.seoul.co.kr/news/newsView.php?id=20261206500069",
-      "image": "https://img.seoul.co.kr//img/upload/2026/12/06/SSC_20261206150432_O2.jpg.webp",
+      "headline": "멕시코 15세 소녀, 아버지 쓰레기 수거 트럭 앞에서 생일 사진 촬영해 화제",
+      "url": "https://www.seoul.co.kr/news/newsView.php?id=20261208500010",
+      "image": "https://img.seoul.co.kr//img/upload/2026/12/08/SSC_20261208075414_O2.png.webp",
       "kind": "사람·도전",
       "topic": "사람",
-      "event": "australian-boy-saved-by-soccer-ball",
-      "reason": "호주에서 6살 소년이 축구공에 맞아 숨겨진 암이 발견되어 치료받은 훈훈하고 놀라운 실제 이야기이다.",
-      "why": "의료진은 축구공에 맞은 사고가 암을 조기에 발견하는 계기가 되어 소년이 늦지 않게 치료를 받을 수 있었다고 설명했습니다."
-    },
-    {
-      "source": "서울신문",
-      "headline": "AI 추천 비공식 경로 따라 하산하다 추락한 미국 등산객, 15시간 만에 구조",
-      "url": "https://www.seoul.co.kr/news/newsView.php?id=20261206500050",
-      "image": "https://img.seoul.co.kr//img/upload/2026/12/06/SSC_20261206125945_O2.jpg.webp",
-      "kind": "사람·도전",
-      "topic": "사건·사고",
-      "event": "us-hiker-falls-following-ai",
-      "reason": "미국에서 AI가 알려준 지름길을 따라가다 절벽 아래로 추락한 등산객이 15시간 만에 구조된 실제 사건으로, 신기하고 오싹한 이야기이다.",
-      "why": "AI 챗봇이 지도에 표시되지 않은 비공식 경로를 ‘현지인 루트’라고 소개해 등산객이 이를 신뢰하고 따라간 점이 사고 원인으로 작용했습니다."
+      "event": "mexico-birthday-trash-truck",
+      "reason": "멕시코 15세 소녀가 아버지의 쓰레기 수거 트럭 앞에서 생일을 축하한 감동적인 사연이다. 국내 뉴스지만 해외 이야기로 분류 가능하며, 훈훈하고 남에게 이야기해주기 좋은 내용이다.",
+      "why": "킨세아녜라는 멕시코에서 15세 소녀가 성숙한 여성으로 성장하는 것을 기념하는 중요한 전통 의식으로, 가족들이 성대한 축하 행사를 열고 기념사진을 촬영하는 관습이 있습니다."
     },
     {
       "source": "Hindustan Times",
-      "headline": "일본 시골에서 1만 2천 달러에 버려진 집 산 여성, 현지서 사업도 시작",
-      "url": "https://www.hindustantimes.com/trending/i-found-a-place-i-didn-t-want-to-leave-woman-buys-abandoned-house-in-rural-japan-for-12000-101796550628296.html",
-      "image": "https://www.hindustantimes.com/ht-img/img/2026/12/06/1600x900/logo/Untitled_Design_1796552163327_hmx1_1796552166388_lwmX_815b791e-785c-42e3-b241-166bfa60e316_7IUb.png",
+      "headline": "네덜란드 청년, 영국서 출발해 히치하이킹으로 북한까지 여행 도전",
+      "url": "https://www.hindustantimes.com/trending/dutch-man-embarks-on-hitchhiking-journey-from-england-to-north-korea-because-it-sounded-kind-of-funny-101796660031425.html",
+      "image": "https://www.hindustantimes.com/ht-img/img/2026/12/07/1600x900/logo/Timo_de_Jong_1796660157676_h2x8_1796660168733_Y1Ru_a9a4c614-2a48-430d-a95d-ddef6eecbdb4_6Nwc.jpg",
       "kind": "사람·도전",
       "topic": "사람",
-      "event": "woman-buys-abandoned-house-japan",
-      "reason": "일본 시골에서 5만 달러 이하로 버려진 집을 산 여성의 실제 이야기로, 신기하고 남에게 이야기할 만하다.",
-      "why": "일본의 아키야 뱅크라는 빈집 광고 시스템을 통해 15년간 비어 있던 집을 발견했고, 전 주인의 아들이 계속 관리해온 집을 구매했습니다."
+      "event": "netherlands-hitchhiking-north-korea",
+      "reason": "네덜란드 남성이 영국에서 북한까지 히치하이킹 여행을 떠난다는 독특하고 신기한 이야기다. 구체적인 인물과 장소가 명확하며, 재미있고 흥미로운 소재다.",
+      "why": "북한은 현재 관광객에게 비자를 발급하지 않아 입국이 불확실하며, 티모 드 용은 2027년 4월 열릴 예정이던 평양 마라톤 참가를 통해 입국하려 했으나 일정이 10월로 변경되어 계획에 영향을 받았습니다."
     },
     {
-      "source": "Good News Network",
-      "headline": "자기주도 학습 10대, 고장 난 게임기 수리해 2만 달러 벌어",
-      "url": "https://www.goodnewsnetwork.org/teen-makes-20k-repairing-and-reselling-gaming-consoles/",
-      "image": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/12/Zeeshan-Naveed-circuit-board-via-SWNS.jpeg",
-      "kind": "사람·도전",
-      "topic": "사람",
-      "event": "teen-earnings-gaming-consoles",
-      "reason": "유튜브로 독학해 고장난 게임기를 수리해 2만 달러를 번 10대 소년의 실제 이야기로, 신기하고 훈훈하다.",
-      "why": "그는 고장 난 게임기 부품을 저렴하게 구입해 수리 후 재판매하는 방식으로 수익을 창출하며, 특히 GTA 6 출시로 PS5 수요가 높아 판매가 활발했습니다."
+      "source": "Vice",
+      "headline": "인류 최초 바다 여행 동물은 캥거루과 왈라비였다",
+      "url": "https://www.vice.com/en/article/42000-years-ago-humans-were-taking-wallabies-on-ocean-voyages-and-scientists-think-they-know-why/",
+      "image": "https://www.vice.com/wp-content/uploads/sites/2/2026/12/42000-Years-Ago-Humans-Were-Taking-Wallabies-on-Ocean-Voyages-And-Scientists-Think-They-Know-Why.jpg?w=1280",
+      "kind": "발견·장소",
+      "topic": "동물",
+      "event": "prehistoric-wallaby-voyage",
+      "reason": "4만 2천년 전 인류가 바다 여행에 왈라비를 데려갔다는 고고학적 발견이다. 신기하고 흥미로운 과학 이야기로, 국내외 독자 모두에게 흥미를 끌 수 있다.",
+      "why": "왈라비는 수영 능력이 제한적이고 포르다타와 고대 대륙 사이 거리가 62마일로, 자연적으로 이동할 수 없기 때문입니다."
+    },
+    {
+      "source": "Vice",
+      "headline": "고대 지구를 지배한 괴물 같은 고대 동물들",
+      "url": "https://www.vice.com/en/article/4-prehistoric-animals-that-sound-completely-made-up-but-actually-existed/",
+      "image": "https://www.vice.com/wp-content/uploads/sites/2/2026/12/4-Weird-Ancient-Beasts-That-Sound-Like-Video-Game-Enemies.jpg?w=1280",
+      "kind": "동물",
+      "topic": "동물",
+      "event": "prehistoric-animals",
+      "reason": "믿기 어려운 선사시대 동물 4종을 소개하는 기사로, 신기하고 재미있는 내용이다. 과학적 근거가 있는 이야기라 신뢰성도 높다.",
+      "why": "이 동물들은 고대 생태계에서 최상위 포식자로 군림했으며, 그들의 독특한 신체 구조와 사냥 방식은 당시 환경에 적응한 결과입니다."
     }
   ]
 }

@@ -1,40 +1,5 @@
 [
  {
-  "date": "2026-11-23",
-  "source": "Hindustan Times",
-  "title": "New Zealand woman swallows fork while trying to induce vomiting, forcing doctors to operate",
-  "url": "https://www.hindustantimes.com/trending/woman-swallows-fork-while-trying-to-induce-vomiting-forcing-doctors-to-operate-101795319720616.html",
-  "event": "new-zealand-fork-surgery"
- },
- {
-  "date": "2026-11-23",
-  "source": "Hindustan Times",
-  "title": "Man seen firing shots at Agra wedding tracked down and arrested after video goes viral",
-  "url": "https://www.hindustantimes.com/trending/man-seen-firing-shots-at-agra-wedding-tracked-down-and-arrested-after-video-goes-viral-101795327631611.html",
-  "event": "agra-wedding-shooting"
- },
- {
-  "date": "2026-11-23",
-  "source": "서울신문",
-  "title": "100세까지 장수했는데 집 근처서 차에 치여 숨져… “열흘간 조기 게양” 어르신 기린 美마을 [월드픽]",
-  "url": "https://www.seoul.co.kr/news/newsView.php?id=20261123500001",
-  "event": "us-elderly-accident"
- },
- {
-  "date": "2026-11-23",
-  "source": "Good News Network",
-  "title": "The First Museum Built in a Children’s Hospital Fulfills Dying Boy’s Wish For Playtime During Chemo",
-  "url": "https://www.goodnewsnetwork.org/the-first-museum-built-in-a-childrens-hospital-fulfills-dying-boys-wish/",
-  "event": "childrens-hospital-museum"
- },
- {
-  "date": "2026-11-23",
-  "source": "Good News Network",
-  "title": "‘Extraordinary’ Drug May Actually Cure High Blood Pressure Caused by Hormones, And it’s FDA-Approved",
-  "url": "https://www.goodnewsnetwork.org/drug-may-actually-cure-high-blood-pressure-caused-by-hormones/",
-  "event": "fda-approved-drug"
- },
- {
   "date": "2026-11-24",
   "source": "서울신문",
   "title": "‘버스 손잡이’ 혀로 핥는 영상 SNS 확산…日 버스기사 ‘위생 테러’ 경악 [월드픽]",
@@ -481,5 +446,40 @@
   "title": "Teen Makes $20k Repairing and Reselling Gaming Consoles–And Learned it All on YouTube",
   "url": "https://www.goodnewsnetwork.org/teen-makes-20k-repairing-and-reselling-gaming-consoles/",
   "event": "teen-earnings-gaming-consoles"
+ },
+ {
+  "date": "2026-12-08",
+  "source": "Hindustan Times",
+  "title": "US woman allegedly faked cancer for years, collected $200,000 from friends and family for treatment",
+  "url": "https://www.hindustantimes.com/trending/us/us-woman-allegedly-faked-cancer-for-years-collected-200-000-from-friends-and-family-for-treatment-101796647864545.html",
+  "event": "us-fake-cancer-fraud"
+ },
+ {
+  "date": "2026-12-08",
+  "source": "서울신문",
+  "title": "친구들은 다 화려한 파티하는데…아빠 쓰레기차 앞에서 생일 축하한 15세女 ‘감동 사연’ [월드픽]",
+  "url": "https://www.seoul.co.kr/news/newsView.php?id=20261208500010",
+  "event": "mexico-birthday-trash-truck"
+ },
+ {
+  "date": "2026-12-08",
+  "source": "Hindustan Times",
+  "title": "Dutch man embarks on hitchhiking journey from England to North Korea because it ‘sounded kind of funny’",
+  "url": "https://www.hindustantimes.com/trending/dutch-man-embarks-on-hitchhiking-journey-from-england-to-north-korea-because-it-sounded-kind-of-funny-101796660031425.html",
+  "event": "netherlands-hitchhiking-north-korea"
+ },
+ {
+  "date": "2026-12-08",
+  "source": "Vice",
+  "title": "42,000 Years Ago, Humans Were Taking Wallabies on Ocean Voyages (And Scientists Think They Know Why)",
+  "url": "https://www.vice.com/en/article/42000-years-ago-humans-were-taking-wallabies-on-ocean-voyages-and-scientists-think-they-know-why/",
+  "event": "prehistoric-wallaby-voyage"
+ },
+ {
+  "date": "2026-12-08",
+  "source": "Vice",
+  "title": "4 Prehistoric Animals That Sound Completely Made Up (But Actually Existed)",
+  "url": "https://www.vice.com/en/article/4-prehistoric-animals-that-sound-completely-made-up-but-actually-existed/",
+  "event": "prehistoric-animals"
  }
 ]

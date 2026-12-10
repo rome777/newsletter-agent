@@ -1,40 +1,5 @@
 [
  {
-  "date": "2026-11-25",
-  "source": "서울신문",
-  "title": "“딱 보면 잔디밭인데” 한 발 내딛자 물속 ‘풍덩’…30대女 끝내 숨졌다 [월드픽]",
-  "url": "https://www.seoul.co.kr/news/newsView.php?id=20261124500286",
-  "event": "uk-canal-accident-2024"
- },
- {
-  "date": "2026-11-25",
-  "source": "Good News Network",
-  "title": "Retired Teacher Turns Retired Musical Instruments into Bird Feeders (LOOK)",
-  "url": "https://www.goodnewsnetwork.org/retired-teacher-turns-retired-musical-instruments-into-bird-feeders-look/",
-  "event": "canada-musical-instruments-birdfeeders-2024"
- },
- {
-  "date": "2026-11-25",
-  "source": "Daily Star",
-  "title": "Skydiver forgets to tighten goggles before jump then instantly regret it",
-  "url": "https://www.dailystar.co.uk/real-life/skydiving-goggles-viral-news-instagram-37909403",
-  "event": "skydiving-goggles-incident-2024"
- },
- {
-  "date": "2026-11-25",
-  "source": "Hindustan Times",
-  "title": "Divorced Japanese couple remarries each other in Lucknow temple: ‘It was a very precious experience’",
-  "url": "https://www.hindustantimes.com/trending/divorced-japanese-couple-remarries-each-other-in-lucknow-temple-it-was-a-very-precious-experience-101795506714087.html",
-  "event": "japan-couple-remarriage-india-2024"
- },
- {
-  "date": "2026-11-25",
-  "source": "Hindustan Times",
-  "title": "Indian expats carry 30-metre UAE flag at Dubai Run, feature in Crown Prince's video",
-  "url": "https://www.hindustantimes.com/trending/indian-expats-carry-30-metre-uae-flag-at-dubai-run-feature-in-crown-princes-video-101795511033887.html",
-  "event": "india-uae-flag-dubai-run-2024"
- },
- {
   "date": "2026-11-26",
   "source": "Good News Network",
   "title": "Detectives Recover 13th Century Sculpture Stolen by Notorious ‘Gentleman Thief’ Erik the Belgian",
@@ -481,5 +446,12 @@
   "title": "Scientists Discover 3 New Dinosaur Species After Reexamining Velociraptor Fossils",
   "url": "https://www.vice.com/en/article/scientists-discover-3-new-dinosaur-species-after-reexamining-velociraptor-fossils/",
   "event": "dinosaur-discovery-velociraptor"
+ },
+ {
+  "date": "2026-12-10",
+  "source": "Hindustan Times",
+  "title": "Canadian ex-flight attendant who posed as pilot to take 245 free flights sentenced to 6 months in US prison",
+  "url": "https://www.hindustantimes.com/trending/us/canadian-ex-flight-attendant-who-posed-as-pilot-to-take-245-free-flights-sentenced-to-6-months-in-us-prison-101796809772805.html",
+  "event": "canadian-flight-attendant-fraud"
  }
 ]

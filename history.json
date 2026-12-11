@@ -1,40 +1,5 @@
 [
  {
-  "date": "2026-11-26",
-  "source": "Good News Network",
-  "title": "Detectives Recover 13th Century Sculpture Stolen by Notorious ‘Gentleman Thief’ Erik the Belgian",
-  "url": "https://www.goodnewsnetwork.org/detectives-recover-13th-century-sculpture-stolen-by-notorious-gentleman-thief-erik-the-belgian/",
-  "event": "belgium-art-theft-13th-century-sculpture"
- },
- {
-  "date": "2026-11-26",
-  "source": "Daily Star",
-  "title": "Stowaway raccoon makes miraculous 6,000 mile journey and then 'invades Nigeria'",
-  "url": "https://www.dailystar.co.uk/news/latest-news/stowaway-raccoon-makes-miraculous-6000-37914961",
-  "event": "canada-nigeria-raccoon-journey"
- },
- {
-  "date": "2026-11-26",
-  "source": "Hindustan Times",
-  "title": "Australian senator Lidia Thorpe plays peek-a-boo with colleague's daughter during parliament session. Watch",
-  "url": "https://www.hindustantimes.com/trending/australian-senator-lidia-thorpe-plays-peek-a-boo-with-colleagues-daughter-during-parliament-session-watch-101795623617304.html",
-  "event": "australia-senator-peekaboo-parliament"
- },
- {
-  "date": "2026-11-26",
-  "source": "Good News Network",
-  "title": "‘Autos for Love’ Owners Delight in Giving Away Cars to Needy Neighbors",
-  "url": "https://www.goodnewsnetwork.org/texas-auto-shop-couple-is-hungry-to-keep-giving-cars-away-to-neighbors-in-need/",
-  "event": "texas-car-giveaway-charity"
- },
- {
-  "date": "2026-11-26",
-  "source": "Daily Star",
-  "title": "Woman got letter saying mystery cousin had left a fortune, and it wasn't a scam",
-  "url": "https://www.dailystar.co.uk/news/latest-news/woman-letter-saying-mystery-cousin-37912261",
-  "event": "uk-woman-inheritance-letter"
- },
- {
   "date": "2026-11-27",
   "source": "Daily Star",
   "title": "Millionaire died alone in New York, then Heir Hunters found UK woman to inherit",
@@ -453,5 +418,40 @@
   "title": "Canadian ex-flight attendant who posed as pilot to take 245 free flights sentenced to 6 months in US prison",
   "url": "https://www.hindustantimes.com/trending/us/canadian-ex-flight-attendant-who-posed-as-pilot-to-take-245-free-flights-sentenced-to-6-months-in-us-prison-101796809772805.html",
   "event": "canadian-flight-attendant-fraud"
+ },
+ {
+  "date": "2026-12-11",
+  "source": "Hindustan Times",
+  "title": "Punch, monkey who won hearts worldwide with his stuffed orangutan toy, dies in Japan",
+  "url": "https://www.hindustantimes.com/trending/punch-the-monkey-who-won-hearts-worldwide-with-his-stuffed-orangutan-toy-dies-aged-1-in-japan-101796979513351.html",
+  "event": "japan-monkey-toy-death"
+ },
+ {
+  "date": "2026-12-11",
+  "source": "Hindustan Times",
+  "title": "Danish comedian unknowingly filmed for 4 months in real-life Truman Show, says experience left him angry",
+  "url": "https://www.hindustantimes.com/trending/danish-comedian-unknowingly-filmed-for-4-months-in-real-life-truman-show-says-experience-left-him-angry-101796910774393.html",
+  "event": "denmark-truman-show"
+ },
+ {
+  "date": "2026-12-11",
+  "source": "Daily Star",
+  "title": "Man gets compliment at cinema and is floored when he realises who it's from",
+  "url": "https://www.dailystar.co.uk/showbiz/man-gets-compliment-cinema-floored-37964519",
+  "event": "cinema-compliment"
+ },
+ {
+  "date": "2026-12-11",
+  "source": "Daily Star",
+  "title": "Man who 'died three times' says Jesus sent him back with a truly chilling message",
+  "url": "https://www.dailystar.co.uk/news/weird-news/man-who-died-three-times-37964974",
+  "event": "near-death-experience"
+ },
+ {
+  "date": "2026-12-11",
+  "source": "서울신문",
+  "title": "베트남 미인대회 최초 한국혼혈女대생, 연예계 진출 전면 거부한 사연…“서울교대 가고파”",
+  "url": "https://www.seoul.co.kr/news/newsView.php?id=20261210500321",
+  "event": "vietnam-beauty-contest-korean-mixed-student"
  }
 ]

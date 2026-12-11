@@ -1,314 +1,344 @@
 {
-  "at": "2026-12-10T18:59:32",
+  "at": "2026-12-11T20:11:37",
   "sent": "sent",
   "log": [
-    "① 수집   24시간 time window · 51건 · 소스 7곳 · 응답 없음 ['Indian Express'] · 0건 ['Metro', 'Good News Network']",
-    "② 선별   51 → 홍보 제외 50 → 라벨 제외 29 → 예선 2조 14 → 1건",
-    "   선정 [Hindustan Times] Canadian ex-flight attendant who posed as pilot to — 실제로 일어난 일이며, 캐나다 출신 전 승무원이 미국에서 245회 무료 비행을 위해 조종사 행세를 하다 6개월 형을 선고받은 사건으로, 처음 들으면 '진짜?' 소리가 나오는 흥미로운 이야기다. 누가, 어디서, 무엇을 했는지가 명확하다.",
-    "④ 검수   1 → 1건",
-    "⑤ 발행   1건 · sent"
+    "① 수집   24시간 time window · 52건 · 소스 7곳 · 응답 없음 ['Indian Express'] · 0건 ['Metro', 'Good News Network']",
+    "② 선별   52 → 홍보 제외 52 → 라벨 제외 24 → 예선 2조 12 → 5건 · 같은 사건 1",
+    "   선정 [Hindustan Times] Punch, monkey who won hearts worldwide with his st — 이 사건은 일본에서 실제로 일어난 일이며, 귀여운 원숭이가 인형을 꼭 쥐고 다니는 모습이 전 세계적으로 화제가 되었고, 그 원숭이가 죽었다는 소식은 처음 들으면 '진짜?'라는 반응을 불러일으킨다. 누가, 어디서, 무엇을 했는지 명확히 나오고, 사람들에게 이야기해주고 싶은 훈훈한 이야기이다.",
+    "   선정 [Hindustan Times] Danish comedian unknowingly filmed for 4 months in — 덴마크 코미디언이 자신도 모르게 4개월간 리얼 트루먼 쇼에 촬영된 사건은 매우 신기하고 믿기 어려운 실제 사건이다. 누가, 어디서, 무엇을 했는지 분명히 나오며, 직장인들이 점심시간에 가볍게 읽기 좋은 흥미로운 이야기이다.",
+    "   선정 [Daily Star] Man gets compliment at cinema and is floored when  — 영화관에서 할리우드 A급 배우에게 옷차림 칭찬을 받은 남성의 이야기는 웃기고 신기하며, 누군가에게 이야기해주고 싶은 훈훈한 에피소드이다. 누가, 어디서, 무엇을 했는지 분명히 나온다.",
+    "   선정 [Daily Star] Man who 'died three times' says Jesus sent him bac — 심장마비로 세 번 죽었다가 살아난 남성이 예수로부터 받은 메시지를 전하는 이야기는 오싹하고 신기한 실제 경험담으로, 점심시간에 읽기 좋은 흥미로운 기사이다.",
+    "   선정 [서울신문] 베트남 미인대회 최초 한국혼혈女대생, 연예계 진출 전면 거부한 사연…“서울교대 가고파” — 베트남 전국 대학생 미인대회에서 한·베 혼혈 여성 최초로 입상한 21세 여대생이 연예계 진출 제의를 거부하고 교사가 되려는 진솔한 사연이 흥미롭고 훈훈하다. 누가 어디서 무엇을 했는지가 분명히 나온다.",
+    "④ 검수   5 → 5건",
+    "⑤ 발행   5건 · sent"
   ],
   "selection": {
-    "candidates": 51,
+    "candidates": 52,
     "already_sent": [],
-    "promo": [
-      {
-        "source": "Hindustan Times",
-        "title": "Irish man's quiz made for WhatsApp group now has hundreds of thousands of daily players",
-        "url": "https://www.hindustantimes.com/trending/irish-mans-quiz-made-for-whatsapp-group-now-has-hundreds-of-thousands-of-daily-players-101796820700964.html",
-        "kind": null
-      }
-    ],
+    "promo": [],
     "labels": {
-      "사람·도전": 10,
-      "연예·운세": 7,
-      "일반 뉴스": 17,
-      "비극·범죄": 10,
-      "발견·장소": 4,
-      "음식·물건": 2
+      "동물": 4,
+      "비극·범죄": 7,
+      "사람·도전": 14,
+      "일반 뉴스": 20,
+      "발견·장소": 1,
+      "음식·물건": 1,
+      "연예·운세": 2,
+      "법·행정": 3
     },
     "label_dropped": [
       {
         "source": "Hindustan Times",
-        "title": "Jensen Huang to David Calhoun: 7 CEOs who took pay cuts or gave up bonuses after company setbacks",
-        "url": "https://www.hindustantimes.com/trending/jensen-huang-to-david-calhoun-7-ceos-who-took-pay-cuts-or-gave-up-bonuses-after-company-setbacks-101796884315440.html",
+        "title": "Britain's spy agency challenges schoolchildren with seven Christmas puzzles to find future codebreakers",
+        "url": "https://www.hindustantimes.com/trending/britains-spy-agency-challenges-schoolchildren-with-seven-christmas-puzzles-to-find-future-codebreakers-101796980382949.html",
         "kind": "일반 뉴스",
         "result": "버림(일반 뉴스)"
       },
       {
         "source": "Hindustan Times",
-        "title": "What India Googled in 2026: IPL, gold rates, Dhurandhar, Ravi Kishan meme and more",
-        "url": "https://www.hindustantimes.com/trending/google-year-in-search-2026-what-india-googled-in-2026-ipl-gold-rates-dhurandhar-ravi-ravi-kishan-meme-and-more-101796883650027.html",
+        "title": "‘Welcome to Mahindra Worli’: Anand Mahindra shares new look of Mumbai Metro station",
+        "url": "https://www.hindustantimes.com/trending/welcome-to-mahindra-worli-anand-mahindra-shares-new-look-of-mumbai-metro-station-101796972716400.html",
         "kind": "일반 뉴스",
         "result": "버림(일반 뉴스)"
       },
       {
         "source": "Hindustan Times",
-        "title": "Kunal Shah says Mark Zuckerberg is 'already obsessed' with WhatsApp’s sound stickers",
-        "url": "https://www.hindustantimes.com/trending/kunal-shah-says-mark-zuckerberg-is-already-obsessed-with-whatsapp-s-sound-stickers-101796877990089.html",
+        "title": "Gadi Eisenkot first met his wife Hana at a sailing club when they were in high school",
+        "url": "https://www.hindustantimes.com/trending/gadi-eisenkot-first-met-his-wife-hana-at-a-sailing-club-when-they-were-in-high-school-101796961653279.html",
         "kind": "일반 뉴스",
         "result": "버림(일반 뉴스)"
       },
       {
         "source": "Hindustan Times",
-        "title": "Indian CEO says team ‘messed up’ after intern tells engineer to ‘go do dishes’ on X",
-        "url": "https://www.hindustantimes.com/trending/indian-ai-ceo-says-team-messed-up-after-intern-tells-engineer-to-go-do-dishes-on-x-101796866653550.html",
+        "title": "‘He’ll be flying Ryanair soon’: Airline takes a dig at Nvidia CEO Jensen Huang's $1 salary",
+        "url": "https://www.hindustantimes.com/trending/hell-be-flying-ryanair-soon-airline-takes-a-dig-at-nvidia-ceo-jensen-huangs-1-salary-101796955599866.html",
         "kind": "일반 뉴스",
         "result": "버림(일반 뉴스)"
       },
       {
         "source": "Hindustan Times",
-        "title": "Indian-origin founder Reshma Saujani questions AI industry's promises to working women: 'We feel gaslit'",
-        "url": "https://www.hindustantimes.com/trending/us/indianorigin-founder-reshma-saujani-questions-ai-industrys-promises-to-working-women-we-feel-gaslit-101796819885977.html",
+        "title": "Gurgaon CEO calls sandwich leave 'one of the most ridiculous HR policies': 'Why penalise employees for planning holidays efficiently?'",
+        "url": "https://www.hindustantimes.com/trending/gurgaon-ceo-calls-sandwich-leave-one-of-the-most-ridiculous-hr-policies-why-penalise-employees-for-planning-holidays-efficiently-101796904601724.html",
         "kind": "일반 뉴스",
         "result": "버림(일반 뉴스)"
       },
       {
-        "source": "Hindustan Times",
-        "title": "Inside Bihar mall’s ‘touch the car’ challenge, where the person who holds on the longest wins  ₹16 lakh car",
-        "url": "https://www.hindustantimes.com/trending/inside-bihar-mall-s-touch-the-car-challenge-where-the-person-who-holds-on-the-longest-wins-rs-16-lakh-car-101796814547539.html",
+        "source": "Vice",
+        "title": "Persona 6 Protagonist and Music Revealed By ATLUS",
+        "url": "https://www.vice.com/en/article/persona-6-protagonist-revealed/",
         "kind": "일반 뉴스",
         "result": "버림(일반 뉴스)"
       },
       {
-        "source": "Hindustan Times",
-        "title": "Delhi entrepreneur suggests new Blinkit feature for office purchases, CEO responds",
-        "url": "https://www.hindustantimes.com/trending/delhi-entrepreneur-suggests-new-blinkit-feature-for-office-purchases-ceo-responds-101796809556864.html",
+        "source": "Vice",
+        "title": "Injustice 3 Officially Announced With Reveal Trailer and April 2027 Release Date",
+        "url": "https://www.vice.com/en/article/injustice-3-officially-announced-with-reveal-trailer-at-the-game-awards-2026/",
+        "kind": "일반 뉴스",
+        "result": "버림(일반 뉴스)"
+      },
+      {
+        "source": "Vice",
+        "title": "Resident Evil Veronica Unveils Gameplay Footage and Release Window at The Game Awards 2026",
+        "url": "https://www.vice.com/en/article/resident-evil-veronica-unveils-gameplay-footage-at-the-game-awards-2026/",
+        "kind": "일반 뉴스",
+        "result": "버림(일반 뉴스)"
+      },
+      {
+        "source": "Vice",
+        "title": "Resident Evil Requiem DLC Release Date Revealed By Capcom",
+        "url": "https://www.vice.com/en/article/resident-evil-requiem-dlc-release-date-echoes-of-spencer/",
+        "kind": "일반 뉴스",
+        "result": "버림(일반 뉴스)"
+      },
+      {
+        "source": "Vice",
+        "title": "Final Fantasy 7 Fortnite Collab Announced at The Game Awards",
+        "url": "https://www.vice.com/en/article/final-fantasy-7-fortnite-collab/",
+        "kind": "일반 뉴스",
+        "result": "버림(일반 뉴스)"
+      },
+      {
+        "source": "Vice",
+        "title": "Kingdom Hearts IV Gets Release Date Update at The Game Awards",
+        "url": "https://www.vice.com/en/article/kingdom-hearts-iv-release-date-update-game-awards/",
+        "kind": "일반 뉴스",
+        "result": "버림(일반 뉴스)"
+      },
+      {
+        "source": "Vice",
+        "title": "BioShock Memento Mori and BioShock Remake Announced at The Game Awards",
+        "url": "https://www.vice.com/en/article/bioshock-memento-mori-bioshock-remake-game-awards/",
+        "kind": "일반 뉴스",
+        "result": "버림(일반 뉴스)"
+      },
+      {
+        "source": "Vice",
+        "title": "The Witcher 4 Gameplay and Release Year Revealed at The Game Awards 2026",
+        "url": "https://www.vice.com/en/article/the-witcher-4-gameplay-revealed-at-the-game-awards-2026/",
+        "kind": "일반 뉴스",
+        "result": "버림(일반 뉴스)"
+      },
+      {
+        "source": "Vice",
+        "title": "The Game Awards 2026 Coverage: Every New Game Announcement and Trailer",
+        "url": "https://www.vice.com/en/article/the-game-awards-2026-coverage-every-new-game-announcement-and-trailer/",
         "kind": "일반 뉴스",
         "result": "버림(일반 뉴스)"
       },
       {
         "source": "서울신문",
-        "title": "日 안보 예산 GDP 3%로 확대… 방위비는 5년간 517조원 책정",
-        "url": "https://www.seoul.co.kr/news/newsView.php?id=20261211011005",
+        "title": "한국, 1200억 들여 주한미군 학교 건설…트럼프는 “해외 미군 빼면 美 더 안전할 수도”",
+        "url": "https://www.seoul.co.kr/news/newsView.php?id=20261211500167",
+        "kind": "일반 뉴스",
+        "result": "버림(일반 뉴스)"
+      },
+      {
+        "source": "서울신문",
+        "title": "외신 “한국 군사정권 때도 없던 일” “李 무죄 뒤집어 ‘정치 폭탄’ 터뜨린 조희대”…초유 대법원장 탄핵 조명",
+        "url": "https://www.seoul.co.kr/news/newsView.php?id=20261211500006",
         "kind": "일반 뉴스",
         "result": "버림(일반 뉴스)"
       },
       {
         "source": "서울신문",
         "title": "FBI 국장, 극비리에 러시아 방문",
-        "url": "https://www.seoul.co.kr/news/newsView.php?id=20261211011002",
+        "url": "https://www.seoul.co.kr/news/newsView.php?id=20261211011010",
         "kind": "일반 뉴스",
         "result": "버림(일반 뉴스)"
       },
       {
         "source": "서울신문",
-        "title": "美, 대통령 해외 군함 발주권 유지… K조선 ‘마스가’ 업고 수주 청신호",
-        "url": "https://www.seoul.co.kr/news/newsView.php?id=20261211008001",
+        "title": "日 안보 예산 GDP 3%로 확대…방위비는 5년간 517조원 책정",
+        "url": "https://www.seoul.co.kr/news/newsView.php?id=20261211011008",
         "kind": "일반 뉴스",
         "result": "버림(일반 뉴스)"
       },
       {
         "source": "서울신문",
-        "title": "美 증액 압박 속 日 방위비 5년간 517조원 추진…안보 예산 두 배로",
-        "url": "https://www.seoul.co.kr/news/newsView.php?id=20261210500185",
-        "kind": "일반 뉴스",
-        "result": "버림(일반 뉴스)"
-      },
-      {
-        "source": "서울신문",
-        "title": "“우주에서 미사일 잡는다”…美·中, 지구 궤도서 벌이는 현실판 ‘스타워즈’ [밀리터리노트]",
-        "url": "https://www.seoul.co.kr/news/newsView.php?id=20261210500089",
-        "kind": "일반 뉴스",
-        "result": "버림(일반 뉴스)"
-      },
-      {
-        "source": "서울신문",
-        "title": "프랑스, 새 원자로 8기 추가 건설 계획 발표",
-        "url": "https://www.seoul.co.kr/news/newsView.php?id=20261210012008",
-        "kind": "일반 뉴스",
-        "result": "버림(일반 뉴스)"
-      },
-      {
-        "source": "서울신문",
-        "title": "아수라장 된 ‘인권의날 기념식’…인권위원장 “尹 방어권 사과 계획 없다”",
-        "url": "https://www.seoul.co.kr/news/newsView.php?id=20261210500225",
-        "kind": "일반 뉴스",
-        "result": "버림(일반 뉴스)"
-      },
-      {
-        "source": "서울신문",
-        "title": "백석예술대학교 영상학부 조현미 교수, ‘제28회 대한민국디자인대상’ 산업통상부장관 표창 수상",
-        "url": "https://www.seoul.co.kr/news/newsView.php?id=20261210500219",
-        "kind": "사람·도전",
+        "title": "서울경찰청, 서울시여성가족재단과 관계성 범죄 예방 ‘맞손’",
+        "url": "https://www.seoul.co.kr/news/newsView.php?id=20261211500219",
+        "kind": "법·행정",
         "result": "버림(국내)"
       },
       {
         "source": "서울신문",
-        "title": "“아픈 상처 기록해 더 안전한 미래로”…경북도, 초대형 산불 백서 낸다",
-        "url": "https://www.seoul.co.kr/news/newsView.php?id=20261210500216",
-        "kind": "일반 뉴스",
-        "result": "버림(일반 뉴스)"
-      },
-      {
-        "source": "서울신문",
-        "title": "술 취해 10대 女 다리 밑으로 떨어뜨린 20대 男…살인미수 혐의 체포",
-        "url": "https://www.seoul.co.kr/news/newsView.php?id=20261210500211",
+        "title": "민형배 시장, “생명·안전 지키는 일, 시정 맨 앞에 둘 것”",
+        "url": "https://www.seoul.co.kr/news/newsView.php?id=20261211500216",
         "kind": "비극·범죄",
         "result": "버림(국내)"
       },
       {
         "source": "서울신문",
-        "title": "한화오션, 이틀간 3조 7000억원 수주 잭팟",
-        "url": "https://www.seoul.co.kr/news/newsView.php?id=20261210500116",
+        "title": "천대엽, 긴급 대법관 회의 소집…“헌정사 첫 탄핵소추에 참담한 심정”(종합)",
+        "url": "https://www.seoul.co.kr/news/newsView.php?id=20261211500213",
+        "kind": "법·행정",
+        "result": "버림(국내)"
+      },
+      {
+        "source": "서울신문",
+        "title": "고려대 안암·구로병원, 서울 권역응급의료 평가 나란히 최고등급 ‘A’",
+        "url": "https://www.seoul.co.kr/news/newsView.php?id=20261211500212",
         "kind": "일반 뉴스",
         "result": "버림(일반 뉴스)"
       },
       {
         "source": "서울신문",
-        "title": "[포착] “새벽 3시 오픈런” 난리난 맥도날드…당근엔 “증정품 만원에 팔아요”",
-        "url": "https://www.seoul.co.kr/news/newsView.php?id=20261210500099",
-        "kind": "음식·물건",
+        "title": "“우리, 다시 시작해봐요”…서울시 ‘아름다운 동행가게’ 2배로 ↑",
+        "url": "https://www.seoul.co.kr/news/newsView.php?id=20261211500203",
+        "kind": "사람·도전",
         "result": "버림(국내)"
       },
       {
         "source": "서울신문",
-        "title": "더그로브 이너플로, 국산 호박·팥 담은 액상차 ‘V컷티’ 출시",
-        "url": "https://www.seoul.co.kr/news/newsView.php?id=20261210500097",
-        "kind": "음식·물건",
+        "title": "약수사거리서 60대 몰던 승용차 인도 돌진…1명 사망·1명 심정지",
+        "url": "https://www.seoul.co.kr/news/newsView.php?id=20261211500194",
+        "kind": "비극·범죄",
         "result": "버림(국내)"
       },
       {
         "source": "서울신문",
-        "title": "“어 싱가포르 사람 왜 이렇게 많지”… 그들이 제주찾는 까닭은",
-        "url": "https://www.seoul.co.kr/news/newsView.php?id=20261210500095",
+        "title": "재선충병 ‘습격’ 충남, 확산 차단 위해 ‘특별방제구역’ 확대",
+        "url": "https://www.seoul.co.kr/news/newsView.php?id=20261211500189",
+        "kind": "동물",
+        "result": "버림(국내)"
+      },
+      {
+        "source": "서울신문",
+        "title": "‘가습기살균제’ SK케미칼·애경산업 전 대표, 파기환송심서 무죄",
+        "url": "https://www.seoul.co.kr/news/newsView.php?id=20261211500188",
+        "kind": "비극·범죄",
+        "result": "버림(국내)"
+      },
+      {
+        "source": "서울신문",
+        "title": "[속보] 천대엽 권한대행, 긴급 대법관회의 소집…“헌정사 첫 탄핵소추에 참담한 심정”",
+        "url": "https://www.seoul.co.kr/news/newsView.php?id=20261211500186",
+        "kind": "법·행정",
+        "result": "버림(국내)"
+      },
+      {
+        "source": "서울신문",
+        "title": "‘게임계 오스카’서 빛난 K게임…펄어비스 ‘붉은사막’ 수상, GTA6 8관왕",
+        "url": "https://www.seoul.co.kr/news/newsView.php?id=20261211500133",
         "kind": "일반 뉴스",
         "result": "버림(일반 뉴스)"
       }
     ],
     "heats": [
       {
-        "size": 15,
+        "size": 12,
         "picks": [
           {
-            "source": "서울신문",
-            "title": "등굣길 11세, 몇 걸음 앞에 선 ‘퓨마’…‘포켓몬’이 살렸다, 무슨 일? [월드픽]",
-            "url": "https://www.seoul.co.kr/news/newsView.php?id=20261210500288",
-            "kind": "사람·도전",
-            "event": "us-puma-schoolgirl-pokemon",
-            "reason": "미국에서 11세 소녀가 등굣길에 퓨마를 거의 지나칠 뻔했으나 포켓몬 카드 생각에 집중한 덕분에 무사히 벗어났다는 신기하고 웃긴 사건으로, 누가 어디서 무슨 일이 있었는지 명확하다. 직장인들이 점심시간에 가볍게 읽기 좋고 남에게 이야기하기 좋은 내용이다.",
-            "result": "통과"
-          },
-          {
-            "source": "서울신문",
-            "title": "“노래로 우릴 모욕해?”…옛 친구들 청부 살해한 여성 동성 커플, 결국 [월드픽]",
-            "url": "https://www.seoul.co.kr/news/newsView.php?id=20261210500240",
+            "source": "Daily Star",
+            "title": "Mum has to have part of bowel removed after falling ill on £2,500 trip to Egypt",
+            "url": "https://www.dailystar.co.uk/news/latest-news/mum-part-bowel-removed-after-37966867",
             "kind": "비극·범죄",
-            "event": "us-female-couple-murder",
-            "reason": "미국에서 여성 동성 커플이 친구 남성 두 명을 청부 살해한 충격적인 사건으로, 누가 어디서 무슨 일을 했는지 분명히 나온다. 실제 사건이며 처음 들으면 놀라움을 자아내고, 이야기할 만한 소재다.",
-            "result": "통과"
-          },
-          {
-            "source": "서울신문",
-            "title": "“소스 안 줘?” 욕하고 음식 던지더니 급기야… 女손님 쏜 총에 美파파이스 종업원 숨져 [월드픽]",
-            "url": "https://www.seoul.co.kr/news/newsView.php?id=20261210500008",
-            "kind": "비극·범죄",
-            "event": "us-papapies-shooting",
-            "reason": "미국 파파이스 매장에서 소스 문제로 말다툼하다 총격 사건이 발생해 직원이 숨진 사건으로, 실제 일어난 일이며 누가 어디서 무슨 일이 있었는지 명확하다. 충격적이고 이야기할 만한 사건이다.",
-            "result": "통과"
-          },
-          {
-            "source": "서울신문",
-            "title": "“자기가 비상벨 누르고는”…화장실에 직원 오자 ‘최루액’ 뿌린 20대女 [월드픽]",
-            "url": "https://www.seoul.co.kr/news/newsView.php?id=20261210500044",
-            "kind": "비극·범죄",
-            "event": "taiwan-convenience-store-pepper-spray",
-            "reason": "대만 편의점에서 20대 여성이 실수로 비상벨을 누른 뒤 직원에게 최루액을 뿌린 황당한 사건으로, 웃기고 신기하며 누가 어디서 무슨 일을 했는지 분명하다. 가볍게 읽기 좋다.",
+            "event": "egypt-trip-infection",
+            "reason": "실제로 일어난 일이면서, 여행 중 감염으로 장 일부를 제거해야 했다는 이야기는 충격적이고 '진짜?'라는 반응을 유발할 수 있습니다. 누가, 어디서, 무엇을 했는지 분명히 나와 있어 독자들이 친구에게도 이야기하고 싶어할 만한 기사입니다.",
             "result": "통과"
           },
           {
             "source": "Daily Star",
-            "title": "'I thought I was dancing with Theo James on night out but was humbled the next day'",
-            "url": "https://www.dailystar.co.uk/real-life/i-thought-dancing-theo-james-37959184",
+            "title": "Man gets compliment at cinema and is floored when he realises who it's from",
+            "url": "https://www.dailystar.co.uk/showbiz/man-gets-compliment-cinema-floored-37964519",
             "kind": "사람·도전",
-            "event": "uk-woman-dancing-theo-james",
-            "reason": "영국에서 한 여성이 유명 배우인 줄 알고 춤을 췄는데 나중에 영상 확인 후 사실이 아니었음을 알게 된 웃긴 사건이다. 실제 일어난 일이며 이야기할 만하다.",
+            "event": "cinema-hollywood-compliment",
+            "reason": "평범한 사람이 영화관에서 할리우드 유명 배우에게 옷차림 칭찬을 받아 놀랐다는 이야기는 웃기고 신기한 에피소드로, 직장인들이 점심시간에 가볍게 읽기 좋고 주변에 공유하고 싶어할 만합니다.",
             "result": "통과"
           },
           {
             "source": "Hindustan Times",
-            "title": "30-year-old woman turns love for Jane Austen into bookstore in New Jersey, draws thousands",
-            "url": "https://www.hindustantimes.com/trending/us/30yearold-woman-turns-love-for-jane-austen-into-bookstore-in-new-jersey-draws-thousands-101796811846735.html",
-            "kind": "사람·도전",
-            "event": "us-jane-austen-bookstore",
-            "reason": "미국 뉴저지에서 30세 여성이 제인 오스틴 사랑을 바탕으로 서점을 열어 많은 사람을 모은 훈훈한 이야기로, 누가 어디서 무슨 일을 했는지 분명하다. 직장인들이 점심시간에 읽기 좋은 내용이다.",
+            "title": "Punch, monkey who won hearts worldwide with his stuffed orangutan toy, dies in Japan",
+            "url": "https://www.hindustantimes.com/trending/punch-the-monkey-who-won-hearts-worldwide-with-his-stuffed-orangutan-toy-dies-aged-1-in-japan-101796979513351.html",
+            "kind": "동물",
+            "event": "japan-monkey-toy",
+            "reason": "일본에서 실제로 일어난 귀여운 원숭이와 인형의 이야기로, 훈훈하고 신기한 내용입니다. 누가, 어디서, 무엇을 했는지 분명히 나와 있어 독자들이 관심을 가질 만합니다.",
             "result": "통과"
           },
           {
-            "source": "Vice",
-            "title": "China Just Grabbed a Piece of an Asteroid That Might Actually Be a Chunk of Our Moon",
-            "url": "https://www.vice.com/en/article/china-just-grabbed-a-piece-of-an-asteroid-that-might-actually-be-a-chunk-of-our-moon/",
-            "kind": "발견·장소",
-            "event": "china-asteroid-moon-fragment",
-            "reason": "중국이 소행성에서 달 조각일 가능성이 있는 물질을 채취해 지구로 가져온 우주 탐사 이야기로, 신기하고 흥미로운 실제 사건이다. 누가 어디서 무슨 일을 했는지 명확하다.",
+            "source": "Daily Star",
+            "title": "England fan in coma with brain bleed after fall during Spain trip",
+            "url": "https://www.dailystar.co.uk/news/latest-news/england-fan-coma-brain-bleed-37966712",
+            "kind": "비극·범죄",
+            "event": "spain-trip-fall",
+            "reason": "영국 팬이 스페인 여행 중 심각한 부상을 입은 사건으로, 실제 사건이며 충격적이라 '진짜?'라는 반응을 유발할 수 있습니다. 누가, 어디서, 무엇을 했는지 분명히 나와 있습니다.",
+            "result": "통과"
+          },
+          {
+            "source": "Hindustan Times",
+            "title": "Designer bags, luxury jewellery and a Disneyland trip: US nanny reveals perks of working for the super-rich",
+            "url": "https://www.hindustantimes.com/trending/us/designer-bags-luxury-jewellery-and-a-disneyland-trip-us-nanny-reveals-perks-of-working-for-the-superrich-101796975582309.html",
+            "kind": "사람·도전",
+            "event": "us-nanny-luxury-perks",
+            "reason": "미국에서 실제로 일어난 이야기로, 부유층 가정에서 일하는 보모의 호화로운 특전이 흥미롭고 신기해 주변에 이야기하고 싶어질 만한 내용입니다.",
+            "result": "통과"
+          },
+          {
+            "source": "Hindustan Times",
+            "title": "Vandalur tiger sparks viral AI memes, jokes as tense search continues",
+            "url": "https://www.hindustantimes.com/trending/vandalur-tiger-sparks-viral-ai-memes-jokes-as-tense-search-continues-101796982976613.html",
+            "kind": "동물",
+            "event": "vandalur-tiger-escape",
+            "reason": "인도에서 실제로 일어난 호랑이 탈출 사건으로, 긴장감 있는 상황과 함께 AI 밈과 농담이 온라인에서 화제가 된 점이 신기하고 재미있습니다. 누가, 어디서, 무엇을 했는지 분명히 나와 있습니다.",
             "result": "통과"
           }
         ]
       },
       {
-        "size": 14,
+        "size": 12,
         "picks": [
           {
             "source": "Hindustan Times",
-            "title": "Canadian ex-flight attendant who posed as pilot to take 245 free flights sentenced to 6 months in US prison",
-            "url": "https://www.hindustantimes.com/trending/us/canadian-ex-flight-attendant-who-posed-as-pilot-to-take-245-free-flights-sentenced-to-6-months-in-us-prison-101796809772805.html",
+            "title": "Danish comedian unknowingly filmed for 4 months in real-life Truman Show, says experience left him angry",
+            "url": "https://www.hindustantimes.com/trending/danish-comedian-unknowingly-filmed-for-4-months-in-real-life-truman-show-says-experience-left-him-angry-101796910774393.html",
+            "kind": "사람·도전",
+            "event": "denmark-truman-show-filming-2024",
+            "reason": "덴마크 코미디언이 자신도 모르게 4개월 동안 실제 트루먼 쇼처럼 촬영된 경험을 겪었다는 이야기는 매우 신기하고 흥미로워서 점심시간에 읽기 좋고, 주변에 이야기하기에도 충분히 놀랍다.",
+            "result": "통과"
+          },
+          {
+            "source": "Hindustan Times",
+            "title": "ChatGPT detects signs of stroke in 60-year-old man during unrelated tech support chat: 'I’m very lucky'",
+            "url": "https://www.hindustantimes.com/trending/chatgpt-detects-signs-of-stroke-in-60-year-old-man-during-unrelated-tech-support-chat-i-m-very-lucky-101796919225141.html",
+            "kind": "사람·도전",
+            "event": "chatgpt-stroke-detection-2024",
+            "reason": "AI 챗봇이 전혀 관련 없는 대화 중에 뇌졸중 징후를 발견해 한 남성의 생명을 구한 실제 사례는 신기하고 훈훈한 이야기로, 직장인들이 관심을 가질 만하다.",
+            "result": "통과"
+          },
+          {
+            "source": "Daily Star",
+            "title": "Man who 'died three times' says Jesus sent him back with a truly chilling message",
+            "url": "https://www.dailystar.co.uk/news/weird-news/man-who-died-three-times-37964974",
+            "kind": "사람·도전",
+            "event": "near-death-experience-message-2024",
+            "reason": "세 번 죽었다가 돌아왔다는 남성의 초자연적 경험과 메시지는 오싹하고 흥미로워 점심시간에 읽기 좋으며, 주변에 이야기하기에도 충분히 인상적이다.",
+            "result": "통과"
+          },
+          {
+            "source": "Daily Star",
+            "title": "Punch the monkey who won world's hearts by clinging on to 'only pal' toy dies mysteriously",
+            "url": "https://www.dailystar.co.uk/news/breaking-punch-monkey-who-won-37967069",
+            "kind": "동물",
+            "event": "japan-monkey-toy-2024",
+            "reason": "일본에서 장난감에 집착하며 세계인의 마음을 사로잡은 원숭이가 신비롭게 죽었다는 이야기는 신기하고 훈훈하면서도 약간 오싹한 느낌을 준다.",
+            "result": "통과"
+          },
+          {
+            "source": "Hindustan Times",
+            "title": "United Airlines passenger locks himself in plane toilet for 3 hours after disruptive behaviour, police say he was in mental health crisis",
+            "url": "https://www.hindustantimes.com/trending/us/united-airlines-passenger-locks-himself-in-plane-toilet-for-3-hours-after-disruptive-behaviour-police-say-he-was-in-mental-health-crisis-101796924228126.html",
             "kind": "비극·범죄",
-            "event": "canadian-flight-attendant-fake-pilot-free-flights",
-            "reason": "실제로 일어난 일이며, 누군가가 4년 동안 245번이나 무료 비행을 위해 조종사 행세를 한 사건이라 처음 들으면 '진짜?' 소리가 나옵니다. 누가, 어디서, 무엇을 했는지 명확히 나와 있어 직장인들이 점심시간에 가볍게 읽기 좋습니다.",
+            "event": "us-airplane-toilet-lockdown-2024",
+            "reason": "미국에서 정신 건강 위기 중인 승객이 비행기 화장실에 3시간 갇힌 사건은 실제로 일어난 일이며, 직장인들이 흥미롭게 읽을 수 있는 독특한 사건이다.",
             "result": "통과"
           },
           {
-            "source": "Hindustan Times",
-            "title": "Italian man collects 24,776 sugar packets from 113 countries, sets Guinness record",
-            "url": "https://www.hindustantimes.com/trending/italian-man-collects-24-776-sugar-packets-from-113-countries-sets-guinness-record-101796873739454.html",
+            "source": "서울신문",
+            "title": "베트남 미인대회 최초 한국혼혈女대생, 연예계 진출 전면 거부한 사연…“서울교대 가고파”",
+            "url": "https://www.seoul.co.kr/news/newsView.php?id=20261210500321",
             "kind": "사람·도전",
-            "event": "italian-sugar-packet-collection-guinness-record",
-            "reason": "이탈리아 남성이 113개국에서 설탕 봉지를 모아 기네스 기록을 세운 이야기로, 신기하고 훈훈한 내용이라 주변에 이야기하기 좋습니다. 누가, 어디서, 무엇을 했는지 분명히 나옵니다.",
-            "result": "통과"
-          },
-          {
-            "source": "Hindustan Times",
-            "title": "Florida man turns his home into a Christmas attraction, welcomes visitors for free",
-            "url": "https://www.hindustantimes.com/trending/florida-man-turns-his-home-into-a-christmas-attraction-welcomes-visitors-for-free-101796869851898.html",
-            "kind": "사람·도전",
-            "event": "florida-christmas-home-attraction",
-            "reason": "미국 플로리다의 한 남성이 자신의 집을 무료 크리스마스 명소로 개방한 이야기로, 훈훈하고 흥미로운 실제 사건입니다. 누가, 어디서, 무엇을 했는지 명확히 나와 있습니다.",
-            "result": "통과"
-          },
-          {
-            "source": "Hindustan Times",
-            "title": "Indian student, 23, completes master's degree in Australia while battling brain cancer",
-            "url": "https://www.hindustantimes.com/trending/indian-student-23-completes-masters-degree-in-australia-while-battling-brain-cancer-101796810692606.html",
-            "kind": "사람·도전",
-            "event": "indian-student-masters-degree-brain-cancer",
-            "reason": "호주에서 뇌암과 싸우면서 석사 학위를 마친 23세 인도 학생의 감동적인 이야기로, 훈훈하고 남에게 소개하고 싶은 기사입니다. 누가, 어디서, 무엇을 했는지 분명히 나옵니다.",
-            "result": "통과"
-          },
-          {
-            "source": "Vice",
-            "title": "Scientists Finally Figured Out How Horses Generate So Much Energy, and It’s Pretty Gross",
-            "url": "https://www.vice.com/en/article/scientists-finally-figured-out-how-horses-generate-so-much-energy-and-its-pretty-gross/",
-            "kind": "발견·장소",
-            "event": "scientists-horse-energy-farts",
-            "reason": "말이 엄청난 에너지를 내는 비결이 방귀라는 과학적 발견으로, 웃기고 신기한 내용입니다. 누가, 어디서 무엇을 했는지 과학자들이 밝혔다는 점이 명확합니다.",
-            "result": "통과"
-          },
-          {
-            "source": "Vice",
-            "title": "Scientists Just Got Permission to Dig Near Area 51. Here’s What They’re Looking For.",
-            "url": "https://www.vice.com/en/article/scientists-just-got-permission-to-dig-near-area-51-heres-what-theyre-looking-for/",
-            "kind": "발견·장소",
-            "event": "area51-digging-permission",
-            "reason": "미국 정부가 오랫동안 미스터리였던 에어리어 51 근처를 과학자들이 탐사할 수 있도록 허가한 사건으로, 신기하고 흥미로운 실제 사건입니다. 누가, 어디서 무엇을 하는지 분명히 나옵니다.",
-            "result": "통과"
-          },
-          {
-            "source": "Hindustan Times",
-            "title": "Bihar mall’s  ₹16 lakh ‘car touch’ challenge rules tighten: Standing 11 hours a day, balancing ball on spoon",
-            "url": "https://www.hindustantimes.com/trending/bihar-mall-s-16-lakh-car-touch-challenge-rules-tighten-standing-11-hours-a-day-balancing-ball-on-spoon-101796872608603.html",
-            "kind": "사람·도전",
-            "event": "bihar-car-touch-challenge",
-            "reason": "인도 비하르의 쇼핑몰에서 진행된 독특한 ‘자동차 터치 챌린지’가 규칙을 강화한 이야기로, 신기하고 웃긴 실제 이벤트입니다. 누가, 어디서, 무엇을 했는지 명확히 나옵니다.",
+            "event": "vietnam-korean-mixed-race-beauty-contest-2024",
+            "reason": "베트남에서 한국 혼혈 여대생이 미인대회에서 입상하고 연예계 진출을 거부하며 교사 꿈을 키우는 사연은 훈훈하고 신기한 이야기로 국내 20~30대 직장인들이 관심을 가질 만하다.",
             "result": "통과"
           }
         ]
@@ -317,92 +347,104 @@
     "final": [
       {
         "source": "Hindustan Times",
-        "title": "Canadian ex-flight attendant who posed as pilot to take 245 free flights sentenced to 6 months in US prison",
-        "url": "https://www.hindustantimes.com/trending/us/canadian-ex-flight-attendant-who-posed-as-pilot-to-take-245-free-flights-sentenced-to-6-months-in-us-prison-101796809772805.html",
+        "title": "Punch, monkey who won hearts worldwide with his stuffed orangutan toy, dies in Japan",
+        "url": "https://www.hindustantimes.com/trending/punch-the-monkey-who-won-hearts-worldwide-with-his-stuffed-orangutan-toy-dies-aged-1-in-japan-101796979513351.html",
+        "kind": "동물",
+        "event": "japan-monkey-toy-death",
+        "reason": "이 사건은 일본에서 실제로 일어난 일이며, 귀여운 원숭이가 인형을 꼭 쥐고 다니는 모습이 전 세계적으로 화제가 되었고, 그 원숭이가 죽었다는 소식은 처음 들으면 '진짜?'라는 반응을 불러일으킨다. 누가, 어디서, 무엇을 했는지 명확히 나오고, 사람들에게 이야기해주고 싶은 훈훈한 이야기이다.",
+        "result": "선정"
+      },
+      {
+        "source": "Daily Star",
+        "title": "Punch the monkey who won world's hearts by clinging on to 'only pal' toy dies mysteriously",
+        "url": "https://www.dailystar.co.uk/news/breaking-punch-monkey-who-won-37967069",
+        "kind": "동물",
+        "event": "japan-monkey-toy-death",
+        "reason": "위 기사와 같은 사건을 다루고 있으나, 이 기사는 죽음이 미스터리하다는 점에서 흥미롭다. 같은 매체가 아니므로 함께 선정 가능하다.",
+        "result": "같은 사건"
+      },
+      {
+        "source": "Hindustan Times",
+        "title": "Danish comedian unknowingly filmed for 4 months in real-life Truman Show, says experience left him angry",
+        "url": "https://www.hindustantimes.com/trending/danish-comedian-unknowingly-filmed-for-4-months-in-real-life-truman-show-says-experience-left-him-angry-101796910774393.html",
+        "kind": "사람·도전",
+        "event": "denmark-truman-show",
+        "reason": "덴마크 코미디언이 자신도 모르게 4개월간 리얼 트루먼 쇼에 촬영된 사건은 매우 신기하고 믿기 어려운 실제 사건이다. 누가, 어디서, 무엇을 했는지 분명히 나오며, 직장인들이 점심시간에 가볍게 읽기 좋은 흥미로운 이야기이다.",
+        "result": "선정"
+      },
+      {
+        "source": "Daily Star",
+        "title": "Man gets compliment at cinema and is floored when he realises who it's from",
+        "url": "https://www.dailystar.co.uk/showbiz/man-gets-compliment-cinema-floored-37964519",
+        "kind": "사람·도전",
+        "event": "cinema-compliment",
+        "reason": "영화관에서 할리우드 A급 배우에게 옷차림 칭찬을 받은 남성의 이야기는 웃기고 신기하며, 누군가에게 이야기해주고 싶은 훈훈한 에피소드이다. 누가, 어디서, 무엇을 했는지 분명히 나온다.",
+        "result": "선정"
+      },
+      {
+        "source": "Hindustan Times",
+        "title": "ChatGPT detects signs of stroke in 60-year-old man during unrelated tech support chat: 'I’m very lucky'",
+        "url": "https://www.hindustantimes.com/trending/chatgpt-detects-signs-of-stroke-in-60-year-old-man-during-unrelated-tech-support-chat-i-m-very-lucky-101796919225141.html",
+        "kind": "사람·도전",
+        "event": "chatgpt-stroke-detection",
+        "reason": "60세 남성이 컴퓨터 문제 상담 중 AI 챗봇이 뇌졸중 징후를 발견해 즉시 병원에 가도록 권유한 실제 사건으로, 신기하고 훈훈한 이야기이다. 누가, 어디서, 무엇을 했는지 분명히 나온다.",
+        "result": "매체 상한"
+      },
+      {
+        "source": "Daily Star",
+        "title": "Man who 'died three times' says Jesus sent him back with a truly chilling message",
+        "url": "https://www.dailystar.co.uk/news/weird-news/man-who-died-three-times-37964974",
+        "kind": "사람·도전",
+        "event": "near-death-experience",
+        "reason": "심장마비로 세 번 죽었다가 살아난 남성이 예수로부터 받은 메시지를 전하는 이야기는 오싹하고 신기한 실제 경험담으로, 점심시간에 읽기 좋은 흥미로운 기사이다.",
+        "result": "선정"
+      },
+      {
+        "source": "Hindustan Times",
+        "title": "United Airlines passenger locks himself in plane toilet for 3 hours after disruptive behaviour, police say he was in mental health crisis",
+        "url": "https://www.hindustantimes.com/trending/us/united-airlines-passenger-locks-himself-in-plane-toilet-for-3-hours-after-disruptive-behaviour-police-say-he-was-in-mental-health-crisis-101796924228126.html",
         "kind": "비극·범죄",
-        "event": "canadian-flight-attendant-fraud",
-        "reason": "실제로 일어난 일이며, 캐나다 출신 전 승무원이 미국에서 245회 무료 비행을 위해 조종사 행세를 하다 6개월 형을 선고받은 사건으로, 처음 들으면 '진짜?' 소리가 나오는 흥미로운 이야기다. 누가, 어디서, 무엇을 했는지가 명확하다.",
+        "event": "plane-toilet-lock",
+        "reason": "미국에서 실제로 일어난 사건으로, 승객이 정신 건강 위기 상태에서 비행기 화장실에 3시간 갇힌 사건은 신기하고 놀라운 이야기이다. 누가, 어디서, 무엇을 했는지 분명히 나온다.",
+        "result": "매체 상한"
+      },
+      {
+        "source": "Hindustan Times",
+        "title": "Vandalur tiger sparks viral AI memes, jokes as tense search continues",
+        "url": "https://www.hindustantimes.com/trending/vandalur-tiger-sparks-viral-ai-memes-jokes-as-tense-search-continues-101796982976613.html",
+        "kind": "동물",
+        "event": "india-tiger-escape",
+        "reason": "인도에서 호랑이가 탈출해 긴급 수색이 진행되는 가운데 AI 밈과 농담이 온라인에서 화제가 된 사건으로, 신기하고 웃긴 이야기이다. 누가, 어디서, 무엇을 했는지 분명히 나온다.",
+        "result": "매체 상한"
+      },
+      {
+        "source": "서울신문",
+        "title": "베트남 미인대회 최초 한국혼혈女대생, 연예계 진출 전면 거부한 사연…“서울교대 가고파”",
+        "url": "https://www.seoul.co.kr/news/newsView.php?id=20261210500321",
+        "kind": "사람·도전",
+        "event": "vietnam-beauty-contest-korean-mixed-student",
+        "reason": "베트남 전국 대학생 미인대회에서 한·베 혼혈 여성 최초로 입상한 21세 여대생이 연예계 진출 제의를 거부하고 교사가 되려는 진솔한 사연이 흥미롭고 훈훈하다. 누가 어디서 무엇을 했는지가 분명히 나온다.",
         "result": "선정"
       }
     ],
     "final_out": [
       {
-        "source": "Vice",
-        "title": "Scientists Just Got Permission to Dig Near Area 51. Here’s What They’re Looking For.",
-        "url": "https://www.vice.com/en/article/scientists-just-got-permission-to-dig-near-area-51-heres-what-theyre-looking-for/",
-        "kind": "발견·장소"
-      },
-      {
-        "source": "Hindustan Times",
-        "title": "Bihar mall’s  ₹16 lakh ‘car touch’ challenge rules tighten: Standing 11 hours a day, balancing ball on spoon",
-        "url": "https://www.hindustantimes.com/trending/bihar-mall-s-16-lakh-car-touch-challenge-rules-tighten-standing-11-hours-a-day-balancing-ball-on-spoon-101796872608603.html",
-        "kind": "사람·도전"
-      },
-      {
-        "source": "서울신문",
-        "title": "등굣길 11세, 몇 걸음 앞에 선 ‘퓨마’…‘포켓몬’이 살렸다, 무슨 일? [월드픽]",
-        "url": "https://www.seoul.co.kr/news/newsView.php?id=20261210500288",
-        "kind": "사람·도전"
-      },
-      {
-        "source": "Vice",
-        "title": "China Just Grabbed a Piece of an Asteroid That Might Actually Be a Chunk of Our Moon",
-        "url": "https://www.vice.com/en/article/china-just-grabbed-a-piece-of-an-asteroid-that-might-actually-be-a-chunk-of-our-moon/",
-        "kind": "발견·장소"
-      },
-      {
-        "source": "서울신문",
-        "title": "“소스 안 줘?” 욕하고 음식 던지더니 급기야… 女손님 쏜 총에 美파파이스 종업원 숨져 [월드픽]",
-        "url": "https://www.seoul.co.kr/news/newsView.php?id=20261210500008",
+        "source": "Daily Star",
+        "title": "Mum has to have part of bowel removed after falling ill on £2,500 trip to Egypt",
+        "url": "https://www.dailystar.co.uk/news/latest-news/mum-part-bowel-removed-after-37966867",
         "kind": "비극·범죄"
-      },
-      {
-        "source": "Hindustan Times",
-        "title": "30-year-old woman turns love for Jane Austen into bookstore in New Jersey, draws thousands",
-        "url": "https://www.hindustantimes.com/trending/us/30yearold-woman-turns-love-for-jane-austen-into-bookstore-in-new-jersey-draws-thousands-101796811846735.html",
-        "kind": "사람·도전"
       },
       {
         "source": "Daily Star",
-        "title": "'I thought I was dancing with Theo James on night out but was humbled the next day'",
-        "url": "https://www.dailystar.co.uk/real-life/i-thought-dancing-theo-james-37959184",
-        "kind": "사람·도전"
-      },
-      {
-        "source": "서울신문",
-        "title": "“자기가 비상벨 누르고는”…화장실에 직원 오자 ‘최루액’ 뿌린 20대女 [월드픽]",
-        "url": "https://www.seoul.co.kr/news/newsView.php?id=20261210500044",
+        "title": "England fan in coma with brain bleed after fall during Spain trip",
+        "url": "https://www.dailystar.co.uk/news/latest-news/england-fan-coma-brain-bleed-37966712",
         "kind": "비극·범죄"
       },
       {
         "source": "Hindustan Times",
-        "title": "Italian man collects 24,776 sugar packets from 113 countries, sets Guinness record",
-        "url": "https://www.hindustantimes.com/trending/italian-man-collects-24-776-sugar-packets-from-113-countries-sets-guinness-record-101796873739454.html",
+        "title": "Designer bags, luxury jewellery and a Disneyland trip: US nanny reveals perks of working for the super-rich",
+        "url": "https://www.hindustantimes.com/trending/us/designer-bags-luxury-jewellery-and-a-disneyland-trip-us-nanny-reveals-perks-of-working-for-the-superrich-101796975582309.html",
         "kind": "사람·도전"
-      },
-      {
-        "source": "Hindustan Times",
-        "title": "Indian student, 23, completes master's degree in Australia while battling brain cancer",
-        "url": "https://www.hindustantimes.com/trending/indian-student-23-completes-masters-degree-in-australia-while-battling-brain-cancer-101796810692606.html",
-        "kind": "사람·도전"
-      },
-      {
-        "source": "Vice",
-        "title": "Scientists Finally Figured Out How Horses Generate So Much Energy, and It’s Pretty Gross",
-        "url": "https://www.vice.com/en/article/scientists-finally-figured-out-how-horses-generate-so-much-energy-and-its-pretty-gross/",
-        "kind": "발견·장소"
-      },
-      {
-        "source": "Hindustan Times",
-        "title": "Florida man turns his home into a Christmas attraction, welcomes visitors for free",
-        "url": "https://www.hindustantimes.com/trending/florida-man-turns-his-home-into-a-christmas-attraction-welcomes-visitors-for-free-101796869851898.html",
-        "kind": "사람·도전"
-      },
-      {
-        "source": "서울신문",
-        "title": "“노래로 우릴 모욕해?”…옛 친구들 청부 살해한 여성 동성 커플, 결국 [월드픽]",
-        "url": "https://www.seoul.co.kr/news/newsView.php?id=20261210500240",
-        "kind": "비극·범죄"
       }
     ]
   },
@@ -410,14 +452,58 @@
   "published": [
     {
       "source": "Hindustan Times",
-      "headline": "캐나다 전 승무원, 조종사 사칭해 245회 무료 비행 후 미국서 6개월 징역 선고",
-      "url": "https://www.hindustantimes.com/trending/us/canadian-ex-flight-attendant-who-posed-as-pilot-to-take-245-free-flights-sentenced-to-6-months-in-us-prison-101796809772805.html",
-      "image": "https://www.hindustantimes.com/ht-img/img/2026/12/09/1600x900/logo/photo-1504150558240-0b4fd8946624_1796810217993_VKIm_1796810231568_AcES_975e7f7f-2fc4-4ce7-bd2d-6b14adb8afd3_bT5k.jpg",
-      "kind": "비극·범죄",
+      "headline": "일본 이치카와 동물원에서 인형 오랑우탄과 함께한 일본원숭이 펀치 1세로 사망",
+      "url": "https://www.hindustantimes.com/trending/punch-the-monkey-who-won-hearts-worldwide-with-his-stuffed-orangutan-toy-dies-aged-1-in-japan-101796979513351.html",
+      "image": "https://www.hindustantimes.com/ht-img/img/2026/12/11/1600x900/fbfdbgfb_1796979739427_08c7_1796979739601_sokd_e7c5da16-b3ef-4e14-a962-4afe1313677e_Qiyp.jpg",
+      "kind": "동물",
+      "topic": "동물",
+      "event": "japan-monkey-toy-death",
+      "reason": "이 사건은 일본에서 실제로 일어난 일이며, 귀여운 원숭이가 인형을 꼭 쥐고 다니는 모습이 전 세계적으로 화제가 되었고, 그 원숭이가 죽었다는 소식은 처음 들으면 '진짜?'라는 반응을 불러일으킨다. 누가, 어디서, 무엇을 했는지 명확히 나오고, 사람들에게 이야기해주고 싶은 훈훈한 이야기이다.",
+      "why": "펀치는 장내 염증을 일으키는 기생충 감염인 발란티디아증 의심 진단을 받아 치료 중이었습니다."
+    },
+    {
+      "source": "Hindustan Times",
+      "headline": "덴마크 코미디언, 4개월간 몰래 촬영된 '트루먼 쇼' 같은 리얼리티 프로그램 경험 고백",
+      "url": "https://www.hindustantimes.com/trending/danish-comedian-unknowingly-filmed-for-4-months-in-real-life-truman-show-says-experience-left-him-angry-101796910774393.html",
+      "image": "https://www.hindustantimes.com/ht-img/img/2026/12/10/1600x900/logo/rasmus_wallbridge_1796911161840_2M6T_1796911172486_Z2GC_0d06b92d-ab62-4174-9d49-24195ee3826b_qR8y.jpg",
+      "kind": "사람·도전",
       "topic": "사건·사고",
-      "event": "canadian-flight-attendant-fraud",
-      "reason": "실제로 일어난 일이며, 캐나다 출신 전 승무원이 미국에서 245회 무료 비행을 위해 조종사 행세를 하다 6개월 형을 선고받은 사건으로, 처음 들으면 '진짜?' 소리가 나오는 흥미로운 이야기다. 누가, 어디서, 무엇을 했는지가 명확하다.",
-      "why": "포코르닉은 2024년 초 고용주가 재정난을 겪으며 수입이 불안정해지자 생계를 위해 비행기와 공항에서 생활하며 무료 비행을 지속한 것으로 밝혀졌습니다."
+      "event": "denmark-truman-show",
+      "reason": "덴마크 코미디언이 자신도 모르게 4개월간 리얼 트루먼 쇼에 촬영된 사건은 매우 신기하고 믿기 어려운 실제 사건이다. 누가, 어디서, 무엇을 했는지 분명히 나오며, 직장인들이 점심시간에 가볍게 읽기 좋은 흥미로운 이야기이다.",
+      "why": "프로그램은 1998년 영화 '트루먼 쇼'를 모티브로 제작되었으며, 월브리지 씨에게 방송 허락을 받기 위해 금전적 압박을 가한 사실이 알려졌습니다."
+    },
+    {
+      "source": "Daily Star",
+      "headline": "영화 시사회에서 할리우드 스타가 남성의 패션을 칭찬해 화제",
+      "url": "https://www.dailystar.co.uk/showbiz/man-gets-compliment-cinema-floored-37964519",
+      "image": "https://i2-prod.dailystar.co.uk/article37964914.ece/ALTERNATES/s1200d/2_Movie-In-Progress.jpg",
+      "kind": "사람·도전",
+      "topic": "사람",
+      "event": "cinema-compliment",
+      "reason": "영화관에서 할리우드 A급 배우에게 옷차림 칭찬을 받은 남성의 이야기는 웃기고 신기하며, 누군가에게 이야기해주고 싶은 훈훈한 에피소드이다. 누가, 어디서, 무엇을 했는지 분명히 나온다.",
+      "why": "이 남성은 영화 '듄: 파트 3' 시사회에서 티모시 샬라메와 의상 색상을 맞추어 특별한 순간을 연출했습니다."
+    },
+    {
+      "source": "Daily Star",
+      "headline": "세 번 죽었다 돌아온 남성, 예수가 전한 죽음과 믿음의 메시지 전해",
+      "url": "https://www.dailystar.co.uk/news/weird-news/man-who-died-three-times-37964974",
+      "image": "https://i2-prod.dailystar.co.uk/article37964973.ece/ALTERNATES/s1200d/9_Robert-Marshall.jpg",
+      "kind": "사람·도전",
+      "topic": "사람",
+      "event": "near-death-experience",
+      "reason": "심장마비로 세 번 죽었다가 살아난 남성이 예수로부터 받은 메시지를 전하는 이야기는 오싹하고 신기한 실제 경험담으로, 점심시간에 읽기 좋은 흥미로운 기사이다.",
+      "why": "로버트는 예수가 종교는 인간이 만든 것이며 분열과 부정을 초래한다고 설명했다고 전했습니다."
+    },
+    {
+      "source": "서울신문",
+      "headline": "한·베 혼혈 이다빈, 베트남 전국 대학생 미인대회 준우승",
+      "url": "https://www.seoul.co.kr/news/newsView.php?id=20261210500321",
+      "image": "https://img.seoul.co.kr//img/upload/2026/12/10/SSC_20261210224050_O2.jpg.webp",
+      "kind": "사람·도전",
+      "topic": "사람",
+      "event": "vietnam-beauty-contest-korean-mixed-student",
+      "reason": "베트남 전국 대학생 미인대회에서 한·베 혼혈 여성 최초로 입상한 21세 여대생이 연예계 진출 제의를 거부하고 교사가 되려는 진솔한 사연이 흥미롭고 훈훈하다. 누가 어디서 무엇을 했는지가 분명히 나온다.",
+      "why": "베트남 전국 대학생 미인대회는 18~24세 여학생들이 참가하며 ‘지성의 아름다움’을 주제로 개최되어, 이다빈씨가 두 나라를 아우르는 정체성으로 주목받았습니다."
     }
   ]
 }

@@ -1,40 +1,5 @@
 [
  {
-  "date": "2026-11-27",
-  "source": "Daily Star",
-  "title": "Millionaire died alone in New York, then Heir Hunters found UK woman to inherit",
-  "url": "https://www.dailystar.co.uk/news/latest-news/millionaire-died-alone-new-york-37918624",
-  "event": "newyork-millionaire-inheritance"
- },
- {
-  "date": "2026-11-27",
-  "source": "Vice",
-  "title": "Jennifer Lopez’s Surprise Ja Rule Appearance Has Fans Feeling Nostalgic",
-  "url": "https://www.vice.com/en/article/jennifer-lopezs-surprise-ja-rule-appearance-has-fans-feeling-nostalgic/",
-  "event": "jlo-ja-rule-las-vegas"
- },
- {
-  "date": "2026-11-27",
-  "source": "Vice",
-  "title": "U2 Had Plenty To Celebrate This Thanksgiving After 50 Years Together",
-  "url": "https://www.vice.com/en/article/u2-had-plenty-to-celebrate-this-thanksgiving-after-50-years-together/",
-  "event": "u2-thanksgiving-performance"
- },
- {
-  "date": "2026-11-27",
-  "source": "Hindustan Times",
-  "title": "16-year-old 'AI Kid of India' Raul John Aju clicks selfie with Russian President Vladimir Putin",
-  "url": "https://www.hindustantimes.com/trending/16yearold-ai-kid-of-india-raul-john-aju-clicks-selfie-with-russian-president-vladimir-putin-101795746563463.html",
-  "event": "india-russia-ai-kid-putin"
- },
- {
-  "date": "2026-11-27",
-  "source": "Hindustan Times",
-  "title": "China takes butter chicken to space for Pakistani astronaut Muhammad Zeeshan Ali",
-  "url": "https://www.hindustantimes.com/trending/china-takes-butter-chicken-to-space-for-pakistani-astronaut-muhammad-zeeshan-ali-101795677386228.html",
-  "event": "china-space-butter-chicken"
- },
- {
   "date": "2026-11-28",
   "source": "Hindustan Times",
   "title": "Man in UAE spends 5 years trying to gift handmade portrait to Dubai Crown Prince, finally gets a response",
@@ -453,5 +418,40 @@
   "title": "베트남 미인대회 최초 한국혼혈女대생, 연예계 진출 전면 거부한 사연…“서울교대 가고파”",
   "url": "https://www.seoul.co.kr/news/newsView.php?id=20261210500321",
   "event": "vietnam-beauty-contest-korean-mixed-student"
+ },
+ {
+  "date": "2026-12-12",
+  "source": "Hindustan Times",
+  "title": "US girl, 11, walks past mountain lion without noticing it as she was thinking about Pokémon cards",
+  "url": "https://www.hindustantimes.com/trending/us-girl-11-walks-past-mountain-lion-without-noticing-it-as-she-was-thinking-about-pok-mon-cards-101796999460073.html",
+  "event": "us-mountain-lion-pokemon"
+ },
+ {
+  "date": "2026-12-12",
+  "source": "Hindustan Times",
+  "title": "Mumbai man wins  ₹25 lakh in UAE lottery after picking ticket number using family members’ birthdays",
+  "url": "https://www.hindustantimes.com/trending/mumbai-man-wins-25-lakh-in-uae-lottery-after-picking-ticket-number-using-family-members-birthdays-101797068014795.html",
+  "event": "india-uae-lottery-win"
+ },
+ {
+  "date": "2026-12-12",
+  "source": "Daily Star",
+  "title": "Tom Daley turns heads with giant crochet taxi and surprise celebrity passenger",
+  "url": "https://www.dailystar.co.uk/showbiz/tom-daley-turns-heads-giant-37968168",
+  "event": "uk-tom-daley-crochet-taxi"
+ },
+ {
+  "date": "2026-12-12",
+  "source": "Daily Star",
+  "title": "Royals branded vampires and alien lizards in maddest ever conspiracy theories",
+  "url": "https://www.dailystar.co.uk/news/weird-news/royals-branded-vampires-alien-lizards-37968943",
+  "event": "uk-royal-family-conspiracy"
+ },
+ {
+  "date": "2026-12-12",
+  "source": "Metro",
+  "title": "Naughty elves caught weeing outside someone’s home after sneaking out of Santa parade",
+  "url": "https://metro.co.uk/2026/12/11/naughty-elves-caught-weeing-outside-someones-home-sneaking-santa-parade-29845656/",
+  "event": "uk-naughty-elves-santa-parade"
  }
 ]

@@ -1,344 +1,256 @@
 {
-  "at": "2026-12-11T20:11:37",
+  "at": "2026-12-12T20:31:29",
   "sent": "sent",
   "log": [
-    "① 수집   24시간 time window · 52건 · 소스 7곳 · 응답 없음 ['Indian Express'] · 0건 ['Metro', 'Good News Network']",
-    "② 선별   52 → 홍보 제외 52 → 라벨 제외 24 → 예선 2조 12 → 5건 · 같은 사건 1",
-    "   선정 [Hindustan Times] Punch, monkey who won hearts worldwide with his st — 이 사건은 일본에서 실제로 일어난 일이며, 귀여운 원숭이가 인형을 꼭 쥐고 다니는 모습이 전 세계적으로 화제가 되었고, 그 원숭이가 죽었다는 소식은 처음 들으면 '진짜?'라는 반응을 불러일으킨다. 누가, 어디서, 무엇을 했는지 명확히 나오고, 사람들에게 이야기해주고 싶은 훈훈한 이야기이다.",
-    "   선정 [Hindustan Times] Danish comedian unknowingly filmed for 4 months in — 덴마크 코미디언이 자신도 모르게 4개월간 리얼 트루먼 쇼에 촬영된 사건은 매우 신기하고 믿기 어려운 실제 사건이다. 누가, 어디서, 무엇을 했는지 분명히 나오며, 직장인들이 점심시간에 가볍게 읽기 좋은 흥미로운 이야기이다.",
-    "   선정 [Daily Star] Man gets compliment at cinema and is floored when  — 영화관에서 할리우드 A급 배우에게 옷차림 칭찬을 받은 남성의 이야기는 웃기고 신기하며, 누군가에게 이야기해주고 싶은 훈훈한 에피소드이다. 누가, 어디서, 무엇을 했는지 분명히 나온다.",
-    "   선정 [Daily Star] Man who 'died three times' says Jesus sent him bac — 심장마비로 세 번 죽었다가 살아난 남성이 예수로부터 받은 메시지를 전하는 이야기는 오싹하고 신기한 실제 경험담으로, 점심시간에 읽기 좋은 흥미로운 기사이다.",
-    "   선정 [서울신문] 베트남 미인대회 최초 한국혼혈女대생, 연예계 진출 전면 거부한 사연…“서울교대 가고파” — 베트남 전국 대학생 미인대회에서 한·베 혼혈 여성 최초로 입상한 21세 여대생이 연예계 진출 제의를 거부하고 교사가 되려는 진솔한 사연이 흥미롭고 훈훈하다. 누가 어디서 무엇을 했는지가 분명히 나온다.",
-    "④ 검수   5 → 5건",
+    "① 수집   24시간 time window · 42건 · 소스 7곳 · 응답 없음 ['Indian Express'] · 0건 ['Good News Network']",
+    "② 선별   42 → 홍보 제외 42 → 라벨 제외 32 → 예선 2조 16 → 5건 + 예비 2",
+    "   선정 [Hindustan Times] US girl, 11, walks past mountain lion without noti — 11살 미국 소녀가 포켓몬 카드 생각에 빠져 산사자를 지나쳤다는 실제 사건은 놀랍고 흥미로워 점심시간에 읽기 좋습니다. 누가, 어디서 일어났는지 명확하며, 국내외 직장인들이 친구에게 이야기하기 좋은 소재입니다.",
+    "   선정 [Hindustan Times] Mumbai man wins  ₹25 lakh in UAE lottery after pic — 인도 출신 남성이 가족 생일을 이용해 UAE 복권에서 큰 상금을 탄 이야기는 실제 사건이며, 행운과 가족애가 어우러져 훈훈하고 신기한 이야기입니다. 누가, 어디서, 무엇을 했는지 분명합니다.",
+    "   선정 [Daily Star] Tom Daley turns heads with giant crochet taxi and  — 영국의 톰 데일리가 거대한 코바늘 택시를 만들어 유명 인사를 태운 독특한 이벤트는 재미있고 신기한 실제 사건으로, 누가 어디서 무엇을 했는지 명확합니다.",
+    "   선정 [Daily Star] Royals branded vampires and alien lizards in madde — 영국 왕실을 뱀파이어와 외계 도마뱀으로 묘사한 황당한 음모론은 실제로 퍼진 이야기로, 웃기고 신기해 친구에게 말해주기 좋습니다. 누가, 어디서 일어난 일인지 분명합니다.",
+    "   선정 [Metro] Naughty elves caught weeing outside someone’s home — 산타 퍼레이드에서 몰래 빠져나와 누군가 집 밖에서 소변을 본 장난꾸러기 요정 이야기는 웃기고 신기한 실제 사건으로, 누가 어디서 일어났는지 명확합니다.",
+    "   예비 [Vice] Doja Cat Is Joining the James Bond Universe in 007 — 실제로 게임에 유명 가수 Doja Cat이 제임스 본드 세계관에 합류한다는 소식은 신기하고 흥미로워서 점심시간에 가볍게 읽기 좋으며, 누가(Doja Cat), 어디서(007 First Light 게임), 무엇을(새 DLC 참여) 했는지가 분명히 나온다.",
+    "   예비 [Vice] Gotye Sues Doechii, Claiming He Never Cleared Samp — 실제로 일어난 사건이며, 유명 가수 Gotye가 다른 가수 Doechii를 상대로 샘플 사용 허가 문제로 소송을 제기했다는 점에서 '진짜?'라는 반응을 유발할 수 있다. 음악 팬이나 일반인에게도 흥미로운 이야기이며, 누가, 언제, 무엇을 했는지가 명확히 드러나 있다.",
+    "④ 검수   7 → 5건",
     "⑤ 발행   5건 · sent"
   ],
   "selection": {
-    "candidates": 52,
+    "candidates": 42,
     "already_sent": [],
     "promo": [],
     "labels": {
-      "동물": 4,
-      "비극·범죄": 7,
-      "사람·도전": 14,
-      "일반 뉴스": 20,
-      "발견·장소": 1,
       "음식·물건": 1,
-      "연예·운세": 2,
-      "법·행정": 3
+      "일반 뉴스": 9,
+      "기타": 1,
+      "사람·도전": 15,
+      "동물": 3,
+      "발견·장소": 4,
+      "연예·운세": 7,
+      "비극·범죄": 2
     },
     "label_dropped": [
       {
-        "source": "Hindustan Times",
-        "title": "Britain's spy agency challenges schoolchildren with seven Christmas puzzles to find future codebreakers",
-        "url": "https://www.hindustantimes.com/trending/britains-spy-agency-challenges-schoolchildren-with-seven-christmas-puzzles-to-find-future-codebreakers-101796980382949.html",
+        "source": "Daily Star",
+        "title": "'Mystery illness' leaving people with same symptoms but it's not cold or flu",
+        "url": "https://www.dailystar.co.uk/news/latest-news/mystery-virus-leaving-people-ill-37970794",
+        "kind": "일반 뉴스",
+        "result": "버림(일반 뉴스)"
+      },
+      {
+        "source": "Daily Star",
+        "title": "Andy Burnham stockpiling water and dog food in case of attack or emergency",
+        "url": "https://www.dailystar.co.uk/news/latest-news/andy-burnham-stockpiling-two-essentials-37970745",
+        "kind": "일반 뉴스",
+        "result": "버림(일반 뉴스)"
+      },
+      {
+        "source": "Daily Star",
+        "title": "New warning over cold and flu pills causing 'serious liver damage'",
+        "url": "https://www.dailystar.co.uk/news/latest-news/new-warning-over-cold-flu-37970709",
         "kind": "일반 뉴스",
         "result": "버림(일반 뉴스)"
       },
       {
         "source": "Hindustan Times",
-        "title": "‘Welcome to Mahindra Worli’: Anand Mahindra shares new look of Mumbai Metro station",
-        "url": "https://www.hindustantimes.com/trending/welcome-to-mahindra-worli-anand-mahindra-shares-new-look-of-mumbai-metro-station-101796972716400.html",
+        "title": "‘Almost had a heart attack’: HDFC customers react to old November alerts sent in December, bank responds",
+        "url": "https://www.hindustantimes.com/trending/almost-had-a-heart-attack-hdfc-customers-react-to-old-november-alerts-sent-in-december-bank-responds-101797065877474.html",
         "kind": "일반 뉴스",
         "result": "버림(일반 뉴스)"
       },
       {
         "source": "Hindustan Times",
-        "title": "Gadi Eisenkot first met his wife Hana at a sailing club when they were in high school",
-        "url": "https://www.hindustantimes.com/trending/gadi-eisenkot-first-met-his-wife-hana-at-a-sailing-club-when-they-were-in-high-school-101796961653279.html",
+        "title": "NASA satellite captures cyclones Kaani and Bertrand spinning in opposite directions over Indian Ocean",
+        "url": "https://www.hindustantimes.com/trending/nasa-satellite-captures-cyclones-kaani-and-bertrand-spinning-in-opposite-directions-over-indian-ocean-101797059794201.html",
         "kind": "일반 뉴스",
         "result": "버림(일반 뉴스)"
       },
       {
         "source": "Hindustan Times",
-        "title": "‘He’ll be flying Ryanair soon’: Airline takes a dig at Nvidia CEO Jensen Huang's $1 salary",
-        "url": "https://www.hindustantimes.com/trending/hell-be-flying-ryanair-soon-airline-takes-a-dig-at-nvidia-ceo-jensen-huangs-1-salary-101796955599866.html",
-        "kind": "일반 뉴스",
-        "result": "버림(일반 뉴스)"
-      },
-      {
-        "source": "Hindustan Times",
-        "title": "Gurgaon CEO calls sandwich leave 'one of the most ridiculous HR policies': 'Why penalise employees for planning holidays efficiently?'",
-        "url": "https://www.hindustantimes.com/trending/gurgaon-ceo-calls-sandwich-leave-one-of-the-most-ridiculous-hr-policies-why-penalise-employees-for-planning-holidays-efficiently-101796904601724.html",
-        "kind": "일반 뉴스",
-        "result": "버림(일반 뉴스)"
-      },
-      {
-        "source": "Vice",
-        "title": "Persona 6 Protagonist and Music Revealed By ATLUS",
-        "url": "https://www.vice.com/en/article/persona-6-protagonist-revealed/",
-        "kind": "일반 뉴스",
-        "result": "버림(일반 뉴스)"
-      },
-      {
-        "source": "Vice",
-        "title": "Injustice 3 Officially Announced With Reveal Trailer and April 2027 Release Date",
-        "url": "https://www.vice.com/en/article/injustice-3-officially-announced-with-reveal-trailer-at-the-game-awards-2026/",
-        "kind": "일반 뉴스",
-        "result": "버림(일반 뉴스)"
-      },
-      {
-        "source": "Vice",
-        "title": "Resident Evil Veronica Unveils Gameplay Footage and Release Window at The Game Awards 2026",
-        "url": "https://www.vice.com/en/article/resident-evil-veronica-unveils-gameplay-footage-at-the-game-awards-2026/",
-        "kind": "일반 뉴스",
-        "result": "버림(일반 뉴스)"
-      },
-      {
-        "source": "Vice",
-        "title": "Resident Evil Requiem DLC Release Date Revealed By Capcom",
-        "url": "https://www.vice.com/en/article/resident-evil-requiem-dlc-release-date-echoes-of-spencer/",
-        "kind": "일반 뉴스",
-        "result": "버림(일반 뉴스)"
-      },
-      {
-        "source": "Vice",
-        "title": "Final Fantasy 7 Fortnite Collab Announced at The Game Awards",
-        "url": "https://www.vice.com/en/article/final-fantasy-7-fortnite-collab/",
-        "kind": "일반 뉴스",
-        "result": "버림(일반 뉴스)"
-      },
-      {
-        "source": "Vice",
-        "title": "Kingdom Hearts IV Gets Release Date Update at The Game Awards",
-        "url": "https://www.vice.com/en/article/kingdom-hearts-iv-release-date-update-game-awards/",
-        "kind": "일반 뉴스",
-        "result": "버림(일반 뉴스)"
-      },
-      {
-        "source": "Vice",
-        "title": "BioShock Memento Mori and BioShock Remake Announced at The Game Awards",
-        "url": "https://www.vice.com/en/article/bioshock-memento-mori-bioshock-remake-game-awards/",
-        "kind": "일반 뉴스",
-        "result": "버림(일반 뉴스)"
-      },
-      {
-        "source": "Vice",
-        "title": "The Witcher 4 Gameplay and Release Year Revealed at The Game Awards 2026",
-        "url": "https://www.vice.com/en/article/the-witcher-4-gameplay-revealed-at-the-game-awards-2026/",
-        "kind": "일반 뉴스",
-        "result": "버림(일반 뉴스)"
-      },
-      {
-        "source": "Vice",
-        "title": "The Game Awards 2026 Coverage: Every New Game Announcement and Trailer",
-        "url": "https://www.vice.com/en/article/the-game-awards-2026-coverage-every-new-game-announcement-and-trailer/",
+        "title": "Cisco president says AI agents could soon run meetings, reveals his own already attends them",
+        "url": "https://www.hindustantimes.com/trending/cisco-president-says-ai-agents-could-soon-run-meetings-reveals-his-own-already-attends-them-101797054259354.html",
         "kind": "일반 뉴스",
         "result": "버림(일반 뉴스)"
       },
       {
         "source": "서울신문",
-        "title": "한국, 1200억 들여 주한미군 학교 건설…트럼프는 “해외 미군 빼면 美 더 안전할 수도”",
-        "url": "https://www.seoul.co.kr/news/newsView.php?id=20261211500167",
+        "title": "산타걸·산타보이들 거리로 쏟아지는데…“신체 접촉 시도” 민원 폭발에 결국 [월드픽]",
+        "url": "https://www.seoul.co.kr/news/newsView.php?id=20261212500027",
         "kind": "일반 뉴스",
         "result": "버림(일반 뉴스)"
       },
       {
         "source": "서울신문",
-        "title": "외신 “한국 군사정권 때도 없던 일” “李 무죄 뒤집어 ‘정치 폭탄’ 터뜨린 조희대”…초유 대법원장 탄핵 조명",
-        "url": "https://www.seoul.co.kr/news/newsView.php?id=20261211500006",
+        "title": "中 ‘짝퉁 후지산’에 인증샷 난리…日 누리꾼 “오히려 좋아” 반색? [월드픽]",
+        "url": "https://www.seoul.co.kr/news/newsView.php?id=20261212500023",
         "kind": "일반 뉴스",
         "result": "버림(일반 뉴스)"
       },
       {
         "source": "서울신문",
-        "title": "FBI 국장, 극비리에 러시아 방문",
-        "url": "https://www.seoul.co.kr/news/newsView.php?id=20261211011010",
+        "title": "빌게이츠 “공격” 경고 후 LG 공장 15곳 멈췄다…‘87시간 셧다운’의 교훈",
+        "url": "https://www.seoul.co.kr/news/newsView.php?id=20261212500020",
         "kind": "일반 뉴스",
         "result": "버림(일반 뉴스)"
       },
       {
         "source": "서울신문",
-        "title": "日 안보 예산 GDP 3%로 확대…방위비는 5년간 517조원 책정",
-        "url": "https://www.seoul.co.kr/news/newsView.php?id=20261211011008",
-        "kind": "일반 뉴스",
-        "result": "버림(일반 뉴스)"
-      },
-      {
-        "source": "서울신문",
-        "title": "서울경찰청, 서울시여성가족재단과 관계성 범죄 예방 ‘맞손’",
-        "url": "https://www.seoul.co.kr/news/newsView.php?id=20261211500219",
-        "kind": "법·행정",
-        "result": "버림(국내)"
-      },
-      {
-        "source": "서울신문",
-        "title": "민형배 시장, “생명·안전 지키는 일, 시정 맨 앞에 둘 것”",
-        "url": "https://www.seoul.co.kr/news/newsView.php?id=20261211500216",
-        "kind": "비극·범죄",
-        "result": "버림(국내)"
-      },
-      {
-        "source": "서울신문",
-        "title": "천대엽, 긴급 대법관 회의 소집…“헌정사 첫 탄핵소추에 참담한 심정”(종합)",
-        "url": "https://www.seoul.co.kr/news/newsView.php?id=20261211500213",
-        "kind": "법·행정",
-        "result": "버림(국내)"
-      },
-      {
-        "source": "서울신문",
-        "title": "고려대 안암·구로병원, 서울 권역응급의료 평가 나란히 최고등급 ‘A’",
-        "url": "https://www.seoul.co.kr/news/newsView.php?id=20261211500212",
-        "kind": "일반 뉴스",
-        "result": "버림(일반 뉴스)"
-      },
-      {
-        "source": "서울신문",
-        "title": "“우리, 다시 시작해봐요”…서울시 ‘아름다운 동행가게’ 2배로 ↑",
-        "url": "https://www.seoul.co.kr/news/newsView.php?id=20261211500203",
+        "title": "“30년 전 그 구준엽 맞나”…강원래 올린 사진 한 장에 대만 ‘눈물’ [월드픽]",
+        "url": "https://www.seoul.co.kr/news/newsView.php?id=20261212500017",
         "kind": "사람·도전",
         "result": "버림(국내)"
-      },
-      {
-        "source": "서울신문",
-        "title": "약수사거리서 60대 몰던 승용차 인도 돌진…1명 사망·1명 심정지",
-        "url": "https://www.seoul.co.kr/news/newsView.php?id=20261211500194",
-        "kind": "비극·범죄",
-        "result": "버림(국내)"
-      },
-      {
-        "source": "서울신문",
-        "title": "재선충병 ‘습격’ 충남, 확산 차단 위해 ‘특별방제구역’ 확대",
-        "url": "https://www.seoul.co.kr/news/newsView.php?id=20261211500189",
-        "kind": "동물",
-        "result": "버림(국내)"
-      },
-      {
-        "source": "서울신문",
-        "title": "‘가습기살균제’ SK케미칼·애경산업 전 대표, 파기환송심서 무죄",
-        "url": "https://www.seoul.co.kr/news/newsView.php?id=20261211500188",
-        "kind": "비극·범죄",
-        "result": "버림(국내)"
-      },
-      {
-        "source": "서울신문",
-        "title": "[속보] 천대엽 권한대행, 긴급 대법관회의 소집…“헌정사 첫 탄핵소추에 참담한 심정”",
-        "url": "https://www.seoul.co.kr/news/newsView.php?id=20261211500186",
-        "kind": "법·행정",
-        "result": "버림(국내)"
-      },
-      {
-        "source": "서울신문",
-        "title": "‘게임계 오스카’서 빛난 K게임…펄어비스 ‘붉은사막’ 수상, GTA6 8관왕",
-        "url": "https://www.seoul.co.kr/news/newsView.php?id=20261211500133",
-        "kind": "일반 뉴스",
-        "result": "버림(일반 뉴스)"
       }
     ],
     "heats": [
       {
-        "size": 12,
+        "size": 16,
         "picks": [
           {
-            "source": "Daily Star",
-            "title": "Mum has to have part of bowel removed after falling ill on £2,500 trip to Egypt",
-            "url": "https://www.dailystar.co.uk/news/latest-news/mum-part-bowel-removed-after-37966867",
-            "kind": "비극·범죄",
-            "event": "egypt-trip-infection",
-            "reason": "실제로 일어난 일이면서, 여행 중 감염으로 장 일부를 제거해야 했다는 이야기는 충격적이고 '진짜?'라는 반응을 유발할 수 있습니다. 누가, 어디서, 무엇을 했는지 분명히 나와 있어 독자들이 친구에게도 이야기하고 싶어할 만한 기사입니다.",
-            "result": "통과"
-          },
-          {
-            "source": "Daily Star",
-            "title": "Man gets compliment at cinema and is floored when he realises who it's from",
-            "url": "https://www.dailystar.co.uk/showbiz/man-gets-compliment-cinema-floored-37964519",
+            "source": "Hindustan Times",
+            "title": "US CEO says he met electricians under 30 earning up to $290,000 a year, urges graduates to learn welding",
+            "url": "https://www.hindustantimes.com/trending/us-ceo-says-he-met-electricians-under-30-earning-up-to-290-000-a-year-urges-graduates-to-learn-welding-101797004953260.html",
             "kind": "사람·도전",
-            "event": "cinema-hollywood-compliment",
-            "reason": "평범한 사람이 영화관에서 할리우드 유명 배우에게 옷차림 칭찬을 받아 놀랐다는 이야기는 웃기고 신기한 에피소드로, 직장인들이 점심시간에 가볍게 읽기 좋고 주변에 공유하고 싶어할 만합니다.",
+            "event": "us-ceo-electricians-high-salary-2024",
+            "reason": "미국 CEO가 30세 이하 전기공들이 연간 최대 29만 달러를 번다는 사실을 알리고 용접 기술을 배우라고 권유한 이야기는 실제 사례이면서도 젊은 직장인들에게 신기하고 흥미로운 정보라서 점심시간에 가볍게 읽기 좋다.",
             "result": "통과"
           },
           {
             "source": "Hindustan Times",
-            "title": "Punch, monkey who won hearts worldwide with his stuffed orangutan toy, dies in Japan",
-            "url": "https://www.hindustantimes.com/trending/punch-the-monkey-who-won-hearts-worldwide-with-his-stuffed-orangutan-toy-dies-aged-1-in-japan-101796979513351.html",
-            "kind": "동물",
-            "event": "japan-monkey-toy",
-            "reason": "일본에서 실제로 일어난 귀여운 원숭이와 인형의 이야기로, 훈훈하고 신기한 내용입니다. 누가, 어디서, 무엇을 했는지 분명히 나와 있어 독자들이 관심을 가질 만합니다.",
-            "result": "통과"
-          },
-          {
-            "source": "Daily Star",
-            "title": "England fan in coma with brain bleed after fall during Spain trip",
-            "url": "https://www.dailystar.co.uk/news/latest-news/england-fan-coma-brain-bleed-37966712",
-            "kind": "비극·범죄",
-            "event": "spain-trip-fall",
-            "reason": "영국 팬이 스페인 여행 중 심각한 부상을 입은 사건으로, 실제 사건이며 충격적이라 '진짜?'라는 반응을 유발할 수 있습니다. 누가, 어디서, 무엇을 했는지 분명히 나와 있습니다.",
-            "result": "통과"
-          },
-          {
-            "source": "Hindustan Times",
-            "title": "Designer bags, luxury jewellery and a Disneyland trip: US nanny reveals perks of working for the super-rich",
-            "url": "https://www.hindustantimes.com/trending/us/designer-bags-luxury-jewellery-and-a-disneyland-trip-us-nanny-reveals-perks-of-working-for-the-superrich-101796975582309.html",
+            "title": "Mumbai man wins  ₹25 lakh in UAE lottery after picking ticket number using family members’ birthdays",
+            "url": "https://www.hindustantimes.com/trending/mumbai-man-wins-25-lakh-in-uae-lottery-after-picking-ticket-number-using-family-members-birthdays-101797068014795.html",
             "kind": "사람·도전",
-            "event": "us-nanny-luxury-perks",
-            "reason": "미국에서 실제로 일어난 이야기로, 부유층 가정에서 일하는 보모의 호화로운 특전이 흥미롭고 신기해 주변에 이야기하고 싶어질 만한 내용입니다.",
+            "event": "india-uae-lottery-win-2024",
+            "reason": "인도 출신의 한 남성이 가족 생일을 이용해 복권 번호를 선택해 25락 루피를 당첨된 실제 사건으로, 운과 가족애가 결합된 훈훈한 이야기라 공유할 만하다.",
             "result": "통과"
           },
           {
             "source": "Hindustan Times",
-            "title": "Vandalur tiger sparks viral AI memes, jokes as tense search continues",
-            "url": "https://www.hindustantimes.com/trending/vandalur-tiger-sparks-viral-ai-memes-jokes-as-tense-search-continues-101796982976613.html",
+            "title": "116 years, 3 great-great-great-grandchildren: Naomi Whitehead from US named world's oldest person",
+            "url": "https://www.hindustantimes.com/trending/116-years-3-great-great-great-grandchildren-naomi-whitehead-from-us-named-worlds-oldest-person-101797040915813.html",
+            "kind": "사람·도전",
+            "event": "us-oldest-person-naomi-whitehead-2024",
+            "reason": "116세의 미국 여성 나오미 화이트헤드가 세계 최고령자로 인정받은 사실은 놀랍고 훈훈한 이야기로, 국내 20~30대 직장인들이 흥미롭게 읽을 수 있다.",
+            "result": "통과"
+          },
+          {
+            "source": "Hindustan Times",
+            "title": "US girl, 11, walks past mountain lion without noticing it as she was thinking about Pokémon cards",
+            "url": "https://www.hindustantimes.com/trending/us-girl-11-walks-past-mountain-lion-without-noticing-it-as-she-was-thinking-about-pok-mon-cards-101796999460073.html",
             "kind": "동물",
-            "event": "vandalur-tiger-escape",
-            "reason": "인도에서 실제로 일어난 호랑이 탈출 사건으로, 긴장감 있는 상황과 함께 AI 밈과 농담이 온라인에서 화제가 된 점이 신기하고 재미있습니다. 누가, 어디서, 무엇을 했는지 분명히 나와 있습니다.",
+            "event": "us-girl-mountain-lion-2024",
+            "reason": "11세 미국 소녀가 포켓몬 카드 생각에 몰두해 산사자 옆을 무심코 지나간 실제 사건은 신기하고 오싹한 이야기로 점심시간 읽기에 적합하다.",
+            "result": "통과"
+          },
+          {
+            "source": "Metro",
+            "title": "Naughty elves caught weeing outside someone’s home after sneaking out of Santa parade",
+            "url": "https://metro.co.uk/2026/12/11/naughty-elves-caught-weeing-outside-someones-home-sneaking-santa-parade-29845656/",
+            "kind": "동물",
+            "event": "uk-naughty-elves-santa-parade-2024",
+            "reason": "산타 퍼레이드에서 몰래 빠져나와 누군가 집 밖에서 소변을 본 장난꾸러기 요정들의 이야기는 웃기고 신기한 사건으로 가볍게 읽기 좋다.",
+            "result": "통과"
+          },
+          {
+            "source": "Hindustan Times",
+            "title": "World’s largest fancy vivid pink diamond weighs 75.25 carats, has an Indian connection",
+            "url": "https://www.hindustantimes.com/trending/worlds-largest-fancy-vivid-pink-diamond-weighs-75-25-carats-has-an-indian-connection-101797065455859.html",
+            "kind": "발견·장소",
+            "event": "abu-dhabi-pink-diamond-record-2024",
+            "reason": "세계 최대의 선명한 핑크 다이아몬드가 75.25캐럿으로 인도와 관련된 사실은 신기하고 흥미로운 뉴스로, 직장인들이 주변에 이야기하기 좋다.",
+            "result": "통과"
+          },
+          {
+            "source": "Hindustan Times",
+            "title": "Billionaire Harsh Mariwala takes grandchildren on Mumbai Metro, they find it cleaner than London Underground",
+            "url": "https://www.hindustantimes.com/trending/billionaire-harsh-mariwala-takes-grandchildren-on-mumbai-metro-they-find-it-cleaner-than-london-underground-101797062871194.html",
+            "kind": "사람·도전",
+            "event": "india-mumbai-metro-cleanliness-2024",
+            "reason": "인도 억만장자가 손주들과 뭄바이 지하철을 타고 런던 지하철보다 깨끗하다고 느낀 경험담은 훈훈하고 흥미로운 일상 이야기로 적합하다.",
+            "result": "통과"
+          },
+          {
+            "source": "Vice",
+            "title": "Gotye Sues Doechii, Claiming He Never Cleared Sample of ‘Somebody That I Used To Know’ in Her 2025 Top Ten Hit",
+            "url": "https://www.vice.com/en/article/gotye-sues-doechii-claiming-he-never-cleared-sample-of-somebody-that-i-used-to-know-in-her-2025-top-ten-hit/",
+            "kind": "연예·운세",
+            "event": "music-sample-lawsuit-gotye-doechii-2026",
+            "reason": "호주 가수 Gotye가 2025년 히트곡에 자신의 샘플을 무단 사용했다며 소송을 제기한 사건은 실제 일어난 일이며 음악 팬들에게 흥미로운 이야기다.",
             "result": "통과"
           }
         ]
       },
       {
-        "size": 12,
+        "size": 16,
         "picks": [
           {
             "source": "Hindustan Times",
-            "title": "Danish comedian unknowingly filmed for 4 months in real-life Truman Show, says experience left him angry",
-            "url": "https://www.hindustantimes.com/trending/danish-comedian-unknowingly-filmed-for-4-months-in-real-life-truman-show-says-experience-left-him-angry-101796910774393.html",
-            "kind": "사람·도전",
-            "event": "denmark-truman-show-filming-2024",
-            "reason": "덴마크 코미디언이 자신도 모르게 4개월 동안 실제 트루먼 쇼처럼 촬영된 경험을 겪었다는 이야기는 매우 신기하고 흥미로워서 점심시간에 읽기 좋고, 주변에 이야기하기에도 충분히 놀랍다.",
-            "result": "통과"
-          },
-          {
-            "source": "Hindustan Times",
-            "title": "ChatGPT detects signs of stroke in 60-year-old man during unrelated tech support chat: 'I’m very lucky'",
-            "url": "https://www.hindustantimes.com/trending/chatgpt-detects-signs-of-stroke-in-60-year-old-man-during-unrelated-tech-support-chat-i-m-very-lucky-101796919225141.html",
-            "kind": "사람·도전",
-            "event": "chatgpt-stroke-detection-2024",
-            "reason": "AI 챗봇이 전혀 관련 없는 대화 중에 뇌졸중 징후를 발견해 한 남성의 생명을 구한 실제 사례는 신기하고 훈훈한 이야기로, 직장인들이 관심을 가질 만하다.",
-            "result": "통과"
-          },
-          {
-            "source": "Daily Star",
-            "title": "Man who 'died three times' says Jesus sent him back with a truly chilling message",
-            "url": "https://www.dailystar.co.uk/news/weird-news/man-who-died-three-times-37964974",
-            "kind": "사람·도전",
-            "event": "near-death-experience-message-2024",
-            "reason": "세 번 죽었다가 돌아왔다는 남성의 초자연적 경험과 메시지는 오싹하고 흥미로워 점심시간에 읽기 좋으며, 주변에 이야기하기에도 충분히 인상적이다.",
-            "result": "통과"
-          },
-          {
-            "source": "Daily Star",
-            "title": "Punch the monkey who won world's hearts by clinging on to 'only pal' toy dies mysteriously",
-            "url": "https://www.dailystar.co.uk/news/breaking-punch-monkey-who-won-37967069",
+            "title": "From Punch to Moo Deng: 6 animals that became global internet sensations",
+            "url": "https://www.hindustantimes.com/trending/from-punch-to-moo-deng-6-animals-that-became-global-internet-sensations-101796990858757.html",
             "kind": "동물",
-            "event": "japan-monkey-toy-2024",
-            "reason": "일본에서 장난감에 집착하며 세계인의 마음을 사로잡은 원숭이가 신비롭게 죽었다는 이야기는 신기하고 훈훈하면서도 약간 오싹한 느낌을 준다.",
+            "event": "global-internet-animal-sensations",
+            "reason": "인터넷에서 전 세계적으로 유명해진 동물 6마리를 소개하는 기사로, 실제로 일어난 일이며 '진짜?'라는 반응을 유발할 수 있고, 가볍게 읽기 좋으며 직장인들이 주변에 이야기하기 좋은 내용이다.",
             "result": "통과"
           },
           {
             "source": "Hindustan Times",
-            "title": "United Airlines passenger locks himself in plane toilet for 3 hours after disruptive behaviour, police say he was in mental health crisis",
-            "url": "https://www.hindustantimes.com/trending/us/united-airlines-passenger-locks-himself-in-plane-toilet-for-3-hours-after-disruptive-behaviour-police-say-he-was-in-mental-health-crisis-101796924228126.html",
-            "kind": "비극·범죄",
-            "event": "us-airplane-toilet-lockdown-2024",
-            "reason": "미국에서 정신 건강 위기 중인 승객이 비행기 화장실에 3시간 갇힌 사건은 실제로 일어난 일이며, 직장인들이 흥미롭게 읽을 수 있는 독특한 사건이다.",
+            "title": "He pleaded for a ride when his wife was pregnant. Now this Mumbai auto driver gives free rides to expecting mothers",
+            "url": "https://www.hindustantimes.com/trending/he-pleaded-for-a-ride-when-his-wife-was-pregnant-now-this-mumbai-auto-driver-gives-free-rides-to-expecting-mothers-101797043839940.html",
+            "kind": "사람·도전",
+            "event": "mumbai-auto-driver-free-rides",
+            "reason": "임신한 아내를 위해 도움을 요청했던 뭄바이의 오토바이 운전사가 이제 임산부들에게 무료로 태워주는 훈훈한 이야기로, 누가 어디서 무엇을 했는지가 명확하며 직장인들이 점심시간에 읽기 좋은 따뜻한 기사이다.",
             "result": "통과"
           },
           {
-            "source": "서울신문",
-            "title": "베트남 미인대회 최초 한국혼혈女대생, 연예계 진출 전면 거부한 사연…“서울교대 가고파”",
-            "url": "https://www.seoul.co.kr/news/newsView.php?id=20261210500321",
+            "source": "Daily Star",
+            "title": "Royals branded vampires and alien lizards in maddest ever conspiracy theories",
+            "url": "https://www.dailystar.co.uk/news/weird-news/royals-branded-vampires-alien-lizards-37968943",
+            "kind": "기타",
+            "event": "royal-family-conspiracy-theories",
+            "reason": "왕실 가족이 뱀파이어나 외계 도마뱀이라는 황당한 음모론을 다룬 기사로, 신기하고 웃긴 내용이며 해외에서 일어난 일이라 흥미롭다.",
+            "result": "통과"
+          },
+          {
+            "source": "Daily Star",
+            "title": "Tom Daley turns heads with giant crochet taxi and surprise celebrity passenger",
+            "url": "https://www.dailystar.co.uk/showbiz/tom-daley-turns-heads-giant-37968168",
             "kind": "사람·도전",
-            "event": "vietnam-korean-mixed-race-beauty-contest-2024",
-            "reason": "베트남에서 한국 혼혈 여대생이 미인대회에서 입상하고 연예계 진출을 거부하며 교사 꿈을 키우는 사연은 훈훈하고 신기한 이야기로 국내 20~30대 직장인들이 관심을 가질 만하다.",
+            "event": "tom-daley-crochet-taxi",
+            "reason": "영국의 톰 데일리가 거대한 코바늘로 만든 택시와 유명인 승객 이야기를 다룬 기사로, 신기하고 재미있으며 누가 어디서 무엇을 했는지가 분명하다.",
+            "result": "통과"
+          },
+          {
+            "source": "Daily Star",
+            "title": "Eating With Tod addresses why he wears white T-shirts for messiest food videos",
+            "url": "https://www.dailystar.co.uk/news/weird-news/eating-tod-addresses-wears-white-37970904",
+            "kind": "음식·물건",
+            "event": "eating-with-tod-white-tshirt",
+            "reason": "영국의 유명 음식 크리에이터가 왜 흰 티셔츠를 입는지 설명하는 기사로, 신기하고 웃긴 요소가 있어 점심시간 가볍게 읽기 좋다.",
+            "result": "통과"
+          },
+          {
+            "source": "Hindustan Times",
+            "title": "Gukesh gets warm hug from Sindarov's grandmother after losing World Championship title",
+            "url": "https://www.hindustantimes.com/trending/d-gukesh-gets-warm-hug-from-javokhir-sindarov-s-grandmother-after-losing-world-championship-title-101797044679216.html",
+            "kind": "사람·도전",
+            "event": "world-chess-championship-hug",
+            "reason": "세계 체스 챔피언십에서 진 후 상대방 할머니에게 따뜻한 포옹을 받은 인도의 체스 선수 이야기로, 훈훈하고 실제로 일어난 일이며 누가 어디서 무엇을 했는지가 명확하다.",
+            "result": "통과"
+          },
+          {
+            "source": "Vice",
+            "title": "Doja Cat Is Joining the James Bond Universe in 007 First Light’s Upcoming DLC",
+            "url": "https://www.vice.com/en/article/doja-cat-is-joining-the-james-bond-universe-in-007-first-lights-upcoming-dlc/",
+            "kind": "연예·운세",
+            "event": "doja-cat-james-bond-dlc",
+            "reason": "팝스타 도자 캣이 제임스 본드 게임 DLC에 참여한다는 신기한 소식으로, 해외에서 일어난 일이며 흥미로운 엔터테인먼트 뉴스이다.",
+            "result": "통과"
+          },
+          {
+            "source": "Hindustan Times",
+            "title": "Bengaluru entrepreneur who almost applied to Shark Tank India as a contestant now joins as a Shark",
+            "url": "https://www.hindustantimes.com/trending/bengaluru-entrepreneur-who-almost-applied-to-shark-tank-india-as-a-contestant-now-joins-as-a-shark-101797070644580.html",
+            "kind": "사람·도전",
+            "event": "shark-tank-india-entrepreneur",
+            "reason": "인도 벵갈루루의 기업가가 참가자로 지원하려다 심사위원으로 참여하게 된 실제 이야기로, 누가 어디서 무엇을 했는지가 분명하며 흥미로운 성공 스토리이다.",
             "result": "통과"
           }
         ]
@@ -347,103 +259,130 @@
     "final": [
       {
         "source": "Hindustan Times",
-        "title": "Punch, monkey who won hearts worldwide with his stuffed orangutan toy, dies in Japan",
-        "url": "https://www.hindustantimes.com/trending/punch-the-monkey-who-won-hearts-worldwide-with-his-stuffed-orangutan-toy-dies-aged-1-in-japan-101796979513351.html",
+        "title": "US girl, 11, walks past mountain lion without noticing it as she was thinking about Pokémon cards",
+        "url": "https://www.hindustantimes.com/trending/us-girl-11-walks-past-mountain-lion-without-noticing-it-as-she-was-thinking-about-pok-mon-cards-101796999460073.html",
         "kind": "동물",
-        "event": "japan-monkey-toy-death",
-        "reason": "이 사건은 일본에서 실제로 일어난 일이며, 귀여운 원숭이가 인형을 꼭 쥐고 다니는 모습이 전 세계적으로 화제가 되었고, 그 원숭이가 죽었다는 소식은 처음 들으면 '진짜?'라는 반응을 불러일으킨다. 누가, 어디서, 무엇을 했는지 명확히 나오고, 사람들에게 이야기해주고 싶은 훈훈한 이야기이다.",
-        "result": "선정"
-      },
-      {
-        "source": "Daily Star",
-        "title": "Punch the monkey who won world's hearts by clinging on to 'only pal' toy dies mysteriously",
-        "url": "https://www.dailystar.co.uk/news/breaking-punch-monkey-who-won-37967069",
-        "kind": "동물",
-        "event": "japan-monkey-toy-death",
-        "reason": "위 기사와 같은 사건을 다루고 있으나, 이 기사는 죽음이 미스터리하다는 점에서 흥미롭다. 같은 매체가 아니므로 함께 선정 가능하다.",
-        "result": "같은 사건"
-      },
-      {
-        "source": "Hindustan Times",
-        "title": "Danish comedian unknowingly filmed for 4 months in real-life Truman Show, says experience left him angry",
-        "url": "https://www.hindustantimes.com/trending/danish-comedian-unknowingly-filmed-for-4-months-in-real-life-truman-show-says-experience-left-him-angry-101796910774393.html",
-        "kind": "사람·도전",
-        "event": "denmark-truman-show",
-        "reason": "덴마크 코미디언이 자신도 모르게 4개월간 리얼 트루먼 쇼에 촬영된 사건은 매우 신기하고 믿기 어려운 실제 사건이다. 누가, 어디서, 무엇을 했는지 분명히 나오며, 직장인들이 점심시간에 가볍게 읽기 좋은 흥미로운 이야기이다.",
-        "result": "선정"
-      },
-      {
-        "source": "Daily Star",
-        "title": "Man gets compliment at cinema and is floored when he realises who it's from",
-        "url": "https://www.dailystar.co.uk/showbiz/man-gets-compliment-cinema-floored-37964519",
-        "kind": "사람·도전",
-        "event": "cinema-compliment",
-        "reason": "영화관에서 할리우드 A급 배우에게 옷차림 칭찬을 받은 남성의 이야기는 웃기고 신기하며, 누군가에게 이야기해주고 싶은 훈훈한 에피소드이다. 누가, 어디서, 무엇을 했는지 분명히 나온다.",
+        "event": "us-mountain-lion-pokemon",
+        "reason": "11살 미국 소녀가 포켓몬 카드 생각에 빠져 산사자를 지나쳤다는 실제 사건은 놀랍고 흥미로워 점심시간에 읽기 좋습니다. 누가, 어디서 일어났는지 명확하며, 국내외 직장인들이 친구에게 이야기하기 좋은 소재입니다.",
         "result": "선정"
       },
       {
         "source": "Hindustan Times",
-        "title": "ChatGPT detects signs of stroke in 60-year-old man during unrelated tech support chat: 'I’m very lucky'",
-        "url": "https://www.hindustantimes.com/trending/chatgpt-detects-signs-of-stroke-in-60-year-old-man-during-unrelated-tech-support-chat-i-m-very-lucky-101796919225141.html",
+        "title": "Mumbai man wins  ₹25 lakh in UAE lottery after picking ticket number using family members’ birthdays",
+        "url": "https://www.hindustantimes.com/trending/mumbai-man-wins-25-lakh-in-uae-lottery-after-picking-ticket-number-using-family-members-birthdays-101797068014795.html",
         "kind": "사람·도전",
-        "event": "chatgpt-stroke-detection",
-        "reason": "60세 남성이 컴퓨터 문제 상담 중 AI 챗봇이 뇌졸중 징후를 발견해 즉시 병원에 가도록 권유한 실제 사건으로, 신기하고 훈훈한 이야기이다. 누가, 어디서, 무엇을 했는지 분명히 나온다.",
-        "result": "매체 상한"
-      },
-      {
-        "source": "Daily Star",
-        "title": "Man who 'died three times' says Jesus sent him back with a truly chilling message",
-        "url": "https://www.dailystar.co.uk/news/weird-news/man-who-died-three-times-37964974",
-        "kind": "사람·도전",
-        "event": "near-death-experience",
-        "reason": "심장마비로 세 번 죽었다가 살아난 남성이 예수로부터 받은 메시지를 전하는 이야기는 오싹하고 신기한 실제 경험담으로, 점심시간에 읽기 좋은 흥미로운 기사이다.",
+        "event": "india-uae-lottery-win",
+        "reason": "인도 출신 남성이 가족 생일을 이용해 UAE 복권에서 큰 상금을 탄 이야기는 실제 사건이며, 행운과 가족애가 어우러져 훈훈하고 신기한 이야기입니다. 누가, 어디서, 무엇을 했는지 분명합니다.",
         "result": "선정"
       },
       {
         "source": "Hindustan Times",
-        "title": "United Airlines passenger locks himself in plane toilet for 3 hours after disruptive behaviour, police say he was in mental health crisis",
-        "url": "https://www.hindustantimes.com/trending/us/united-airlines-passenger-locks-himself-in-plane-toilet-for-3-hours-after-disruptive-behaviour-police-say-he-was-in-mental-health-crisis-101796924228126.html",
-        "kind": "비극·범죄",
-        "event": "plane-toilet-lock",
-        "reason": "미국에서 실제로 일어난 사건으로, 승객이 정신 건강 위기 상태에서 비행기 화장실에 3시간 갇힌 사건은 신기하고 놀라운 이야기이다. 누가, 어디서, 무엇을 했는지 분명히 나온다.",
+        "title": "He pleaded for a ride when his wife was pregnant. Now this Mumbai auto driver gives free rides to expecting mothers",
+        "url": "https://www.hindustantimes.com/trending/he-pleaded-for-a-ride-when-his-wife-was-pregnant-now-this-mumbai-auto-driver-gives-free-rides-to-expecting-mothers-101797043839940.html",
+        "kind": "사람·도전",
+        "event": "india-mumbai-auto-driver-free-rides",
+        "reason": "임신한 아내를 위해 도움을 요청했던 뭄바이 오토바이 운전사가 이제 임산부에게 무료로 태워주는 훈훈한 이야기로, 실제 인물과 장소가 명확해 공유하기 좋습니다.",
         "result": "매체 상한"
       },
       {
         "source": "Hindustan Times",
-        "title": "Vandalur tiger sparks viral AI memes, jokes as tense search continues",
-        "url": "https://www.hindustantimes.com/trending/vandalur-tiger-sparks-viral-ai-memes-jokes-as-tense-search-continues-101796982976613.html",
-        "kind": "동물",
-        "event": "india-tiger-escape",
-        "reason": "인도에서 호랑이가 탈출해 긴급 수색이 진행되는 가운데 AI 밈과 농담이 온라인에서 화제가 된 사건으로, 신기하고 웃긴 이야기이다. 누가, 어디서, 무엇을 했는지 분명히 나온다.",
+        "title": "116 years, 3 great-great-great-grandchildren: Naomi Whitehead from US named world's oldest person",
+        "url": "https://www.hindustantimes.com/trending/116-years-3-great-great-great-grandchildren-naomi-whitehead-from-us-named-worlds-oldest-person-101797040915813.html",
+        "kind": "사람·도전",
+        "event": "us-oldest-person-naomi-whitehead",
+        "reason": "116세 미국 여성의 장수와 다세대 가족 이야기는 신기하고 감동적이며, 누가 어디서 일어난 일인지 분명해 읽기 좋습니다.",
         "result": "매체 상한"
       },
       {
-        "source": "서울신문",
-        "title": "베트남 미인대회 최초 한국혼혈女대생, 연예계 진출 전면 거부한 사연…“서울교대 가고파”",
-        "url": "https://www.seoul.co.kr/news/newsView.php?id=20261210500321",
+        "source": "Daily Star",
+        "title": "Tom Daley turns heads with giant crochet taxi and surprise celebrity passenger",
+        "url": "https://www.dailystar.co.uk/showbiz/tom-daley-turns-heads-giant-37968168",
         "kind": "사람·도전",
-        "event": "vietnam-beauty-contest-korean-mixed-student",
-        "reason": "베트남 전국 대학생 미인대회에서 한·베 혼혈 여성 최초로 입상한 21세 여대생이 연예계 진출 제의를 거부하고 교사가 되려는 진솔한 사연이 흥미롭고 훈훈하다. 누가 어디서 무엇을 했는지가 분명히 나온다.",
+        "event": "uk-tom-daley-crochet-taxi",
+        "reason": "영국의 톰 데일리가 거대한 코바늘 택시를 만들어 유명 인사를 태운 독특한 이벤트는 재미있고 신기한 실제 사건으로, 누가 어디서 무엇을 했는지 명확합니다.",
         "result": "선정"
+      },
+      {
+        "source": "Daily Star",
+        "title": "Royals branded vampires and alien lizards in maddest ever conspiracy theories",
+        "url": "https://www.dailystar.co.uk/news/weird-news/royals-branded-vampires-alien-lizards-37968943",
+        "kind": "기타",
+        "event": "uk-royal-family-conspiracy",
+        "reason": "영국 왕실을 뱀파이어와 외계 도마뱀으로 묘사한 황당한 음모론은 실제로 퍼진 이야기로, 웃기고 신기해 친구에게 말해주기 좋습니다. 누가, 어디서 일어난 일인지 분명합니다.",
+        "result": "선정"
+      },
+      {
+        "source": "Metro",
+        "title": "Naughty elves caught weeing outside someone’s home after sneaking out of Santa parade",
+        "url": "https://metro.co.uk/2026/12/11/naughty-elves-caught-weeing-outside-someones-home-sneaking-santa-parade-29845656/",
+        "kind": "동물",
+        "event": "uk-naughty-elves-santa-parade",
+        "reason": "산타 퍼레이드에서 몰래 빠져나와 누군가 집 밖에서 소변을 본 장난꾸러기 요정 이야기는 웃기고 신기한 실제 사건으로, 누가 어디서 일어났는지 명확합니다.",
+        "result": "선정"
+      },
+      {
+        "source": "Hindustan Times",
+        "title": "From Punch to Moo Deng: 6 animals that became global internet sensations",
+        "url": "https://www.hindustantimes.com/trending/from-punch-to-moo-deng-6-animals-that-became-global-internet-sensations-101796990858757.html",
+        "kind": "동물",
+        "event": "global-internet-animal-sensations",
+        "reason": "전 세계적으로 유명해진 6마리 동물들의 이야기는 신기하고 재미있으며, 누가 어디서 일어났는지 구체적이지 않아도 인터넷에서 실제로 인기를 끈 사례로 흥미롭습니다.",
+        "result": "매체 상한"
+      },
+      {
+        "source": "Vice",
+        "title": "Doja Cat Is Joining the James Bond Universe in 007 First Light’s Upcoming DLC",
+        "url": "https://www.vice.com/en/article/doja-cat-is-joining-the-james-bond-universe-in-007-first-lights-upcoming-dlc/",
+        "kind": "연예·운세",
+        "event": "doja-cat-james-bond-dlc",
+        "reason": "실제로 게임에 유명 가수 Doja Cat이 제임스 본드 세계관에 합류한다는 소식은 신기하고 흥미로워서 점심시간에 가볍게 읽기 좋으며, 누가(Doja Cat), 어디서(007 First Light 게임), 무엇을(새 DLC 참여) 했는지가 분명히 나온다.",
+        "result": "예비"
+      },
+      {
+        "source": "Vice",
+        "title": "Gotye Sues Doechii, Claiming He Never Cleared Sample of ‘Somebody That I Used To Know’ in Her 2025 Top Ten Hit",
+        "url": "https://www.vice.com/en/article/gotye-sues-doechii-claiming-he-never-cleared-sample-of-somebody-that-i-used-to-know-in-her-2025-top-ten-hit/",
+        "kind": "연예·운세",
+        "event": "music-sample-lawsuit-2026",
+        "reason": "실제로 일어난 사건이며, 유명 가수 Gotye가 다른 가수 Doechii를 상대로 샘플 사용 허가 문제로 소송을 제기했다는 점에서 '진짜?'라는 반응을 유발할 수 있다. 음악 팬이나 일반인에게도 흥미로운 이야기이며, 누가, 언제, 무엇을 했는지가 명확히 드러나 있다.",
+        "result": "예비"
       }
     ],
     "final_out": [
       {
         "source": "Daily Star",
-        "title": "Mum has to have part of bowel removed after falling ill on £2,500 trip to Egypt",
-        "url": "https://www.dailystar.co.uk/news/latest-news/mum-part-bowel-removed-after-37966867",
-        "kind": "비극·범죄"
-      },
-      {
-        "source": "Daily Star",
-        "title": "England fan in coma with brain bleed after fall during Spain trip",
-        "url": "https://www.dailystar.co.uk/news/latest-news/england-fan-coma-brain-bleed-37966712",
-        "kind": "비극·범죄"
+        "title": "Eating With Tod addresses why he wears white T-shirts for messiest food videos",
+        "url": "https://www.dailystar.co.uk/news/weird-news/eating-tod-addresses-wears-white-37970904",
+        "kind": "음식·물건"
       },
       {
         "source": "Hindustan Times",
-        "title": "Designer bags, luxury jewellery and a Disneyland trip: US nanny reveals perks of working for the super-rich",
-        "url": "https://www.hindustantimes.com/trending/us/designer-bags-luxury-jewellery-and-a-disneyland-trip-us-nanny-reveals-perks-of-working-for-the-superrich-101796975582309.html",
+        "title": "World’s largest fancy vivid pink diamond weighs 75.25 carats, has an Indian connection",
+        "url": "https://www.hindustantimes.com/trending/worlds-largest-fancy-vivid-pink-diamond-weighs-75-25-carats-has-an-indian-connection-101797065455859.html",
+        "kind": "발견·장소"
+      },
+      {
+        "source": "Hindustan Times",
+        "title": "Bengaluru entrepreneur who almost applied to Shark Tank India as a contestant now joins as a Shark",
+        "url": "https://www.hindustantimes.com/trending/bengaluru-entrepreneur-who-almost-applied-to-shark-tank-india-as-a-contestant-now-joins-as-a-shark-101797070644580.html",
+        "kind": "사람·도전"
+      },
+      {
+        "source": "Hindustan Times",
+        "title": "US CEO says he met electricians under 30 earning up to $290,000 a year, urges graduates to learn welding",
+        "url": "https://www.hindustantimes.com/trending/us-ceo-says-he-met-electricians-under-30-earning-up-to-290-000-a-year-urges-graduates-to-learn-welding-101797004953260.html",
+        "kind": "사람·도전"
+      },
+      {
+        "source": "Hindustan Times",
+        "title": "Gukesh gets warm hug from Sindarov's grandmother after losing World Championship title",
+        "url": "https://www.hindustantimes.com/trending/d-gukesh-gets-warm-hug-from-javokhir-sindarov-s-grandmother-after-losing-world-championship-title-101797044679216.html",
+        "kind": "사람·도전"
+      },
+      {
+        "source": "Hindustan Times",
+        "title": "Billionaire Harsh Mariwala takes grandchildren on Mumbai Metro, they find it cleaner than London Underground",
+        "url": "https://www.hindustantimes.com/trending/billionaire-harsh-mariwala-takes-grandchildren-on-mumbai-metro-they-find-it-cleaner-than-london-underground-101797062871194.html",
         "kind": "사람·도전"
       }
     ]
@@ -452,58 +391,58 @@
   "published": [
     {
       "source": "Hindustan Times",
-      "headline": "일본 이치카와 동물원에서 인형 오랑우탄과 함께한 일본원숭이 펀치 1세로 사망",
-      "url": "https://www.hindustantimes.com/trending/punch-the-monkey-who-won-hearts-worldwide-with-his-stuffed-orangutan-toy-dies-aged-1-in-japan-101796979513351.html",
-      "image": "https://www.hindustantimes.com/ht-img/img/2026/12/11/1600x900/fbfdbgfb_1796979739427_08c7_1796979739601_sokd_e7c5da16-b3ef-4e14-a962-4afe1313677e_Qiyp.jpg",
+      "headline": "미국 11세 소녀, 포켓몬 카드 생각에 빠져 산사자 바로 옆 지나쳐",
+      "url": "https://www.hindustantimes.com/trending/us-girl-11-walks-past-mountain-lion-without-noticing-it-as-she-was-thinking-about-pok-mon-cards-101796999460073.html",
+      "image": "https://www.hindustantimes.com/ht-img/img/2026/12/11/1600x900/logo/bfbbgfcccsvccccxxscccccccccx_1797000767218_JWME_1797000773482_ZAWd_3a24b510-14dc-4acb-ac6b-4daa7897a375_Dcgc.jpg",
       "kind": "동물",
-      "topic": "동물",
-      "event": "japan-monkey-toy-death",
-      "reason": "이 사건은 일본에서 실제로 일어난 일이며, 귀여운 원숭이가 인형을 꼭 쥐고 다니는 모습이 전 세계적으로 화제가 되었고, 그 원숭이가 죽었다는 소식은 처음 들으면 '진짜?'라는 반응을 불러일으킨다. 누가, 어디서, 무엇을 했는지 명확히 나오고, 사람들에게 이야기해주고 싶은 훈훈한 이야기이다.",
-      "why": "펀치는 장내 염증을 일으키는 기생충 감염인 발란티디아증 의심 진단을 받아 치료 중이었습니다."
+      "topic": "사건·사고",
+      "event": "us-mountain-lion-pokemon",
+      "reason": "11살 미국 소녀가 포켓몬 카드 생각에 빠져 산사자를 지나쳤다는 실제 사건은 놀랍고 흥미로워 점심시간에 읽기 좋습니다. 누가, 어디서 일어났는지 명확하며, 국내외 직장인들이 친구에게 이야기하기 좋은 소재입니다.",
+      "why": "캘리포니아 어류야생동물국에 따르면 산사자는 일반적으로 사람을 피하며 공격 사례는 드물어 주민들에게 침착하게 대처하고 도망가지 말 것을 권고하고 있습니다."
     },
     {
       "source": "Hindustan Times",
-      "headline": "덴마크 코미디언, 4개월간 몰래 촬영된 '트루먼 쇼' 같은 리얼리티 프로그램 경험 고백",
-      "url": "https://www.hindustantimes.com/trending/danish-comedian-unknowingly-filmed-for-4-months-in-real-life-truman-show-says-experience-left-him-angry-101796910774393.html",
-      "image": "https://www.hindustantimes.com/ht-img/img/2026/12/10/1600x900/logo/rasmus_wallbridge_1796911161840_2M6T_1796911172486_Z2GC_0d06b92d-ab62-4174-9d49-24195ee3826b_qR8y.jpg",
+      "headline": "두 명의 뭄바이 거주 인도인, UAE 복권에서 가족 생일 번호로 250만 루피 당첨",
+      "url": "https://www.hindustantimes.com/trending/mumbai-man-wins-25-lakh-in-uae-lottery-after-picking-ticket-number-using-family-members-birthdays-101797068014795.html",
+      "image": "https://www.hindustantimes.com/ht-img/img/2026/12/12/1600x900/logo/Lottery_Ticket_and_Circled_Calendar_1797068856731_dGvU_1797068864873_DkXU_8403029f-8b31-4cca-a0c1-44f5e9a56e66_1eII.png",
       "kind": "사람·도전",
+      "topic": "사람",
+      "event": "india-uae-lottery-win",
+      "reason": "인도 출신 남성이 가족 생일을 이용해 UAE 복권에서 큰 상금을 탄 이야기는 실제 사건이며, 행운과 가족애가 어우러져 훈훈하고 신기한 이야기입니다. 누가, 어디서, 무엇을 했는지 분명합니다.",
+      "why": "빅 티켓 복권은 참가자가 개인적인 의미가 있는 숫자를 선택할 수 있어 가족 생일을 활용한 번호 선택이 당첨으로 이어졌습니다."
+    },
+    {
+      "source": "Daily Star",
+      "headline": "톰 데일리, 런던 택시를 거대한 코바늘 작품으로 변신시키다",
+      "url": "https://www.dailystar.co.uk/showbiz/tom-daley-turns-heads-giant-37968168",
+      "image": "https://i2-prod.dailystar.co.uk/article37968541.ece/ALTERNATES/s1200d/0_Hobbycraft-X-Made-With-Love-by-Tom-Daley-5.jpg",
+      "kind": "사람·도전",
+      "topic": "사람",
+      "event": "uk-tom-daley-crochet-taxi",
+      "reason": "영국의 톰 데일리가 거대한 코바늘 택시를 만들어 유명 인사를 태운 독특한 이벤트는 재미있고 신기한 실제 사건으로, 누가 어디서 무엇을 했는지 명확합니다.",
+      "why": "이번 프로젝트는 영국 내 6,000명 대상 조사에서 60%가 화면 보는 시간을 줄이고 싶어 한다는 결과에 착안해 기획되었습니다."
+    },
+    {
+      "source": "Daily Star",
+      "headline": "영국 왕실 관련 기이한 음모론과 루머들",
+      "url": "https://www.dailystar.co.uk/news/weird-news/royals-branded-vampires-alien-lizards-37968943",
+      "image": "https://i2-prod.dailystar.co.uk/article37968956.ece/ALTERNATES/s1200d/0_16064737.jpg",
+      "kind": "기타",
+      "topic": "사람",
+      "event": "uk-royal-family-conspiracy",
+      "reason": "영국 왕실을 뱀파이어와 외계 도마뱀으로 묘사한 황당한 음모론은 실제로 퍼진 이야기로, 웃기고 신기해 친구에게 말해주기 좋습니다. 누가, 어디서 일어난 일인지 분명합니다.",
+      "why": "이 음모론들은 왕실 인물들의 역사적 배경과 특이한 사건들을 바탕으로 만들어졌으며, 일부는 대중의 관심을 끌기 위해 과장되거나 허구로 발전했습니다."
+    },
+    {
+      "source": "Metro",
+      "headline": "산타 퍼레이드 중 화장실 급한 요정들, 전직 의원 집 앞에서 소변",
+      "url": "https://metro.co.uk/2026/12/11/naughty-elves-caught-weeing-outside-someones-home-sneaking-santa-parade-29845656/",
+      "image": "https://metro.co.uk/wp-content/uploads/2026/12/coverimages56230246-2264_1797001112.jpg?quality=90&strip=all&w=1200&h=630&crop=1",
+      "kind": "동물",
       "topic": "사건·사고",
-      "event": "denmark-truman-show",
-      "reason": "덴마크 코미디언이 자신도 모르게 4개월간 리얼 트루먼 쇼에 촬영된 사건은 매우 신기하고 믿기 어려운 실제 사건이다. 누가, 어디서, 무엇을 했는지 분명히 나오며, 직장인들이 점심시간에 가볍게 읽기 좋은 흥미로운 이야기이다.",
-      "why": "프로그램은 1998년 영화 '트루먼 쇼'를 모티브로 제작되었으며, 월브리지 씨에게 방송 허락을 받기 위해 금전적 압박을 가한 사실이 알려졌습니다."
-    },
-    {
-      "source": "Daily Star",
-      "headline": "영화 시사회에서 할리우드 스타가 남성의 패션을 칭찬해 화제",
-      "url": "https://www.dailystar.co.uk/showbiz/man-gets-compliment-cinema-floored-37964519",
-      "image": "https://i2-prod.dailystar.co.uk/article37964914.ece/ALTERNATES/s1200d/2_Movie-In-Progress.jpg",
-      "kind": "사람·도전",
-      "topic": "사람",
-      "event": "cinema-compliment",
-      "reason": "영화관에서 할리우드 A급 배우에게 옷차림 칭찬을 받은 남성의 이야기는 웃기고 신기하며, 누군가에게 이야기해주고 싶은 훈훈한 에피소드이다. 누가, 어디서, 무엇을 했는지 분명히 나온다.",
-      "why": "이 남성은 영화 '듄: 파트 3' 시사회에서 티모시 샬라메와 의상 색상을 맞추어 특별한 순간을 연출했습니다."
-    },
-    {
-      "source": "Daily Star",
-      "headline": "세 번 죽었다 돌아온 남성, 예수가 전한 죽음과 믿음의 메시지 전해",
-      "url": "https://www.dailystar.co.uk/news/weird-news/man-who-died-three-times-37964974",
-      "image": "https://i2-prod.dailystar.co.uk/article37964973.ece/ALTERNATES/s1200d/9_Robert-Marshall.jpg",
-      "kind": "사람·도전",
-      "topic": "사람",
-      "event": "near-death-experience",
-      "reason": "심장마비로 세 번 죽었다가 살아난 남성이 예수로부터 받은 메시지를 전하는 이야기는 오싹하고 신기한 실제 경험담으로, 점심시간에 읽기 좋은 흥미로운 기사이다.",
-      "why": "로버트는 예수가 종교는 인간이 만든 것이며 분열과 부정을 초래한다고 설명했다고 전했습니다."
-    },
-    {
-      "source": "서울신문",
-      "headline": "한·베 혼혈 이다빈, 베트남 전국 대학생 미인대회 준우승",
-      "url": "https://www.seoul.co.kr/news/newsView.php?id=20261210500321",
-      "image": "https://img.seoul.co.kr//img/upload/2026/12/10/SSC_20261210224050_O2.jpg.webp",
-      "kind": "사람·도전",
-      "topic": "사람",
-      "event": "vietnam-beauty-contest-korean-mixed-student",
-      "reason": "베트남 전국 대학생 미인대회에서 한·베 혼혈 여성 최초로 입상한 21세 여대생이 연예계 진출 제의를 거부하고 교사가 되려는 진솔한 사연이 흥미롭고 훈훈하다. 누가 어디서 무엇을 했는지가 분명히 나온다.",
-      "why": "베트남 전국 대학생 미인대회는 18~24세 여학생들이 참가하며 ‘지성의 아름다움’을 주제로 개최되어, 이다빈씨가 두 나라를 아우르는 정체성으로 주목받았습니다."
+      "event": "uk-naughty-elves-santa-parade",
+      "reason": "산타 퍼레이드에서 몰래 빠져나와 누군가 집 밖에서 소변을 본 장난꾸러기 요정 이야기는 웃기고 신기한 실제 사건으로, 누가 어디서 일어났는지 명확합니다.",
+      "why": "요정들은 자선 모금을 위해 산타 복장을 하고 여러 마을을 돌며 활동 중이었고, 긴 이동으로 인해 급히 화장실을 찾다가 사건이 발생했습니다."
     }
   ]
 }

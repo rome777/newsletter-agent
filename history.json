@@ -1,40 +1,5 @@
 [
  {
-  "date": "2026-11-28",
-  "source": "Hindustan Times",
-  "title": "Man in UAE spends 5 years trying to gift handmade portrait to Dubai Crown Prince, finally gets a response",
-  "url": "https://www.hindustantimes.com/trending/man-in-uae-spends-5-years-trying-to-gift-handmade-portrait-to-dubai-crown-prince-finally-gets-a-response-101795770138927.html",
-  "event": "uae-portrait-crown-prince"
- },
- {
-  "date": "2026-11-28",
-  "source": "Daily Star",
-  "title": "Dad told he had ear infection and given drops died days later aged 36",
-  "url": "https://www.dailystar.co.uk/news/latest-news/dad-told-ear-infection-given-37921018",
-  "event": "uk-ear-infection-death"
- },
- {
-  "date": "2026-11-28",
-  "source": "Daily Star",
-  "title": "Family fly to Egypt and back for £110 with Wizz Air and easyJet",
-  "url": "https://www.dailystar.co.uk/news/latest-news/family-fly-egypt-back-110-37920834",
-  "event": "uk-egypt-budget-trip"
- },
- {
-  "date": "2026-11-28",
-  "source": "Metro",
-  "title": "Dave the trespassing cat who’s banned from a pharmacy could be feline of the year",
-  "url": "https://metro.co.uk/2026/11/27/dave-trespassing-cat-banned-a-pharmacy-feline-year-29823757/",
-  "event": "uk-cat-pharmacy-ban"
- },
- {
-  "date": "2026-11-28",
-  "source": "Hindustan Times",
-  "title": "Tamil Nadu engineer wins  ₹6.29 lakh in Abu Dhabi draw after choosing ticket number based on astrology",
-  "url": "https://www.hindustantimes.com/trending/tamil-nadu-engineer-wins-6-29-lakh-in-abu-dhabi-draw-after-choosing-ticket-number-based-on-astrology-101795792384248.html",
-  "event": "uae-astrology-lottery-win"
- },
- {
   "date": "2026-11-29",
   "source": "Daily Star",
   "title": "Pitch invader riding electric scooter stops football match as stewards can't catch him",
@@ -453,5 +418,40 @@
   "title": "Naughty elves caught weeing outside someone’s home after sneaking out of Santa parade",
   "url": "https://metro.co.uk/2026/12/11/naughty-elves-caught-weeing-outside-someones-home-sneaking-santa-parade-29845656/",
   "event": "uk-naughty-elves-santa-parade"
+ },
+ {
+  "date": "2026-12-13",
+  "source": "Hindustan Times",
+  "title": "'A golden moment': Rare golden tiger spotted taking a dip at Assam's Kaziranga National Park. Watch",
+  "url": "https://www.hindustantimes.com/trending/a-golden-moment-rare-golden-tiger-spotted-taking-a-dip-at-assams-kaziranga-national-park-watch-101797146701092.html",
+  "event": "india-golden-tiger-spotting"
+ },
+ {
+  "date": "2026-12-13",
+  "source": "Hindustan Times",
+  "title": "Indian-American YouTuber recreates Pixar’s ‘Up’ flying house with over 600 balloons, catches Dubai Crown Prince’s attention",
+  "url": "https://www.hindustantimes.com/trending/indianamerican-youtuber-recreates-pixar-s-up-flying-house-with-over-600-balloons-catches-dubai-crown-prince-s-attention-101797082198389.html",
+  "event": "us-up-balloon-recreation"
+ },
+ {
+  "date": "2026-12-13",
+  "source": "Vice",
+  "title": "Why Jack Nicholson Lost Out on an Iconic Role in ‘A Christmas Story’",
+  "url": "https://www.vice.com/en/article/why-jack-nicholson-lost-out-on-an-iconic-role-in-a-christmas-story/",
+  "event": "us-jack-nicholson-christmas-story"
+ },
+ {
+  "date": "2026-12-13",
+  "source": "서울신문",
+  "title": "파타야 콘도서 한국인 여성 숨진 채 발견… 시신과 2주간 머문 한국인 남성 도주했다 체포돼",
+  "url": "https://www.seoul.co.kr/news/newsView.php?id=20261212500026",
+  "event": "thailand-korean-condo-death"
+ },
+ {
+  "date": "2026-12-13",
+  "source": "서울신문",
+  "title": "“핵폭탄이 터진 듯” 러시아, 세르비아 군수공장 노렸나[영상]",
+  "url": "https://www.seoul.co.kr/news/newsView.php?id=20261213500059",
+  "event": "serbia-military-factory-explosion"
  }
 ]

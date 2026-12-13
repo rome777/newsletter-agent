@@ -1,247 +1,169 @@
 {
-  "at": "2026-12-12T20:31:29",
+  "at": "2026-12-13T18:19:19",
   "sent": "sent",
   "log": [
-    "① 수집   24시간 time window · 42건 · 소스 7곳 · 응답 없음 ['Indian Express'] · 0건 ['Good News Network']",
-    "② 선별   42 → 홍보 제외 42 → 라벨 제외 32 → 예선 2조 16 → 5건 + 예비 2",
-    "   선정 [Hindustan Times] US girl, 11, walks past mountain lion without noti — 11살 미국 소녀가 포켓몬 카드 생각에 빠져 산사자를 지나쳤다는 실제 사건은 놀랍고 흥미로워 점심시간에 읽기 좋습니다. 누가, 어디서 일어났는지 명확하며, 국내외 직장인들이 친구에게 이야기하기 좋은 소재입니다.",
-    "   선정 [Hindustan Times] Mumbai man wins  ₹25 lakh in UAE lottery after pic — 인도 출신 남성이 가족 생일을 이용해 UAE 복권에서 큰 상금을 탄 이야기는 실제 사건이며, 행운과 가족애가 어우러져 훈훈하고 신기한 이야기입니다. 누가, 어디서, 무엇을 했는지 분명합니다.",
-    "   선정 [Daily Star] Tom Daley turns heads with giant crochet taxi and  — 영국의 톰 데일리가 거대한 코바늘 택시를 만들어 유명 인사를 태운 독특한 이벤트는 재미있고 신기한 실제 사건으로, 누가 어디서 무엇을 했는지 명확합니다.",
-    "   선정 [Daily Star] Royals branded vampires and alien lizards in madde — 영국 왕실을 뱀파이어와 외계 도마뱀으로 묘사한 황당한 음모론은 실제로 퍼진 이야기로, 웃기고 신기해 친구에게 말해주기 좋습니다. 누가, 어디서 일어난 일인지 분명합니다.",
-    "   선정 [Metro] Naughty elves caught weeing outside someone’s home — 산타 퍼레이드에서 몰래 빠져나와 누군가 집 밖에서 소변을 본 장난꾸러기 요정 이야기는 웃기고 신기한 실제 사건으로, 누가 어디서 일어났는지 명확합니다.",
-    "   예비 [Vice] Doja Cat Is Joining the James Bond Universe in 007 — 실제로 게임에 유명 가수 Doja Cat이 제임스 본드 세계관에 합류한다는 소식은 신기하고 흥미로워서 점심시간에 가볍게 읽기 좋으며, 누가(Doja Cat), 어디서(007 First Light 게임), 무엇을(새 DLC 참여) 했는지가 분명히 나온다.",
-    "   예비 [Vice] Gotye Sues Doechii, Claiming He Never Cleared Samp — 실제로 일어난 사건이며, 유명 가수 Gotye가 다른 가수 Doechii를 상대로 샘플 사용 허가 문제로 소송을 제기했다는 점에서 '진짜?'라는 반응을 유발할 수 있다. 음악 팬이나 일반인에게도 흥미로운 이야기이며, 누가, 언제, 무엇을 했는지가 명확히 드러나 있다.",
-    "④ 검수   7 → 5건",
+    "① 수집   24시간 time window · 43건 · 소스 7곳 · 응답 없음 ['Indian Express'] · 0건 ['Metro', 'Good News Network']",
+    "② 선별   43 → 이미 보냄 제외 42 → 홍보 제외 42 → 라벨 제외 29 → 예선 2조 14 → 5건",
+    "   선정 [Hindustan Times] 'A golden moment': Rare golden tiger spotted takin — 인도 카지랑가 국립공원에서 희귀한 황금 호랑이가 물에 들어가는 모습이 포착된 사건은 매우 신기하고 희귀한 자연 현상으로, 국내 20~30대 직장인들이 점심시간에 가볍게 읽기 좋고 주변에 이야기하기에도 흥미롭다.",
+    "   선정 [Hindustan Times] Indian-American YouTuber recreates Pixar’s ‘Up’ fl — 인도계 미국 유튜버가 픽사의 ‘Up’ 비행 집을 600개 이상의 풍선으로 재현해 두바이 왕세자의 관심을 끈 사건은 신기하고 재미있으며, 해외에서 일어난 독특한 창의적 도전 사례로 흥미롭다.",
+    "   선정 [Vice] Why Jack Nicholson Lost Out on an Iconic Role in ‘ — 잭 니콜슨이 크리스마스 스토리의 상징적인 역할을 놓친 이유에 대한 이야기는 영화 팬들에게 흥미롭고 놀라운 사실로, 가볍게 읽기 좋다.",
+    "   선정 [서울신문] 파타야 콘도서 한국인 여성 숨진 채 발견… 시신과 2주간 머문 한국인 남성 도주했다 체포돼 — 태국 파타야에서 한국인 여성 사망 사건과 관련해 같은 방에 있던 한국인 남성이 도주 후 체포된 사건으로, 실제 발생한 일이며 누가 어디서 무엇을 했는지가 명확하다. 충격적이고 궁금증을 자아내어 점심시간에 읽기 적합하다.",
+    "   선정 [서울신문] “핵폭탄이 터진 듯” 러시아, 세르비아 군수공장 노렸나[영상] — 실제로 일어난 대규모 폭발 사고로 11명이 사망하고 1770명 이상이 다친 사건이며, 세르비아 군수공장이 공격받았다는 점에서 충격적이고 뉴스 가치가 높다. 누가, 어디서, 무엇을 했는지가 분명히 나오고, 국내가 아닌 세르비아에서 일어난 일이라 적합하다.",
+    "④ 검수   5 → 5건",
     "⑤ 발행   5건 · sent"
   ],
   "selection": {
-    "candidates": 42,
-    "already_sent": [],
+    "candidates": 43,
+    "already_sent": [
+      {
+        "source": "Hindustan Times",
+        "title": "Mumbai man wins  ₹25 lakh in UAE lottery after picking ticket number using family members’ birthdays",
+        "url": "https://www.hindustantimes.com/trending/mumbai-man-wins-25-lakh-in-uae-lottery-after-picking-ticket-number-using-family-members-birthdays-101797068014795.html",
+        "kind": null
+      }
+    ],
     "promo": [],
     "labels": {
-      "음식·물건": 1,
+      "음식·물건": 2,
+      "동물": 1,
+      "사람·도전": 10,
+      "비극·범죄": 8,
       "일반 뉴스": 9,
-      "기타": 1,
-      "사람·도전": 15,
-      "동물": 3,
-      "발견·장소": 4,
-      "연예·운세": 7,
-      "비극·범죄": 2
+      "발견·장소": 1,
+      "연예·운세": 8,
+      "법·행정": 3
     },
     "label_dropped": [
       {
-        "source": "Daily Star",
-        "title": "'Mystery illness' leaving people with same symptoms but it's not cold or flu",
-        "url": "https://www.dailystar.co.uk/news/latest-news/mystery-virus-leaving-people-ill-37970794",
-        "kind": "일반 뉴스",
-        "result": "버림(일반 뉴스)"
-      },
-      {
-        "source": "Daily Star",
-        "title": "Andy Burnham stockpiling water and dog food in case of attack or emergency",
-        "url": "https://www.dailystar.co.uk/news/latest-news/andy-burnham-stockpiling-two-essentials-37970745",
-        "kind": "일반 뉴스",
-        "result": "버림(일반 뉴스)"
-      },
-      {
-        "source": "Daily Star",
-        "title": "New warning over cold and flu pills causing 'serious liver damage'",
-        "url": "https://www.dailystar.co.uk/news/latest-news/new-warning-over-cold-flu-37970709",
-        "kind": "일반 뉴스",
-        "result": "버림(일반 뉴스)"
-      },
-      {
         "source": "Hindustan Times",
-        "title": "‘Almost had a heart attack’: HDFC customers react to old November alerts sent in December, bank responds",
-        "url": "https://www.hindustantimes.com/trending/almost-had-a-heart-attack-hdfc-customers-react-to-old-november-alerts-sent-in-december-bank-responds-101797065877474.html",
+        "title": "Elon Musk claims Tesla has ‘superhuman vision’ after driver shares video of car navigating dense fog",
+        "url": "https://www.hindustantimes.com/trending/elon-musk-claims-tesla-has-superhuman-vision-after-driver-shares-video-of-car-navigating-dense-fog-101797123548819.html",
         "kind": "일반 뉴스",
         "result": "버림(일반 뉴스)"
       },
       {
-        "source": "Hindustan Times",
-        "title": "NASA satellite captures cyclones Kaani and Bertrand spinning in opposite directions over Indian Ocean",
-        "url": "https://www.hindustantimes.com/trending/nasa-satellite-captures-cyclones-kaani-and-bertrand-spinning-in-opposite-directions-over-indian-ocean-101797059794201.html",
+        "source": "Vice",
+        "title": "We Asked a Psychologist Why It’s So Hard to Be Happy (Even When Life Is Good)",
+        "url": "https://www.vice.com/en/article/we-asked-a-psychologist-why-its-so-hard-to-be-happy-even-when-life-is-good/",
         "kind": "일반 뉴스",
         "result": "버림(일반 뉴스)"
       },
       {
-        "source": "Hindustan Times",
-        "title": "Cisco president says AI agents could soon run meetings, reveals his own already attends them",
-        "url": "https://www.hindustantimes.com/trending/cisco-president-says-ai-agents-could-soon-run-meetings-reveals-his-own-already-attends-them-101797054259354.html",
-        "kind": "일반 뉴스",
-        "result": "버림(일반 뉴스)"
-      },
-      {
-        "source": "서울신문",
-        "title": "산타걸·산타보이들 거리로 쏟아지는데…“신체 접촉 시도” 민원 폭발에 결국 [월드픽]",
-        "url": "https://www.seoul.co.kr/news/newsView.php?id=20261212500027",
+        "source": "Vice",
+        "title": "How to Train Yourself to Become a Morning Person, According to a Sleep Expert",
+        "url": "https://www.vice.com/en/article/how-to-train-yourself-to-become-a-morning-person-according-to-a-sleep-expert/",
         "kind": "일반 뉴스",
         "result": "버림(일반 뉴스)"
       },
       {
         "source": "서울신문",
-        "title": "中 ‘짝퉁 후지산’에 인증샷 난리…日 누리꾼 “오히려 좋아” 반색? [월드픽]",
-        "url": "https://www.seoul.co.kr/news/newsView.php?id=20261212500023",
+        "title": "피해액만 623억 “뷔페 돼버렸다” 日 충격 근황…눈 적게 내리더니 무슨 일 [월드픽]",
+        "url": "https://www.seoul.co.kr/news/newsView.php?id=20261212500028",
         "kind": "일반 뉴스",
         "result": "버림(일반 뉴스)"
       },
       {
         "source": "서울신문",
-        "title": "빌게이츠 “공격” 경고 후 LG 공장 15곳 멈췄다…‘87시간 셧다운’의 교훈",
-        "url": "https://www.seoul.co.kr/news/newsView.php?id=20261212500020",
+        "title": "치열한 대입 경쟁",
+        "url": "https://www.seoul.co.kr/news/newsView.php?id=20261213500072",
         "kind": "일반 뉴스",
         "result": "버림(일반 뉴스)"
       },
       {
         "source": "서울신문",
-        "title": "“30년 전 그 구준엽 맞나”…강원래 올린 사진 한 장에 대만 ‘눈물’ [월드픽]",
-        "url": "https://www.seoul.co.kr/news/newsView.php?id=20261212500017",
+        "title": "‘장애·비장애 학생 한마음으로 달렸다’…경기교육청, ‘2026 라스(RAS) 온(溫) 어울림 한마당’ 개최",
+        "url": "https://www.seoul.co.kr/news/newsView.php?id=20261213500069",
+        "kind": "일반 뉴스",
+        "result": "버림(일반 뉴스)"
+      },
+      {
+        "source": "서울신문",
+        "title": "영남대 총학, 15일 ‘삼권분립·사법부 독립 촉구’ 대학생 집회",
+        "url": "https://www.seoul.co.kr/news/newsView.php?id=20261213500063",
+        "kind": "일반 뉴스",
+        "result": "버림(일반 뉴스)"
+      },
+      {
+        "source": "서울신문",
+        "title": "미래 컬링 선수",
+        "url": "https://www.seoul.co.kr/news/newsView.php?id=20261213500061",
         "kind": "사람·도전",
+        "result": "버림(국내)"
+      },
+      {
+        "source": "서울신문",
+        "title": "“AI교육부터 채용까지”, 순천향대 ‘AI 산업체 연합’ 출범",
+        "url": "https://www.seoul.co.kr/news/newsView.php?id=20261213500057",
+        "kind": "일반 뉴스",
+        "result": "버림(일반 뉴스)"
+      },
+      {
+        "source": "서울신문",
+        "title": "임신하자 승진 누락·퇴사 압박…인사상 불이익 27.4%",
+        "url": "https://www.seoul.co.kr/news/newsView.php?id=20261213500053",
+        "kind": "일반 뉴스",
+        "result": "버림(일반 뉴스)"
+      },
+      {
+        "source": "서울신문",
+        "title": "부산 청사포 앞바다서 7명 탄 낚시어선 침수… 해경, 전원 구조",
+        "url": "https://www.seoul.co.kr/news/newsView.php?id=20261213500052",
+        "kind": "비극·범죄",
+        "result": "버림(국내)"
+      },
+      {
+        "source": "서울신문",
+        "title": "“사람 죽였다” 허위 신고 50대, 구속 송치…잡고보니 ‘지명수배범’",
+        "url": "https://www.seoul.co.kr/news/newsView.php?id=20261213500049",
+        "kind": "비극·범죄",
+        "result": "버림(국내)"
+      },
+      {
+        "source": "서울신문",
+        "title": "무안공항서 12·29 참사 합동천도재…“재수습 마쳤지만 진실은 아직”",
+        "url": "https://www.seoul.co.kr/news/newsView.php?id=20261213500047",
+        "kind": "비극·범죄",
         "result": "버림(국내)"
       }
     ],
     "heats": [
       {
-        "size": 16,
+        "size": 15,
         "picks": [
           {
+            "source": "서울신문",
+            "title": "파타야 콘도서 한국인 여성 숨진 채 발견… 시신과 2주간 머문 한국인 남성 도주했다 체포돼",
+            "url": "https://www.seoul.co.kr/news/newsView.php?id=20261212500026",
+            "kind": "비극·범죄",
+            "event": "thailand-pattaya-korean-woman-death",
+            "reason": "태국 파타야에서 한국인 여성이 숨진 채 발견되고, 함께 있던 한국인 남성이 도주 후 체포된 사건은 실제 발생한 충격적인 사건으로, 국내 20~30대 직장인들이 점심시간에 듣고 놀랄 만한 이야기입니다. 누가, 어디서, 무엇을 했는지가 명확히 나와 있어 이야기 거리로 적합합니다.",
+            "result": "통과"
+          },
+          {
+            "source": "서울신문",
+            "title": "“핵폭탄이 터진 듯” 러시아, 세르비아 군수공장 노렸나[영상]",
+            "url": "https://www.seoul.co.kr/news/newsView.php?id=20261213500059",
+            "kind": "비극·범죄",
+            "event": "serbia-military-factory-explosion",
+            "reason": "세르비아 군수공장에서 대규모 폭발이 발생해 사망자와 부상자가 다수 나온 사건으로, 고의 공격 가능성까지 제기되어 신기하고 충격적인 뉴스입니다. 누가, 어디서, 무엇을 했는지가 분명히 나오며 해외에서 일어난 일이라 흥미롭습니다.",
+            "result": "통과"
+          },
+          {
+            "source": "서울신문",
+            "title": "“산타가 와도 이런 장난감 선물은 금지”…‘특단 대책’ 내린 뉴욕주 [월드픽]",
+            "url": "https://www.seoul.co.kr/news/newsView.php?id=20261213500093",
+            "kind": "법·행정",
+            "event": "new-york-ai-toy-ban",
+            "reason": "뉴욕주가 AI 장난감 판매를 5년간 금지하는 특단의 조치를 내린 뉴스로, 신기하고 훈훈한 정책 이야기입니다. 누가, 어디서, 무엇을 했는지가 명확하며 국내외 직장인들이 흥미롭게 읽을 수 있습니다.",
+            "result": "통과"
+          },
+          {
             "source": "Hindustan Times",
-            "title": "US CEO says he met electricians under 30 earning up to $290,000 a year, urges graduates to learn welding",
-            "url": "https://www.hindustantimes.com/trending/us-ceo-says-he-met-electricians-under-30-earning-up-to-290-000-a-year-urges-graduates-to-learn-welding-101797004953260.html",
+            "title": "IIT Kharagpur graduate who cracked JEE without coaching reveals opening an omelette stall was his backup plan",
+            "url": "https://www.hindustantimes.com/trending/iit-kharagpur-graduate-who-cracked-jee-without-coaching-reveals-opening-an-omelette-stall-was-his-backup-plan-101797145958998.html",
             "kind": "사람·도전",
-            "event": "us-ceo-electricians-high-salary-2024",
-            "reason": "미국 CEO가 30세 이하 전기공들이 연간 최대 29만 달러를 번다는 사실을 알리고 용접 기술을 배우라고 권유한 이야기는 실제 사례이면서도 젊은 직장인들에게 신기하고 흥미로운 정보라서 점심시간에 가볍게 읽기 좋다.",
-            "result": "통과"
-          },
-          {
-            "source": "Hindustan Times",
-            "title": "Mumbai man wins  ₹25 lakh in UAE lottery after picking ticket number using family members’ birthdays",
-            "url": "https://www.hindustantimes.com/trending/mumbai-man-wins-25-lakh-in-uae-lottery-after-picking-ticket-number-using-family-members-birthdays-101797068014795.html",
-            "kind": "사람·도전",
-            "event": "india-uae-lottery-win-2024",
-            "reason": "인도 출신의 한 남성이 가족 생일을 이용해 복권 번호를 선택해 25락 루피를 당첨된 실제 사건으로, 운과 가족애가 결합된 훈훈한 이야기라 공유할 만하다.",
-            "result": "통과"
-          },
-          {
-            "source": "Hindustan Times",
-            "title": "116 years, 3 great-great-great-grandchildren: Naomi Whitehead from US named world's oldest person",
-            "url": "https://www.hindustantimes.com/trending/116-years-3-great-great-great-grandchildren-naomi-whitehead-from-us-named-worlds-oldest-person-101797040915813.html",
-            "kind": "사람·도전",
-            "event": "us-oldest-person-naomi-whitehead-2024",
-            "reason": "116세의 미국 여성 나오미 화이트헤드가 세계 최고령자로 인정받은 사실은 놀랍고 훈훈한 이야기로, 국내 20~30대 직장인들이 흥미롭게 읽을 수 있다.",
-            "result": "통과"
-          },
-          {
-            "source": "Hindustan Times",
-            "title": "US girl, 11, walks past mountain lion without noticing it as she was thinking about Pokémon cards",
-            "url": "https://www.hindustantimes.com/trending/us-girl-11-walks-past-mountain-lion-without-noticing-it-as-she-was-thinking-about-pok-mon-cards-101796999460073.html",
-            "kind": "동물",
-            "event": "us-girl-mountain-lion-2024",
-            "reason": "11세 미국 소녀가 포켓몬 카드 생각에 몰두해 산사자 옆을 무심코 지나간 실제 사건은 신기하고 오싹한 이야기로 점심시간 읽기에 적합하다.",
-            "result": "통과"
-          },
-          {
-            "source": "Metro",
-            "title": "Naughty elves caught weeing outside someone’s home after sneaking out of Santa parade",
-            "url": "https://metro.co.uk/2026/12/11/naughty-elves-caught-weeing-outside-someones-home-sneaking-santa-parade-29845656/",
-            "kind": "동물",
-            "event": "uk-naughty-elves-santa-parade-2024",
-            "reason": "산타 퍼레이드에서 몰래 빠져나와 누군가 집 밖에서 소변을 본 장난꾸러기 요정들의 이야기는 웃기고 신기한 사건으로 가볍게 읽기 좋다.",
-            "result": "통과"
-          },
-          {
-            "source": "Hindustan Times",
-            "title": "World’s largest fancy vivid pink diamond weighs 75.25 carats, has an Indian connection",
-            "url": "https://www.hindustantimes.com/trending/worlds-largest-fancy-vivid-pink-diamond-weighs-75-25-carats-has-an-indian-connection-101797065455859.html",
-            "kind": "발견·장소",
-            "event": "abu-dhabi-pink-diamond-record-2024",
-            "reason": "세계 최대의 선명한 핑크 다이아몬드가 75.25캐럿으로 인도와 관련된 사실은 신기하고 흥미로운 뉴스로, 직장인들이 주변에 이야기하기 좋다.",
-            "result": "통과"
-          },
-          {
-            "source": "Hindustan Times",
-            "title": "Billionaire Harsh Mariwala takes grandchildren on Mumbai Metro, they find it cleaner than London Underground",
-            "url": "https://www.hindustantimes.com/trending/billionaire-harsh-mariwala-takes-grandchildren-on-mumbai-metro-they-find-it-cleaner-than-london-underground-101797062871194.html",
-            "kind": "사람·도전",
-            "event": "india-mumbai-metro-cleanliness-2024",
-            "reason": "인도 억만장자가 손주들과 뭄바이 지하철을 타고 런던 지하철보다 깨끗하다고 느낀 경험담은 훈훈하고 흥미로운 일상 이야기로 적합하다.",
-            "result": "통과"
-          },
-          {
-            "source": "Vice",
-            "title": "Gotye Sues Doechii, Claiming He Never Cleared Sample of ‘Somebody That I Used To Know’ in Her 2025 Top Ten Hit",
-            "url": "https://www.vice.com/en/article/gotye-sues-doechii-claiming-he-never-cleared-sample-of-somebody-that-i-used-to-know-in-her-2025-top-ten-hit/",
-            "kind": "연예·운세",
-            "event": "music-sample-lawsuit-gotye-doechii-2026",
-            "reason": "호주 가수 Gotye가 2025년 히트곡에 자신의 샘플을 무단 사용했다며 소송을 제기한 사건은 실제 일어난 일이며 음악 팬들에게 흥미로운 이야기다.",
-            "result": "통과"
-          }
-        ]
-      },
-      {
-        "size": 16,
-        "picks": [
-          {
-            "source": "Hindustan Times",
-            "title": "From Punch to Moo Deng: 6 animals that became global internet sensations",
-            "url": "https://www.hindustantimes.com/trending/from-punch-to-moo-deng-6-animals-that-became-global-internet-sensations-101796990858757.html",
-            "kind": "동물",
-            "event": "global-internet-animal-sensations",
-            "reason": "인터넷에서 전 세계적으로 유명해진 동물 6마리를 소개하는 기사로, 실제로 일어난 일이며 '진짜?'라는 반응을 유발할 수 있고, 가볍게 읽기 좋으며 직장인들이 주변에 이야기하기 좋은 내용이다.",
-            "result": "통과"
-          },
-          {
-            "source": "Hindustan Times",
-            "title": "He pleaded for a ride when his wife was pregnant. Now this Mumbai auto driver gives free rides to expecting mothers",
-            "url": "https://www.hindustantimes.com/trending/he-pleaded-for-a-ride-when-his-wife-was-pregnant-now-this-mumbai-auto-driver-gives-free-rides-to-expecting-mothers-101797043839940.html",
-            "kind": "사람·도전",
-            "event": "mumbai-auto-driver-free-rides",
-            "reason": "임신한 아내를 위해 도움을 요청했던 뭄바이의 오토바이 운전사가 이제 임산부들에게 무료로 태워주는 훈훈한 이야기로, 누가 어디서 무엇을 했는지가 명확하며 직장인들이 점심시간에 읽기 좋은 따뜻한 기사이다.",
-            "result": "통과"
-          },
-          {
-            "source": "Daily Star",
-            "title": "Royals branded vampires and alien lizards in maddest ever conspiracy theories",
-            "url": "https://www.dailystar.co.uk/news/weird-news/royals-branded-vampires-alien-lizards-37968943",
-            "kind": "기타",
-            "event": "royal-family-conspiracy-theories",
-            "reason": "왕실 가족이 뱀파이어나 외계 도마뱀이라는 황당한 음모론을 다룬 기사로, 신기하고 웃긴 내용이며 해외에서 일어난 일이라 흥미롭다.",
-            "result": "통과"
-          },
-          {
-            "source": "Daily Star",
-            "title": "Tom Daley turns heads with giant crochet taxi and surprise celebrity passenger",
-            "url": "https://www.dailystar.co.uk/showbiz/tom-daley-turns-heads-giant-37968168",
-            "kind": "사람·도전",
-            "event": "tom-daley-crochet-taxi",
-            "reason": "영국의 톰 데일리가 거대한 코바늘로 만든 택시와 유명인 승객 이야기를 다룬 기사로, 신기하고 재미있으며 누가 어디서 무엇을 했는지가 분명하다.",
-            "result": "통과"
-          },
-          {
-            "source": "Daily Star",
-            "title": "Eating With Tod addresses why he wears white T-shirts for messiest food videos",
-            "url": "https://www.dailystar.co.uk/news/weird-news/eating-tod-addresses-wears-white-37970904",
-            "kind": "음식·물건",
-            "event": "eating-with-tod-white-tshirt",
-            "reason": "영국의 유명 음식 크리에이터가 왜 흰 티셔츠를 입는지 설명하는 기사로, 신기하고 웃긴 요소가 있어 점심시간 가볍게 읽기 좋다.",
-            "result": "통과"
-          },
-          {
-            "source": "Hindustan Times",
-            "title": "Gukesh gets warm hug from Sindarov's grandmother after losing World Championship title",
-            "url": "https://www.hindustantimes.com/trending/d-gukesh-gets-warm-hug-from-javokhir-sindarov-s-grandmother-after-losing-world-championship-title-101797044679216.html",
-            "kind": "사람·도전",
-            "event": "world-chess-championship-hug",
-            "reason": "세계 체스 챔피언십에서 진 후 상대방 할머니에게 따뜻한 포옹을 받은 인도의 체스 선수 이야기로, 훈훈하고 실제로 일어난 일이며 누가 어디서 무엇을 했는지가 명확하다.",
-            "result": "통과"
-          },
-          {
-            "source": "Vice",
-            "title": "Doja Cat Is Joining the James Bond Universe in 007 First Light’s Upcoming DLC",
-            "url": "https://www.vice.com/en/article/doja-cat-is-joining-the-james-bond-universe-in-007-first-lights-upcoming-dlc/",
-            "kind": "연예·운세",
-            "event": "doja-cat-james-bond-dlc",
-            "reason": "팝스타 도자 캣이 제임스 본드 게임 DLC에 참여한다는 신기한 소식으로, 해외에서 일어난 일이며 흥미로운 엔터테인먼트 뉴스이다.",
+            "event": "india-iit-graduate-omelette-stall",
+            "reason": "인도 IIT 졸업생이 코칭 없이 시험을 통과하고, 실패 시 오믈렛 가게를 열 계획이었다는 독특하고 웃긴 이야기로, 실제 인물과 상황이 분명해 가볍게 읽기 좋습니다.",
             "result": "통과"
           },
           {
@@ -249,8 +171,94 @@
             "title": "Bengaluru entrepreneur who almost applied to Shark Tank India as a contestant now joins as a Shark",
             "url": "https://www.hindustantimes.com/trending/bengaluru-entrepreneur-who-almost-applied-to-shark-tank-india-as-a-contestant-now-joins-as-a-shark-101797070644580.html",
             "kind": "사람·도전",
-            "event": "shark-tank-india-entrepreneur",
-            "reason": "인도 벵갈루루의 기업가가 참가자로 지원하려다 심사위원으로 참여하게 된 실제 이야기로, 누가 어디서 무엇을 했는지가 분명하며 흥미로운 성공 스토리이다.",
+            "event": "india-shark-tank-entrepreneur",
+            "reason": "인도 벵갈루루의 기업가가 쇼 참가자가 될 뻔하다가 심사위원으로 참여하게 된 흥미로운 성공 스토리로, 누가, 어디서, 무엇을 했는지가 분명해 이야기 거리로 적합합니다.",
+            "result": "통과"
+          },
+          {
+            "source": "Hindustan Times",
+            "title": "Zohran Mamdani offers free rat and garbage truck tattoos to New Yorkers to celebrate cleaner streets",
+            "url": "https://www.hindustantimes.com/trending/us/zohran-mamdani-offers-free-rat-and-garbage-truck-tattoos-to-new-yorkers-to-celebrate-cleaner-streets-101797140669899.html",
+            "kind": "사람·도전",
+            "event": "new-york-tattoo-clean-streets",
+            "reason": "뉴욕에서 거리를 깨끗이 한 것을 기념해 무료로 쥐와 쓰레기차 문신을 제공하는 독특하고 훈훈한 이벤트로, 누가, 어디서, 무엇을 했는지가 명확해 재미있습니다.",
+            "result": "통과"
+          },
+          {
+            "source": "Hindustan Times",
+            "title": "Indian-origin CEO uses ChatGPT to recall classical Tamil couplet, gets a response from Sam Altman",
+            "url": "https://www.hindustantimes.com/trending/indianorigin-ceo-uses-chatgpt-to-recall-classical-tamil-couplet-gets-a-response-from-sam-altman-101797071647985.html",
+            "kind": "사람·도전",
+            "event": "chatgpt-tamil-couplet-ceo",
+            "reason": "인도 출신 CEO가 ChatGPT를 이용해 고전 타밀 시구를 찾아내고, OpenAI CEO 샘 올트먼의 반응까지 받은 신기한 실제 사건으로, 국내 20~30대 직장인들이 흥미롭게 읽을 수 있습니다.",
+            "result": "통과"
+          }
+        ]
+      },
+      {
+        "size": 14,
+        "picks": [
+          {
+            "source": "Hindustan Times",
+            "title": "'A golden moment': Rare golden tiger spotted taking a dip at Assam's Kaziranga National Park. Watch",
+            "url": "https://www.hindustantimes.com/trending/a-golden-moment-rare-golden-tiger-spotted-taking-a-dip-at-assams-kaziranga-national-park-watch-101797146701092.html",
+            "kind": "동물",
+            "event": "india-golden-tiger-kaziranga-2026",
+            "reason": "실제로 인도 카지랑가 국립공원에서 희귀한 황금 호랑이가 물에 들어가는 모습이 포착된 영상이 공개되어 신기하고 훈훈한 이야기로, 국내 20~30대 직장인들이 점심시간에 가볍게 읽기 좋다.",
+            "result": "통과"
+          },
+          {
+            "source": "Hindustan Times",
+            "title": "Indian-American YouTuber recreates Pixar’s ‘Up’ flying house with over 600 balloons, catches Dubai Crown Prince’s attention",
+            "url": "https://www.hindustantimes.com/trending/indianamerican-youtuber-recreates-pixar-s-up-flying-house-with-over-600-balloons-catches-dubai-crown-prince-s-attention-101797082198389.html",
+            "kind": "사람·도전",
+            "event": "usa-youtuber-up-dubai-2026",
+            "reason": "인도계 미국인 유튜버가 픽사의 ‘Up’ 비행 집을 600개 이상의 풍선으로 재현해 두바이 왕세자의 관심을 끈 이야기로, 신기하고 재미있어 주변에 공유하고 싶을 만한 내용이다.",
+            "result": "통과"
+          },
+          {
+            "source": "Hindustan Times",
+            "title": "Rolls-Royce stolen in Canada sold for Dh1.3 million in UAE, sparks legal battle after Interpol alert",
+            "url": "https://www.hindustantimes.com/trending/rollsroyce-stolen-in-canada-sold-for-dh1-3-million-in-uae-sparks-legal-battle-after-interpol-alert-101797124941557.html",
+            "kind": "비극·범죄",
+            "event": "canada-uae-rollsroyce-theft-2026",
+            "reason": "캐나다에서 도난당한 롤스로이스가 UAE에서 고가에 판매되어 인터폴 경고와 법적 분쟁이 벌어진 사건으로, 실제 사건이며 흥미로운 이야기다.",
+            "result": "통과"
+          },
+          {
+            "source": "Vice",
+            "title": "The Deleted Scene From the First ‘South Park’ Episode That Changes Everything",
+            "url": "https://www.vice.com/en/article/the-deleted-scene-from-the-first-south-park-episode-that-changes-everything/",
+            "kind": "연예·운세",
+            "event": "usa-southpark-deleted-scene-1997",
+            "reason": "1997년 첫 방영된 ‘South Park’ 에피소드에서 삭제된 장면이 공개되어 팬들에게 신기하고 흥미로운 이야기로, 가볍게 읽기 좋다.",
+            "result": "통과"
+          },
+          {
+            "source": "Vice",
+            "title": "2 Chainz Teases Long-Awaited Album With One of the Most Legendary Hip-Hop Artists of All Time",
+            "url": "https://www.vice.com/en/article/2-chainz-teases-long-awaited-album-with-one-of-the-most-legendary-hip-hop-artists-of-all-time/",
+            "kind": "연예·운세",
+            "event": "usa-2chainz-album-tease-2026",
+            "reason": "힙합 아티스트 2 Chainz가 전설적인 아티스트와의 협업 앨범을 예고한 소식으로, 음악 팬들에게 흥미롭고 공유할 만한 내용이다.",
+            "result": "통과"
+          },
+          {
+            "source": "Vice",
+            "title": "Why Jack Nicholson Lost Out on an Iconic Role in ‘A Christmas Story’",
+            "url": "https://www.vice.com/en/article/why-jack-nicholson-lost-out-on-an-iconic-role-in-a-christmas-story/",
+            "kind": "연예·운세",
+            "event": "usa-jacknicholson-christmasstory-2026",
+            "reason": "잭 니콜슨이 ‘A Christmas Story’의 상징적인 역할을 놓친 이유에 대한 이야기로, 영화 팬들에게 신기하고 재미있는 이야기다.",
+            "result": "통과"
+          },
+          {
+            "source": "Hindustan Times",
+            "title": "‘Do one scary thing every week’: Bose CEO Lila Snyder shares how she overcame career fears and public speaking anxiety",
+            "url": "https://www.hindustantimes.com/trending/do-one-scary-thing-every-week-bose-ceo-lila-snyder-shares-how-she-overcame-career-fears-and-public-speaking-anxiety-101797070435897.html",
+            "kind": "사람·도전",
+            "event": "usa-bose-ceo-career-advice-2026",
+            "reason": "Bose CEO가 경력과 대중 연설에 대한 두려움을 극복한 경험을 공유하는 이야기로, 직장인들에게 동기부여가 되고 가볍게 읽기 좋다.",
             "result": "통과"
           }
         ]
@@ -259,131 +267,119 @@
     "final": [
       {
         "source": "Hindustan Times",
-        "title": "US girl, 11, walks past mountain lion without noticing it as she was thinking about Pokémon cards",
-        "url": "https://www.hindustantimes.com/trending/us-girl-11-walks-past-mountain-lion-without-noticing-it-as-she-was-thinking-about-pok-mon-cards-101796999460073.html",
+        "title": "'A golden moment': Rare golden tiger spotted taking a dip at Assam's Kaziranga National Park. Watch",
+        "url": "https://www.hindustantimes.com/trending/a-golden-moment-rare-golden-tiger-spotted-taking-a-dip-at-assams-kaziranga-national-park-watch-101797146701092.html",
         "kind": "동물",
-        "event": "us-mountain-lion-pokemon",
-        "reason": "11살 미국 소녀가 포켓몬 카드 생각에 빠져 산사자를 지나쳤다는 실제 사건은 놀랍고 흥미로워 점심시간에 읽기 좋습니다. 누가, 어디서 일어났는지 명확하며, 국내외 직장인들이 친구에게 이야기하기 좋은 소재입니다.",
+        "event": "india-golden-tiger-spotting",
+        "reason": "인도 카지랑가 국립공원에서 희귀한 황금 호랑이가 물에 들어가는 모습이 포착된 사건은 매우 신기하고 희귀한 자연 현상으로, 국내 20~30대 직장인들이 점심시간에 가볍게 읽기 좋고 주변에 이야기하기에도 흥미롭다.",
         "result": "선정"
       },
       {
         "source": "Hindustan Times",
-        "title": "Mumbai man wins  ₹25 lakh in UAE lottery after picking ticket number using family members’ birthdays",
-        "url": "https://www.hindustantimes.com/trending/mumbai-man-wins-25-lakh-in-uae-lottery-after-picking-ticket-number-using-family-members-birthdays-101797068014795.html",
+        "title": "Indian-American YouTuber recreates Pixar’s ‘Up’ flying house with over 600 balloons, catches Dubai Crown Prince’s attention",
+        "url": "https://www.hindustantimes.com/trending/indianamerican-youtuber-recreates-pixar-s-up-flying-house-with-over-600-balloons-catches-dubai-crown-prince-s-attention-101797082198389.html",
         "kind": "사람·도전",
-        "event": "india-uae-lottery-win",
-        "reason": "인도 출신 남성이 가족 생일을 이용해 UAE 복권에서 큰 상금을 탄 이야기는 실제 사건이며, 행운과 가족애가 어우러져 훈훈하고 신기한 이야기입니다. 누가, 어디서, 무엇을 했는지 분명합니다.",
+        "event": "us-up-balloon-recreation",
+        "reason": "인도계 미국 유튜버가 픽사의 ‘Up’ 비행 집을 600개 이상의 풍선으로 재현해 두바이 왕세자의 관심을 끈 사건은 신기하고 재미있으며, 해외에서 일어난 독특한 창의적 도전 사례로 흥미롭다.",
         "result": "선정"
-      },
-      {
-        "source": "Hindustan Times",
-        "title": "He pleaded for a ride when his wife was pregnant. Now this Mumbai auto driver gives free rides to expecting mothers",
-        "url": "https://www.hindustantimes.com/trending/he-pleaded-for-a-ride-when-his-wife-was-pregnant-now-this-mumbai-auto-driver-gives-free-rides-to-expecting-mothers-101797043839940.html",
-        "kind": "사람·도전",
-        "event": "india-mumbai-auto-driver-free-rides",
-        "reason": "임신한 아내를 위해 도움을 요청했던 뭄바이 오토바이 운전사가 이제 임산부에게 무료로 태워주는 훈훈한 이야기로, 실제 인물과 장소가 명확해 공유하기 좋습니다.",
-        "result": "매체 상한"
-      },
-      {
-        "source": "Hindustan Times",
-        "title": "116 years, 3 great-great-great-grandchildren: Naomi Whitehead from US named world's oldest person",
-        "url": "https://www.hindustantimes.com/trending/116-years-3-great-great-great-grandchildren-naomi-whitehead-from-us-named-worlds-oldest-person-101797040915813.html",
-        "kind": "사람·도전",
-        "event": "us-oldest-person-naomi-whitehead",
-        "reason": "116세 미국 여성의 장수와 다세대 가족 이야기는 신기하고 감동적이며, 누가 어디서 일어난 일인지 분명해 읽기 좋습니다.",
-        "result": "매체 상한"
-      },
-      {
-        "source": "Daily Star",
-        "title": "Tom Daley turns heads with giant crochet taxi and surprise celebrity passenger",
-        "url": "https://www.dailystar.co.uk/showbiz/tom-daley-turns-heads-giant-37968168",
-        "kind": "사람·도전",
-        "event": "uk-tom-daley-crochet-taxi",
-        "reason": "영국의 톰 데일리가 거대한 코바늘 택시를 만들어 유명 인사를 태운 독특한 이벤트는 재미있고 신기한 실제 사건으로, 누가 어디서 무엇을 했는지 명확합니다.",
-        "result": "선정"
-      },
-      {
-        "source": "Daily Star",
-        "title": "Royals branded vampires and alien lizards in maddest ever conspiracy theories",
-        "url": "https://www.dailystar.co.uk/news/weird-news/royals-branded-vampires-alien-lizards-37968943",
-        "kind": "기타",
-        "event": "uk-royal-family-conspiracy",
-        "reason": "영국 왕실을 뱀파이어와 외계 도마뱀으로 묘사한 황당한 음모론은 실제로 퍼진 이야기로, 웃기고 신기해 친구에게 말해주기 좋습니다. 누가, 어디서 일어난 일인지 분명합니다.",
-        "result": "선정"
-      },
-      {
-        "source": "Metro",
-        "title": "Naughty elves caught weeing outside someone’s home after sneaking out of Santa parade",
-        "url": "https://metro.co.uk/2026/12/11/naughty-elves-caught-weeing-outside-someones-home-sneaking-santa-parade-29845656/",
-        "kind": "동물",
-        "event": "uk-naughty-elves-santa-parade",
-        "reason": "산타 퍼레이드에서 몰래 빠져나와 누군가 집 밖에서 소변을 본 장난꾸러기 요정 이야기는 웃기고 신기한 실제 사건으로, 누가 어디서 일어났는지 명확합니다.",
-        "result": "선정"
-      },
-      {
-        "source": "Hindustan Times",
-        "title": "From Punch to Moo Deng: 6 animals that became global internet sensations",
-        "url": "https://www.hindustantimes.com/trending/from-punch-to-moo-deng-6-animals-that-became-global-internet-sensations-101796990858757.html",
-        "kind": "동물",
-        "event": "global-internet-animal-sensations",
-        "reason": "전 세계적으로 유명해진 6마리 동물들의 이야기는 신기하고 재미있으며, 누가 어디서 일어났는지 구체적이지 않아도 인터넷에서 실제로 인기를 끈 사례로 흥미롭습니다.",
-        "result": "매체 상한"
-      },
-      {
-        "source": "Vice",
-        "title": "Doja Cat Is Joining the James Bond Universe in 007 First Light’s Upcoming DLC",
-        "url": "https://www.vice.com/en/article/doja-cat-is-joining-the-james-bond-universe-in-007-first-lights-upcoming-dlc/",
-        "kind": "연예·운세",
-        "event": "doja-cat-james-bond-dlc",
-        "reason": "실제로 게임에 유명 가수 Doja Cat이 제임스 본드 세계관에 합류한다는 소식은 신기하고 흥미로워서 점심시간에 가볍게 읽기 좋으며, 누가(Doja Cat), 어디서(007 First Light 게임), 무엇을(새 DLC 참여) 했는지가 분명히 나온다.",
-        "result": "예비"
-      },
-      {
-        "source": "Vice",
-        "title": "Gotye Sues Doechii, Claiming He Never Cleared Sample of ‘Somebody That I Used To Know’ in Her 2025 Top Ten Hit",
-        "url": "https://www.vice.com/en/article/gotye-sues-doechii-claiming-he-never-cleared-sample-of-somebody-that-i-used-to-know-in-her-2025-top-ten-hit/",
-        "kind": "연예·운세",
-        "event": "music-sample-lawsuit-2026",
-        "reason": "실제로 일어난 사건이며, 유명 가수 Gotye가 다른 가수 Doechii를 상대로 샘플 사용 허가 문제로 소송을 제기했다는 점에서 '진짜?'라는 반응을 유발할 수 있다. 음악 팬이나 일반인에게도 흥미로운 이야기이며, 누가, 언제, 무엇을 했는지가 명확히 드러나 있다.",
-        "result": "예비"
-      }
-    ],
-    "final_out": [
-      {
-        "source": "Daily Star",
-        "title": "Eating With Tod addresses why he wears white T-shirts for messiest food videos",
-        "url": "https://www.dailystar.co.uk/news/weird-news/eating-tod-addresses-wears-white-37970904",
-        "kind": "음식·물건"
-      },
-      {
-        "source": "Hindustan Times",
-        "title": "World’s largest fancy vivid pink diamond weighs 75.25 carats, has an Indian connection",
-        "url": "https://www.hindustantimes.com/trending/worlds-largest-fancy-vivid-pink-diamond-weighs-75-25-carats-has-an-indian-connection-101797065455859.html",
-        "kind": "발견·장소"
       },
       {
         "source": "Hindustan Times",
         "title": "Bengaluru entrepreneur who almost applied to Shark Tank India as a contestant now joins as a Shark",
         "url": "https://www.hindustantimes.com/trending/bengaluru-entrepreneur-who-almost-applied-to-shark-tank-india-as-a-contestant-now-joins-as-a-shark-101797070644580.html",
+        "kind": "사람·도전",
+        "event": "india-shark-tank-entrepreneur",
+        "reason": "인도 벵갈루루의 기업가가 거의 참가자로 지원할 뻔하다가 결국 심사위원으로 참여하게 된 이야기는 훈훈하고 동기부여가 되는 실제 사례로, 직장인들이 흥미롭게 읽을 수 있다.",
+        "result": "매체 상한"
+      },
+      {
+        "source": "Hindustan Times",
+        "title": "IIT Kharagpur graduate who cracked JEE without coaching reveals opening an omelette stall was his backup plan",
+        "url": "https://www.hindustantimes.com/trending/iit-kharagpur-graduate-who-cracked-jee-without-coaching-reveals-opening-an-omelette-stall-was-his-backup-plan-101797145958998.html",
+        "kind": "사람·도전",
+        "event": "india-iit-graduate-omelette-stall",
+        "reason": "인도 IIT 카라그푸르 졸업생이 코칭 없이 JEE를 합격하고, 백업 플랜으로 오믈렛 가게를 열 계획이었다는 이야기는 신기하고 훈훈한 성공 스토리로, 직장인들이 점심시간에 읽기 좋다.",
+        "result": "매체 상한"
+      },
+      {
+        "source": "Hindustan Times",
+        "title": "Zohran Mamdani offers free rat and garbage truck tattoos to New Yorkers to celebrate cleaner streets",
+        "url": "https://www.hindustantimes.com/trending/us/zohran-mamdani-offers-free-rat-and-garbage-truck-tattoos-to-new-yorkers-to-celebrate-cleaner-streets-101797140669899.html",
+        "kind": "사람·도전",
+        "event": "us-nyc-tattoo-clean-streets",
+        "reason": "뉴욕시 의원이 깨끗한 거리 유지를 축하하며 무료 쥐와 쓰레기 트럭 문신을 제공하는 독특한 이벤트는 웃기고 신기한 이야기로, 직장인들이 주변에 이야기하기 좋다.",
+        "result": "매체 상한"
+      },
+      {
+        "source": "Hindustan Times",
+        "title": "Rolls-Royce stolen in Canada sold for Dh1.3 million in UAE, sparks legal battle after Interpol alert",
+        "url": "https://www.hindustantimes.com/trending/rollsroyce-stolen-in-canada-sold-for-dh1-3-million-in-uae-sparks-legal-battle-after-interpol-alert-101797124941557.html",
+        "kind": "비극·범죄",
+        "event": "canada-uae-rolls-royce-theft",
+        "reason": "캐나다에서 도난당한 롤스로이스가 UAE에서 고가에 판매되어 인터폴 경고와 법적 분쟁이 벌어진 사건은 실제로 일어난 흥미로운 범죄 이야기로, 해외에서 일어난 사건이라 흥미롭다.",
+        "result": "매체 상한"
+      },
+      {
+        "source": "Vice",
+        "title": "Why Jack Nicholson Lost Out on an Iconic Role in ‘A Christmas Story’",
+        "url": "https://www.vice.com/en/article/why-jack-nicholson-lost-out-on-an-iconic-role-in-a-christmas-story/",
+        "kind": "연예·운세",
+        "event": "us-jack-nicholson-christmas-story",
+        "reason": "잭 니콜슨이 크리스마스 스토리의 상징적인 역할을 놓친 이유에 대한 이야기는 영화 팬들에게 흥미롭고 놀라운 사실로, 가볍게 읽기 좋다.",
+        "result": "선정"
+      },
+      {
+        "source": "Vice",
+        "title": "The Deleted Scene From the First ‘South Park’ Episode That Changes Everything",
+        "url": "https://www.vice.com/en/article/the-deleted-scene-from-the-first-south-park-episode-that-changes-everything/",
+        "kind": "연예·운세",
+        "event": "us-south-park-deleted-scene",
+        "reason": "사우스 파크 첫 에피소드에서 삭제된 장면이 공개되어 이야기의 의미를 바꾸는 사건은 팬들에게 신기하고 흥미로운 이야기로, 점심시간에 읽기 적합하다.",
+        "result": "나라 상한"
+      },
+      {
+        "source": "서울신문",
+        "title": "파타야 콘도서 한국인 여성 숨진 채 발견… 시신과 2주간 머문 한국인 남성 도주했다 체포돼",
+        "url": "https://www.seoul.co.kr/news/newsView.php?id=20261212500026",
+        "kind": "비극·범죄",
+        "event": "thailand-korean-condo-death",
+        "reason": "태국 파타야에서 한국인 여성 사망 사건과 관련해 같은 방에 있던 한국인 남성이 도주 후 체포된 사건으로, 실제 발생한 일이며 누가 어디서 무엇을 했는지가 명확하다. 충격적이고 궁금증을 자아내어 점심시간에 읽기 적합하다.",
+        "result": "선정"
+      },
+      {
+        "source": "서울신문",
+        "title": "“핵폭탄이 터진 듯” 러시아, 세르비아 군수공장 노렸나[영상]",
+        "url": "https://www.seoul.co.kr/news/newsView.php?id=20261213500059",
+        "kind": "비극·범죄",
+        "event": "serbia-military-factory-explosion",
+        "reason": "실제로 일어난 대규모 폭발 사고로 11명이 사망하고 1770명 이상이 다친 사건이며, 세르비아 군수공장이 공격받았다는 점에서 충격적이고 뉴스 가치가 높다. 누가, 어디서, 무엇을 했는지가 분명히 나오고, 국내가 아닌 세르비아에서 일어난 일이라 적합하다.",
+        "result": "선정"
+      }
+    ],
+    "final_out": [
+      {
+        "source": "Hindustan Times",
+        "title": "‘Do one scary thing every week’: Bose CEO Lila Snyder shares how she overcame career fears and public speaking anxiety",
+        "url": "https://www.hindustantimes.com/trending/do-one-scary-thing-every-week-bose-ceo-lila-snyder-shares-how-she-overcame-career-fears-and-public-speaking-anxiety-101797070435897.html",
         "kind": "사람·도전"
       },
       {
         "source": "Hindustan Times",
-        "title": "US CEO says he met electricians under 30 earning up to $290,000 a year, urges graduates to learn welding",
-        "url": "https://www.hindustantimes.com/trending/us-ceo-says-he-met-electricians-under-30-earning-up-to-290-000-a-year-urges-graduates-to-learn-welding-101797004953260.html",
+        "title": "Indian-origin CEO uses ChatGPT to recall classical Tamil couplet, gets a response from Sam Altman",
+        "url": "https://www.hindustantimes.com/trending/indianorigin-ceo-uses-chatgpt-to-recall-classical-tamil-couplet-gets-a-response-from-sam-altman-101797071647985.html",
         "kind": "사람·도전"
       },
       {
-        "source": "Hindustan Times",
-        "title": "Gukesh gets warm hug from Sindarov's grandmother after losing World Championship title",
-        "url": "https://www.hindustantimes.com/trending/d-gukesh-gets-warm-hug-from-javokhir-sindarov-s-grandmother-after-losing-world-championship-title-101797044679216.html",
-        "kind": "사람·도전"
+        "source": "서울신문",
+        "title": "“산타가 와도 이런 장난감 선물은 금지”…‘특단 대책’ 내린 뉴욕주 [월드픽]",
+        "url": "https://www.seoul.co.kr/news/newsView.php?id=20261213500093",
+        "kind": "법·행정"
       },
       {
-        "source": "Hindustan Times",
-        "title": "Billionaire Harsh Mariwala takes grandchildren on Mumbai Metro, they find it cleaner than London Underground",
-        "url": "https://www.hindustantimes.com/trending/billionaire-harsh-mariwala-takes-grandchildren-on-mumbai-metro-they-find-it-cleaner-than-london-underground-101797062871194.html",
-        "kind": "사람·도전"
+        "source": "Vice",
+        "title": "2 Chainz Teases Long-Awaited Album With One of the Most Legendary Hip-Hop Artists of All Time",
+        "url": "https://www.vice.com/en/article/2-chainz-teases-long-awaited-album-with-one-of-the-most-legendary-hip-hop-artists-of-all-time/",
+        "kind": "연예·운세"
       }
     ]
   },
@@ -391,58 +387,58 @@
   "published": [
     {
       "source": "Hindustan Times",
-      "headline": "미국 11세 소녀, 포켓몬 카드 생각에 빠져 산사자 바로 옆 지나쳐",
-      "url": "https://www.hindustantimes.com/trending/us-girl-11-walks-past-mountain-lion-without-noticing-it-as-she-was-thinking-about-pok-mon-cards-101796999460073.html",
-      "image": "https://www.hindustantimes.com/ht-img/img/2026/12/11/1600x900/logo/bfbbgfcccsvccccxxscccccccccx_1797000767218_JWME_1797000773482_ZAWd_3a24b510-14dc-4acb-ac6b-4daa7897a375_Dcgc.jpg",
+      "headline": "아삼 카지랑가 국립공원에서 희귀한 황금 호랑이 목격",
+      "url": "https://www.hindustantimes.com/trending/a-golden-moment-rare-golden-tiger-spotted-taking-a-dip-at-assams-kaziranga-national-park-watch-101797146701092.html",
+      "image": "https://www.hindustantimes.com/ht-img/img/2026/12/13/1600x900/logo/golden_tiger_1797146891745_YDvw_1797146900303_heAS_3f9035b6-93f7-482d-8cda-a40079b13c78_bGfc.jpg",
       "kind": "동물",
-      "topic": "사건·사고",
-      "event": "us-mountain-lion-pokemon",
-      "reason": "11살 미국 소녀가 포켓몬 카드 생각에 빠져 산사자를 지나쳤다는 실제 사건은 놀랍고 흥미로워 점심시간에 읽기 좋습니다. 누가, 어디서 일어났는지 명확하며, 국내외 직장인들이 친구에게 이야기하기 좋은 소재입니다.",
-      "why": "캘리포니아 어류야생동물국에 따르면 산사자는 일반적으로 사람을 피하며 공격 사례는 드물어 주민들에게 침착하게 대처하고 도망가지 말 것을 권고하고 있습니다."
+      "topic": "동물",
+      "event": "india-golden-tiger-spotting",
+      "reason": "인도 카지랑가 국립공원에서 희귀한 황금 호랑이가 물에 들어가는 모습이 포착된 사건은 매우 신기하고 희귀한 자연 현상으로, 국내 20~30대 직장인들이 점심시간에 가볍게 읽기 좋고 주변에 이야기하기에도 흥미롭다.",
+      "why": "황금 호랑이는 별도의 종이 아니라 희귀한 유전적 변이로 인해 일반 벵골 호랑이와 다른 연한 황금색 털과 연한 적갈색 줄무늬를 가진 개체입니다."
     },
     {
       "source": "Hindustan Times",
-      "headline": "두 명의 뭄바이 거주 인도인, UAE 복권에서 가족 생일 번호로 250만 루피 당첨",
-      "url": "https://www.hindustantimes.com/trending/mumbai-man-wins-25-lakh-in-uae-lottery-after-picking-ticket-number-using-family-members-birthdays-101797068014795.html",
-      "image": "https://www.hindustantimes.com/ht-img/img/2026/12/12/1600x900/logo/Lottery_Ticket_and_Circled_Calendar_1797068856731_dGvU_1797068864873_DkXU_8403029f-8b31-4cca-a0c1-44f5e9a56e66_1eII.png",
+      "headline": "인도계 미국인 유튜버, 600개 풍선으로 픽사 ‘업’ 비행 집 재현해 두바이 왕세자 관심 끌어",
+      "url": "https://www.hindustantimes.com/trending/indianamerican-youtuber-recreates-pixar-s-up-flying-house-with-over-600-balloons-catches-dubai-crown-prince-s-attention-101797082198389.html",
+      "image": "https://www.hindustantimes.com/ht-img/img/2026/12/12/1600x900/logo/dfbfdbfcc_1797083103423_xPys_1797083111336_vLwz_861177ad-4309-4fd3-bfed-f3e9e2a660bc_CVZi.jpg",
       "kind": "사람·도전",
       "topic": "사람",
-      "event": "india-uae-lottery-win",
-      "reason": "인도 출신 남성이 가족 생일을 이용해 UAE 복권에서 큰 상금을 탄 이야기는 실제 사건이며, 행운과 가족애가 어우러져 훈훈하고 신기한 이야기입니다. 누가, 어디서, 무엇을 했는지 분명합니다.",
-      "why": "빅 티켓 복권은 참가자가 개인적인 의미가 있는 숫자를 선택할 수 있어 가족 생일을 활용한 번호 선택이 당첨으로 이어졌습니다."
+      "event": "us-up-balloon-recreation",
+      "reason": "인도계 미국 유튜버가 픽사의 ‘Up’ 비행 집을 600개 이상의 풍선으로 재현해 두바이 왕세자의 관심을 끈 사건은 신기하고 재미있으며, 해외에서 일어난 독특한 창의적 도전 사례로 흥미롭다.",
+      "why": "팀은 24시간 비행으로 세계 기록을 깨려 했으나, 비행 시간이 8시간으로 짧아진 이유는 보도 시점에 공개되지 않았습니다."
     },
     {
-      "source": "Daily Star",
-      "headline": "톰 데일리, 런던 택시를 거대한 코바늘 작품으로 변신시키다",
-      "url": "https://www.dailystar.co.uk/showbiz/tom-daley-turns-heads-giant-37968168",
-      "image": "https://i2-prod.dailystar.co.uk/article37968541.ece/ALTERNATES/s1200d/0_Hobbycraft-X-Made-With-Love-by-Tom-Daley-5.jpg",
-      "kind": "사람·도전",
+      "source": "Vice",
+      "headline": "‘크리스마스 이야기’ 아빠 역, 원래는 잭 니콜슨이 낙점 후보였다",
+      "url": "https://www.vice.com/en/article/why-jack-nicholson-lost-out-on-an-iconic-role-in-a-christmas-story/",
+      "image": "https://www.vice.com/wp-content/uploads/sites/2/2026/12/Why-Jack-Nicholson-Lost-Out-on-an-Iconic-Role-in-‘A-Christmas-Story.jpg?w=1280",
+      "kind": "연예·운세",
       "topic": "사람",
-      "event": "uk-tom-daley-crochet-taxi",
-      "reason": "영국의 톰 데일리가 거대한 코바늘 택시를 만들어 유명 인사를 태운 독특한 이벤트는 재미있고 신기한 실제 사건으로, 누가 어디서 무엇을 했는지 명확합니다.",
-      "why": "이번 프로젝트는 영국 내 6,000명 대상 조사에서 60%가 화면 보는 시간을 줄이고 싶어 한다는 결과에 착안해 기획되었습니다."
+      "event": "us-jack-nicholson-christmas-story",
+      "reason": "잭 니콜슨이 크리스마스 스토리의 상징적인 역할을 놓친 이유에 대한 이야기는 영화 팬들에게 흥미롭고 놀라운 사실로, 가볍게 읽기 좋다.",
+      "why": "잭 니콜슨은 높은 출연료 요구로 인해 예산이 적은 이 영화에 적합하지 않았고, 감독과 작가 모두 그가 이 역할에 맞지 않는다고 판단했습니다."
     },
     {
-      "source": "Daily Star",
-      "headline": "영국 왕실 관련 기이한 음모론과 루머들",
-      "url": "https://www.dailystar.co.uk/news/weird-news/royals-branded-vampires-alien-lizards-37968943",
-      "image": "https://i2-prod.dailystar.co.uk/article37968956.ece/ALTERNATES/s1200d/0_16064737.jpg",
-      "kind": "기타",
-      "topic": "사람",
-      "event": "uk-royal-family-conspiracy",
-      "reason": "영국 왕실을 뱀파이어와 외계 도마뱀으로 묘사한 황당한 음모론은 실제로 퍼진 이야기로, 웃기고 신기해 친구에게 말해주기 좋습니다. 누가, 어디서 일어난 일인지 분명합니다.",
-      "why": "이 음모론들은 왕실 인물들의 역사적 배경과 특이한 사건들을 바탕으로 만들어졌으며, 일부는 대중의 관심을 끌기 위해 과장되거나 허구로 발전했습니다."
-    },
-    {
-      "source": "Metro",
-      "headline": "산타 퍼레이드 중 화장실 급한 요정들, 전직 의원 집 앞에서 소변",
-      "url": "https://metro.co.uk/2026/12/11/naughty-elves-caught-weeing-outside-someones-home-sneaking-santa-parade-29845656/",
-      "image": "https://metro.co.uk/wp-content/uploads/2026/12/coverimages56230246-2264_1797001112.jpg?quality=90&strip=all&w=1200&h=630&crop=1",
-      "kind": "동물",
+      "source": "서울신문",
+      "headline": "태국 파타야 콘도서 한국인 여성 시신 발견, 같은 방 한국인 남성 체포",
+      "url": "https://www.seoul.co.kr/news/newsView.php?id=20261212500026",
+      "image": "https://img.seoul.co.kr//img/upload/2026/12/12/SSC_20261212183639_O2.jpg.webp",
+      "kind": "비극·범죄",
       "topic": "사건·사고",
-      "event": "uk-naughty-elves-santa-parade",
-      "reason": "산타 퍼레이드에서 몰래 빠져나와 누군가 집 밖에서 소변을 본 장난꾸러기 요정 이야기는 웃기고 신기한 실제 사건으로, 누가 어디서 일어났는지 명확합니다.",
-      "why": "요정들은 자선 모금을 위해 산타 복장을 하고 여러 마을을 돌며 활동 중이었고, 긴 이동으로 인해 급히 화장실을 찾다가 사건이 발생했습니다."
+      "event": "thailand-korean-condo-death",
+      "reason": "태국 파타야에서 한국인 여성 사망 사건과 관련해 같은 방에 있던 한국인 남성이 도주 후 체포된 사건으로, 실제 발생한 일이며 누가 어디서 무엇을 했는지가 명확하다. 충격적이고 궁금증을 자아내어 점심시간에 읽기 적합하다.",
+      "why": "여성 시신은 발견 당시 2주 이상 부패한 상태였고, 객실 내에는 혈흔과 몸싸움 흔적이 있어 경찰이 살인 가능성을 배제하지 않고 있습니다."
+    },
+    {
+      "source": "서울신문",
+      "headline": "세르비아 군수공장 대규모 폭발, 11명 사망·1770명 부상",
+      "url": "https://www.seoul.co.kr/news/newsView.php?id=20261213500059",
+      "image": "https://img.seoul.co.kr//img/upload/2026/12/13/SSC_20261213135643_O2.gif",
+      "kind": "비극·범죄",
+      "topic": "사건·사고",
+      "event": "serbia-military-factory-explosion",
+      "reason": "실제로 일어난 대규모 폭발 사고로 11명이 사망하고 1770명 이상이 다친 사건이며, 세르비아 군수공장이 공격받았다는 점에서 충격적이고 뉴스 가치가 높다. 누가, 어디서, 무엇을 했는지가 분명히 나오고, 국내가 아닌 세르비아에서 일어난 일이라 적합하다.",
+      "why": "이번 폭발은 군수공장 내 폭발물 저장 시설이 한꺼번에 정밀하게 파괴되고, 같은 시각에 다른 군용 차량 및 방산 장비 생산 공장에서도 화재가 발생해 고의 공격 가능성을 조사 중입니다."
     }
   ]
 }

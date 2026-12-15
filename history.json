@@ -1,75 +1,5 @@
 [
  {
-  "date": "2026-11-30",
-  "source": "Daily Star",
-  "title": "Man spots iconic Pokemon card still in case from 15 years ago is gobsmacked by true price",
-  "url": "https://www.dailystar.co.uk/real-life/man-spots-iconic-pokemon-card-37926155",
-  "event": "pokemon-card-rediscovery"
- },
- {
-  "date": "2026-11-30",
-  "source": "Vice",
-  "title": "Woman Asks Online Gamers to Kill Her Husband’s Character So He’ll Finally Come to Bed",
-  "url": "https://www.vice.com/en/article/woman-asks-online-gamers-to-kill-her-husbands-character-so-hell-finally-come-to-bed/",
-  "event": "chinese-wife-gaming"
- },
- {
-  "date": "2026-11-30",
-  "source": "Hindustan Times",
-  "title": "UK dog receives prestigious bravery medal for saving unconscious owner in freezing weather: ‘She really is my guardian angel’",
-  "url": "https://www.hindustantimes.com/trending/uk-dog-receives-prestigious-bravery-medal-for-saving-unconscious-owner-in-freezing-weather-she-really-is-my-guardian-angel-101795923287235.html",
-  "event": "dog-bravery-medal"
- },
- {
-  "date": "2026-11-30",
-  "source": "Hindustan Times",
-  "title": "Australian man keeps rock for years hoping it's gold, later discovers it's a rare 4.6-billion-year-old meteorite",
-  "url": "https://www.hindustantimes.com/trending/australian-man-keeps-rock-for-years-hoping-its-gold-later-discovers-its-a-rare-4-6-billion-year-old-meteorite-101795957221768.html",
-  "event": "meteorite-discovery"
- },
- {
-  "date": "2026-11-30",
-  "source": "Daily Star",
-  "title": "'Puppygirl', 21, identifies as a Pomeranian, barks and does tricks for food",
-  "url": "https://www.dailystar.co.uk/news/weird-news/puppygirl-21-identifies-pomeranian-barks-37922182",
-  "event": "puppygirl-pomeranian"
- },
- {
-  "date": "2026-12-01",
-  "source": "Daily Star",
-  "title": "Man flew to Europe for day, visited seven Christmas markets and spent under £120",
-  "url": "https://www.dailystar.co.uk/news/latest-news/man-flew-europe-day-visited-37931281",
-  "event": "europe-christmas-markets-day-trip"
- },
- {
-  "date": "2026-12-01",
-  "source": "Good News Network",
-  "title": "London Cabbies Volunteer to Take Sick Children on Tour of the City’s Christmas Lights",
-  "url": "https://www.goodnewsnetwork.org/london-cabbies-volunteer-to-take-sick-children-on-tour-of-the-citys-christmas-lights/",
-  "event": "london-cabbies-christmas-lights"
- },
- {
-  "date": "2026-12-01",
-  "source": "Hindustan Times",
-  "title": "US man searching for lost ring with metal detector finds potentially live explosive device instead",
-  "url": "https://www.hindustantimes.com/trending/us/us-man-searching-for-lost-ring-with-metal-detector-finds-potentially-live-explosive-device-instead-101796106516258.html",
-  "event": "us-metal-detector-explosive"
- },
- {
-  "date": "2026-12-01",
-  "source": "Hindustan Times",
-  "title": "Hippo kills Russian tourist at South African lodge",
-  "url": "https://www.hindustantimes.com/trending/hippo-kills-russian-tourist-at-south-african-lodge-101796104316360.html",
-  "event": "south-africa-hippo-attack"
- },
- {
-  "date": "2026-12-01",
-  "source": "Daily Star",
-  "title": "Woman died with illness third of people miss after doctors ignored her 29 times",
-  "url": "https://www.dailystar.co.uk/news/latest-news/woman-died-illness-third-people-37931265",
-  "event": "woman-illness-doctors-ignored"
- },
- {
   "date": "2026-12-03",
   "source": "서울신문",
   "title": "불 붙은 풍등, 얼굴에 그대로 ‘퍽’…‘인생샷 명소’ 태국 축제서 관광객 봉변 [월드픽]",
@@ -460,5 +390,40 @@
   "title": "'I skipped the kids' school nativity play this year and went to Paris instead'",
   "url": "https://www.dailystar.co.uk/news/latest-news/i-skipped-kids-school-nativity-37974583",
   "event": "uk-mum-paris-christmas"
+ },
+ {
+  "date": "2026-12-16",
+  "source": "Hindustan Times",
+  "title": "Italian town of Corleone to fine tourists €500 for taking selfies at graves of mafia bosses",
+  "url": "https://www.hindustantimes.com/trending/italian-town-of-corleone-to-fine-tourists-500-for-taking-selfies-at-graves-of-mafia-bosses-101797297093979.html",
+  "event": "italy-corleone-mafia-selfie-fine"
+ },
+ {
+  "date": "2026-12-16",
+  "source": "Metro",
+  "title": "Mystery of a bracelet-wearing goat that was given a lavish burial ‘fit for a king’",
+  "url": "https://metro.co.uk/2026/12/15/mystery-a-bracelet-wearing-goat-given-a-lavish-burial-fit-a-king-29850169/",
+  "event": "bracelet-goat-lavish-burial"
+ },
+ {
+  "date": "2026-12-16",
+  "source": "Daily Star",
+  "title": "Killers guitarist shares update after wife and baby jumped out window to escape burglars",
+  "url": "https://www.dailystar.co.uk/news/latest-news/breaking-killers-guitarist-shares-update-37979542",
+  "event": "rockstar-burglary-escape"
+ },
+ {
+  "date": "2026-12-16",
+  "source": "Hindustan Times",
+  "title": "‘Age is no barrier’: 91-year-old Taiwanese woman deadlifts 50 kg at fitness event",
+  "url": "https://www.hindustantimes.com/trending/age-is-no-barrier-91-year-old-taiwanese-woman-deadlifts-50-kg-at-fitness-event-101797329623188.html",
+  "event": "taiwan-91yo-deadlift"
+ },
+ {
+  "date": "2026-12-16",
+  "source": "Vice",
+  "title": "Dogs With These 3 Annoying Habits Tend to Live Longer, Study Finds",
+  "url": "https://www.vice.com/en/article/dogs-with-these-3-annoying-habits-tend-to-live-longer-study-finds/",
+  "event": "dogs-annoying-habits-longevity"
  }
 ]

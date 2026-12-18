@@ -1,434 +1,303 @@
 {
-  "at": "2026-12-17T10:56:38",
+  "at": "2026-12-18T10:00:56",
   "sent": "sent",
   "log": [
-    "① 수집   24시간 time window · 67건 · 소스 7곳 · 응답 없음 ['Indian Express'] · 0건 ['Metro']",
-    "② 선별   67 → 홍보 제외 67 → 라벨 제외 29 → 예선 2조 14 → 5건 + 예비 1",
-    "   선정 [Hindustan Times] Chennai artist's record-breaking ship in a bottle  — 인도 첸나이의 예술가가 약혼 반지 안에 들어갈 만큼 작은 병 속 배를 만들어 기네스 기록을 세운 이야기로, 매우 신기하고 남에게 자랑하고 싶은 내용이다. 누가, 어디서, 무엇을 했는지가 명확하다.",
-    "   선정 [Good News Network] First Responders Execute Daring Road Tunnel Rescue — 미국 네바다에서 터널 내 15중 추돌 사고에서 구조대가 대담한 구조를 성공시킨 실제 사건으로, 긴박하고 놀라운 이야기라 점심시간에 읽기 좋다. 누가, 어디서, 무엇을 했는지가 분명하다.",
-    "   선정 [Hindustan Times] UK MP Adam Jogee asked to leave House of Commons f — 영국 하원의원이 복장 문제로 퇴장당한 사건으로, 웃기고 신기한 에피소드이며 누가, 어디서, 무엇을 했는지가 명확하다.",
-    "   선정 [서울신문] 골목에 버려진 트럭, 열어 봤다가 ‘깜짝’…시신 15구 줄줄이, 무슨 일 [월드픽] — 미국 LA에서 도난 트럭 안에서 시신 15구가 발견된 충격적인 실제 사건으로, 처음 들으면 놀라움을 자아내며 누가, 어디서, 무엇을 했는지가 분명하다.",
-    "   선정 [서울신문] “막히는 길 피한다고 역주행?”…20대 몰던 포르쉐, 결국 트럭과 ‘쾅’ [월드픽] — 홍콩에서 20대가 몰던 포르쉐가 역주행하다 트럭과 충돌해 불이 붙은 사고로, 오싹하고 신기한 사건이며 누가, 어디서, 무엇을 했는지가 명확하다.",
-    "   예비 [Daily Star] Woman died on operating table for 45 minutes and w — 실제로 뇌 수술 중 45분간 사망 상태에 있었던 여성이 겪은 근사체험 이야기는 매우 신기하고 놀라워서 점심시간에 읽기에 흥미롭고, 주변에 이야기해주고 싶을 정도로 흥미롭다. 누가 어디서 했는지는 기사에 명확히 나올 것으로 보인다.",
-    "④ 검수   6 → 5건",
+    "① 수집   24시간 time window · 58건 · 소스 7곳 · 응답 없음 ['Indian Express'] · 0건 ['Metro']",
+    "② 선별   58 → 홍보 제외 57 → 라벨 제외 41 → 예선 2조 16 → 5건 · 최근 발행 1",
+    "   선정 [Hindustan Times] From eighth-grade dropout to college graduate at 9 — 99세의 미국 해군 참전용사가 대학을 졸업했다는 이야기는 매우 이례적이고 감동적이며, 직장인들이 점심시간에 읽기 좋은 훈훈한 이야기이다.",
+    "   선정 [Hindustan Times] Mechanic takes lost stuffed otter on airport tour, — 공항 정비사가 잃어버린 장난감을 주워 주인에게 돌려준 따뜻한 이야기로, 실제 인물과 장소가 명확하며 공유하고 싶은 내용이다.",
+    "   선정 [Daily Star] Chimney sweep finds 50-year-old 'heartmelting' let — 50년 된 산타에게 쓴 편지를 굴뚝 청소부가 발견했다는 따뜻하고 신기한 이야기로, 남에게 말해주기 좋다.",
+    "   선정 [서울신문] ‘20억’ 복권 당첨되고 거리에서 돈 뿌린 20대 ‘발칵’…이유 있었다 [월드픽] — 중국 20대 복권 당첨자가 노인들에게 돈을 나눠주는 훈훈한 이야기로, 실제 인물과 장소가 명확하다.",
+    "   선정 [Daily Star] Woman died in motorbike crash, 'met God' and came  — 실제로 오토바이 사고로 거의 죽을 뻔한 경험을 한 여성이 신을 만났다고 주장하며 믿음이 완전히 바뀐 이야기는 처음 들으면 '진짜?' 소리가 나올 만큼 신기하고, 남에게도 이야기해주고 싶은 흥미로운 경험담이다. 누가 어디서 무엇을 했는지도 분명히 나온다.",
+    "④ 검수   5 → 5건",
     "⑤ 발행   5건 · sent"
   ],
   "selection": {
-    "candidates": 67,
+    "candidates": 58,
     "already_sent": [],
-    "promo": [],
+    "promo": [
+      {
+        "source": "Daily Star",
+        "title": "Poundland rescued in late Christmas deal as lifeline given to 10,500 staff across 600 shops",
+        "url": "https://www.dailystar.co.uk/news/latest-news/breaking-poundland-rescued-late-christmas-37986352",
+        "kind": null
+      }
+    ],
     "labels": {
-      "일반 뉴스": 27,
-      "사람·도전": 11,
-      "비극·범죄": 12,
-      "음식·물건": 1,
-      "발견·장소": 2,
-      "연예·운세": 7,
+      "사람·도전": 18,
+      "법·행정": 6,
+      "비극·범죄": 9,
+      "일반 뉴스": 14,
+      "연예·운세": 6,
+      "동물": 2,
       "기타": 1,
-      "법·행정": 5,
-      "동물": 1
+      "발견·장소": 1
     },
     "label_dropped": [
       {
-        "source": "Daily Star",
-        "title": "Liverpool FC fan data hacked as club issue statement on 'personal details downloaded'",
-        "url": "https://www.dailystar.co.uk/sport/football/breaking-liverpool-fc-hacked-club-37984331",
+        "source": "Hindustan Times",
+        "title": "South Korean couple relies on ChatGPT to challenge insurer and secure first court victory",
+        "url": "https://www.hindustantimes.com/trending/south-korean-couple-relies-on-chatgpt-to-challenge-insurer-and-secure-first-court-victory-101797498900495.html",
+        "kind": "법·행정",
+        "result": "버림(국내)"
+      },
+      {
+        "source": "Hindustan Times",
+        "title": "Viral moments from G20 Summit: PM Modi-Meloni selfie, Xi’s flask and a stuck car door",
+        "url": "https://www.hindustantimes.com/trending/viral-moments-from-g20-summit-pm-modi-meloni-selfie-xi-s-flask-and-a-stuck-car-door-101797497618358.html",
         "kind": "일반 뉴스",
         "result": "버림(일반 뉴스)"
       },
       {
         "source": "Hindustan Times",
-        "title": "Anand Mahindra remembers AM Naik as a ‘legendary warrior’, calls his death a shock",
-        "url": "https://www.hindustantimes.com/trending/anand-mahindra-remembers-am-naik-as-a-legendary-warrior-calls-his-death-a-shock-101797470424592.html",
-        "kind": "일반 뉴스",
-        "result": "버림(일반 뉴스)"
-      },
-      {
-        "source": "Hindustan Times",
-        "title": "Meta AI chief recreates iconic Kabhi Khushi Kabhie Gham scene to launch Muse in India",
-        "url": "https://www.hindustantimes.com/trending/meta-ai-chief-recreates-iconic-kabhi-khushi-kabhie-gham-scene-to-launch-muse-in-india-101797436955330.html",
-        "kind": "일반 뉴스",
-        "result": "버림(일반 뉴스)"
-      },
-      {
-        "source": "Hindustan Times",
-        "title": "‘Some future recruits’: Anand Mahindra reacts to India’s win at World Robot Olympiad",
-        "url": "https://www.hindustantimes.com/trending/some-future-recruits-anand-mahindra-reacts-to-india-s-win-at-world-robot-olympiad-101797434926467.html",
-        "kind": "일반 뉴스",
-        "result": "버림(일반 뉴스)"
-      },
-      {
-        "source": "Hindustan Times",
-        "title": "‘Get some sleep over Christmas’: Anthropic co-founder predicts dramatic AI progress in 2027, Elon Musk agrees",
-        "url": "https://www.hindustantimes.com/trending/get-some-sleep-over-christmas-anthropic-co-founder-predicts-dramatic-ai-progress-in-2027-elon-musk-agrees-101797432500513.html",
-        "kind": "일반 뉴스",
-        "result": "버림(일반 뉴스)"
-      },
-      {
-        "source": "Hindustan Times",
-        "title": "‘John, you love Apple’: Apple CEO John Ternus reveals he consulted wife before accepting top job",
-        "url": "https://www.hindustantimes.com/trending/john-you-love-apple-apple-ceo-john-ternus-reveals-he-consulted-wife-before-accepting-top-job-101797428631982.html",
-        "kind": "일반 뉴스",
-        "result": "버림(일반 뉴스)"
-      },
-      {
-        "source": "Hindustan Times",
-        "title": "‘Been doing this since I was 19’: Anil Agarwal shares his take on Gen Z’s manifestation trend",
-        "url": "https://www.hindustantimes.com/trending/been-doing-this-since-i-was-19-anil-agarwal-shares-his-take-on-gen-z-s-manifestation-trend-101797425512187.html",
-        "kind": "일반 뉴스",
-        "result": "버림(일반 뉴스)"
-      },
-      {
-        "source": "Hindustan Times",
-        "title": "After 12,000-member cabin crew village plan, Emirates eyes another employee residential community in Dubai",
-        "url": "https://www.hindustantimes.com/trending/after-12-000-member-cabin-crew-village-plan-emirates-eyes-another-employee-residential-community-in-dubai-101797414310242.html",
-        "kind": "일반 뉴스",
-        "result": "버림(일반 뉴스)"
-      },
-      {
-        "source": "Hindustan Times",
-        "title": "The customer backlash that led Chipotle to drop non-stick grills at 2,000 US outlets",
-        "url": "https://www.hindustantimes.com/trending/us/the-customer-backlash-that-led-chipotle-to-drop-non-stick-grills-at-2-000-us-outlets-101797414459067.html",
-        "kind": "일반 뉴스",
-        "result": "버림(일반 뉴스)"
-      },
-      {
-        "source": "Hindustan Times",
-        "title": "South Korean President denies claims about wife wearing  ₹68 lakh bracelet during US visit",
-        "url": "https://www.hindustantimes.com/trending/south-korean-president-lee-jae-myung-denies-claims-about-wife-kim-hea-kyung-wearing-68-lakh-bracelet-during-us-visit-101797409591078.html",
-        "kind": "일반 뉴스",
-        "result": "버림(일반 뉴스)"
-      },
-      {
-        "source": "Hindustan Times",
-        "title": "Indians searched for a job, Bitcoin and girlfriend on Swiggy Instamart in 2026",
-        "url": "https://www.hindustantimes.com/trending/indians-searched-for-a-job-bitcoin-and-girlfriend-on-swiggy-instamart-in-2026-101797409354469.html",
-        "kind": "일반 뉴스",
-        "result": "버림(일반 뉴스)"
-      },
-      {
-        "source": "Hindustan Times",
-        "title": "South Korean President shares handwritten note in Korean gifted by Italian PM’s daughter",
-        "url": "https://www.hindustantimes.com/trending/south-korean-president-lee-jae-myung-shares-handwritten-note-in-korean-gifted-by-italian-pm-giorgia-melonis-daughter-101797404552681.html",
-        "kind": "일반 뉴스",
-        "result": "버림(일반 뉴스)"
-      },
-      {
-        "source": "Hindustan Times",
-        "title": "Meta brings Muse AI agent to India: From booking travel to sending emails, what it can do",
-        "url": "https://www.hindustantimes.com/trending/meta-brings-muse-ai-agent-to-india-from-booking-travel-to-sending-emails-what-it-can-do-101797402452963.html",
-        "kind": "일반 뉴스",
-        "result": "버림(일반 뉴스)"
-      },
-      {
-        "source": "Hindustan Times",
-        "title": "Air India flies India’s first Airbus A350-1000 above Taj Mahal. Timelapse video captures journey",
-        "url": "https://www.hindustantimes.com/trending/air-india-flies-india-s-first-airbus-a350-1000-above-taj-mahal-timelapse-video-captures-journey-101797399546459.html",
+        "title": "Bengaluru, Delhi, Hyderabad get Game of Thrones-style intros, GPT-6.3 Astra sparks X trend",
+        "url": "https://www.hindustantimes.com/trending/bengaluru-delhi-hyderabad-get-game-of-thrones-style-intros-gpt-6-3-astra-sparks-x-trend-101797492732039.html",
         "kind": "일반 뉴스",
         "result": "버림(일반 뉴스)"
       },
       {
         "source": "Vice",
-        "title": "World of Warcraft: Forever Reveals Hardcore Mode Release Date",
-        "url": "https://www.vice.com/en/article/world-of-warcraft-forever-reveals-hardcore-mode-release-date/",
-        "kind": "일반 뉴스",
-        "result": "버림(일반 뉴스)"
-      },
-      {
-        "source": "Good News Network",
-        "title": "Food Banks Nationwide See Millions of Dollars After Mackenzie Scott’s Record $1 Billion Donation",
-        "url": "https://www.goodnewsnetwork.org/mackenzie-scott-feeding-america-food-banks/",
-        "kind": "일반 뉴스",
-        "result": "버림(일반 뉴스)"
-      },
-      {
-        "source": "Good News Network",
-        "title": "Food Allergy Rates Have Fallen by One-Third 10 Years After New Infant Guidelines",
-        "url": "https://www.goodnewsnetwork.org/food-allergy-rates-have-fallen-by-one-third-10-years-after-new-infant-guidelines/",
-        "kind": "일반 뉴스",
-        "result": "버림(일반 뉴스)"
-      },
-      {
-        "source": "Good News Network",
-        "title": "Australian Outback Ranch to Become Vast Wildlife Sanctuary After UK-Based Family’s Donation",
-        "url": "https://www.goodnewsnetwork.org/australian-outback-land-to-become-vast-wildlife-sanctuary-after-uk-based-familys-donation/",
-        "kind": "일반 뉴스",
-        "result": "버림(일반 뉴스)"
-      },
-      {
-        "source": "서울신문",
-        "title": "고요함에 반해… NYT 선정 ‘최고 여행지’ 제주",
-        "url": "https://www.seoul.co.kr/news/newsView.php?id=20261217023008",
-        "kind": "발견·장소",
+        "title": "One of Bruno Mars’ Biggest Songs Was Actually Inspired by a Korean Drinking Game",
+        "url": "https://www.vice.com/en/article/one-of-bruno-mars-biggest-songs-was-actually-inspired-by-a-korean-drinking-game/",
+        "kind": "연예·운세",
         "result": "버림(국내)"
       },
       {
-        "source": "서울신문",
-        "title": "러시아·우크라 포로 1702명씩 맞교환",
-        "url": "https://www.seoul.co.kr/news/newsView.php?id=20261217014001",
+        "source": "Vice",
+        "title": "Diddy’s Christmas Day Prison Menu Revealed, and It’s Far From Festive",
+        "url": "https://www.vice.com/en/article/diddys-christmas-day-prison-menu-revealed-and-its-far-from-festive/",
+        "kind": "일반 뉴스",
+        "result": "버림(일반 뉴스)"
+      },
+      {
+        "source": "Vice",
+        "title": "Xbox Game Pass is Adding 6 DLCs for the Holidays",
+        "url": "https://www.vice.com/en/article/xbox-game-pass-is-adding-6-dlcs-for-the-holidays/",
         "kind": "일반 뉴스",
         "result": "버림(일반 뉴스)"
       },
       {
         "source": "서울신문",
-        "title": "FT “러트닉, 지난해 한미회담 전 이재명에게 삼성 지분 15% 요구”",
-        "url": "https://www.seoul.co.kr/news/newsView.php?id=20261216500331",
+        "title": "북미대화 의식했나…미국, 북한인권결의안 22년만에 첫 기권",
+        "url": "https://www.seoul.co.kr/news/newsView.php?id=20261217500297",
         "kind": "일반 뉴스",
         "result": "버림(일반 뉴스)"
       },
       {
         "source": "서울신문",
-        "title": "러·우 사상최대 포로 맞교환에도 총성 여전… 젤렌스키 “사퇴 가능”",
-        "url": "https://www.seoul.co.kr/news/newsView.php?id=20261216500259",
+        "title": "부산대학교, 채용 계약학과 개설… 수능 필수영역 간소화",
+        "url": "https://www.seoul.co.kr/news/newsView.php?id=20261218043003",
         "kind": "일반 뉴스",
         "result": "버림(일반 뉴스)"
       },
       {
         "source": "서울신문",
-        "title": "“찬물 틀었는데 40도 온수가 콸콸”…돌연 찜통된 아파트, 무슨 일 [월드픽]",
-        "url": "https://www.seoul.co.kr/news/newsView.php?id=20261216500135",
+        "title": "국립창원대학교, 창원산단 연계 교육 강점… 등록금 부담 낮춰",
+        "url": "https://www.seoul.co.kr/news/newsView.php?id=20261218043002",
         "kind": "일반 뉴스",
         "result": "버림(일반 뉴스)"
       },
       {
         "source": "서울신문",
-        "title": "오토바이 금지, 집회도 안 돼… 배달라이더만 찍어 장벽 높였다",
-        "url": "https://www.seoul.co.kr/news/newsView.php?id=20261217008004",
-        "kind": "법·행정",
-        "result": "버림(국내)"
-      },
-      {
-        "source": "서울신문",
-        "title": "‘AI 기사님’ 운전석 비우고 상암동 달렸다… “신호 없는 교차로·돌발상황도 완벽”",
-        "url": "https://www.seoul.co.kr/news/newsView.php?id=20261217006004",
+        "title": "아주대학교, 첨단학과 개편… 의학과·국방IT는 면접 적용",
+        "url": "https://www.seoul.co.kr/news/newsView.php?id=20261218043001",
         "kind": "일반 뉴스",
         "result": "버림(일반 뉴스)"
       },
       {
         "source": "서울신문",
-        "title": "반도체·AI 수요에 석탄발전 폐쇄 늦춘다… 비상용은 최대 9기",
-        "url": "https://www.seoul.co.kr/news/newsView.php?id=20261217006003",
+        "title": "경기대학교, 자유전공학부 첫선… 교차지원 전면 허용",
+        "url": "https://www.seoul.co.kr/news/newsView.php?id=20261218042004",
         "kind": "일반 뉴스",
         "result": "버림(일반 뉴스)"
       },
       {
         "source": "서울신문",
-        "title": "현직 법원장 첫 사의…“법관직 수행 어려워”",
-        "url": "https://www.seoul.co.kr/news/newsView.php?id=20261217001004",
-        "kind": "법·행정",
-        "result": "버림(국내)"
-      },
-      {
-        "source": "서울신문",
-        "title": "학교 달라도 통학버스 같이, 재혼집 등본엔 ‘세대원’만… 혁신 빛났다",
-        "url": "https://www.seoul.co.kr/news/newsView.php?id=20261216500354",
-        "kind": "법·행정",
-        "result": "버림(국내)"
-      },
-      {
-        "source": "서울신문",
-        "title": "중학교서 남학생이 여학생들 신체 몰래 찍어 합성사진 유포…입건",
-        "url": "https://www.seoul.co.kr/news/newsView.php?id=20261216500353",
-        "kind": "비극·범죄",
-        "result": "버림(국내)"
-      },
-      {
-        "source": "서울신문",
-        "title": "같은 학교 여학생 불법촬영·합성물 유포 중학생 입건",
-        "url": "https://www.seoul.co.kr/news/newsView.php?id=20261216500352",
-        "kind": "비극·범죄",
-        "result": "버림(국내)"
-      },
-      {
-        "source": "서울신문",
-        "title": "전남 목포서 10대 여학생 실종… 해경, 해안가 일대 수색",
-        "url": "https://www.seoul.co.kr/news/newsView.php?id=20261216500349",
-        "kind": "비극·범죄",
-        "result": "버림(국내)"
-      },
-      {
-        "source": "서울신문",
-        "title": "여성단체 회원에 “젊고 싱싱해” 발칵…“불쾌하다” 전남광주 광산구의원 논란",
-        "url": "https://www.seoul.co.kr/news/newsView.php?id=20261216500344",
-        "kind": "비극·범죄",
-        "result": "버림(국내)"
-      },
-      {
-        "source": "서울신문",
-        "title": "바다의 골칫거리 불가사리 ‘친환경 제설제’로 변신",
-        "url": "https://www.seoul.co.kr/news/newsView.php?id=20261216500342",
-        "kind": "동물",
-        "result": "버림(국내)"
-      },
-      {
-        "source": "서울신문",
-        "title": "전처 불륜으로 이혼 후 재혼했는데 새 아내도 ‘불륜’ 충격…심지어 [사연잇슈]",
-        "url": "https://www.seoul.co.kr/news/newsView.php?id=20261216500338",
-        "kind": "사람·도전",
-        "result": "버림(국내)"
-      },
-      {
-        "source": "서울신문",
-        "title": "“한국서 10년 넘게 살았는데 지원 몰랐다”…다문화 등 가족 예산 1600억 넘어도 사각지대",
-        "url": "https://www.seoul.co.kr/news/newsView.php?id=20261216500329",
-        "kind": "법·행정",
-        "result": "버림(국내)"
-      },
-      {
-        "source": "서울신문",
-        "title": "상품설명서 새 단장… 주요 정보 한눈에 확인 [재테크가 힘이다]",
-        "url": "https://www.seoul.co.kr/news/newsView.php?id=20261217022005",
+        "title": "홍익대학교, 캠퍼스간 복수지원 가능… 미술 실기 없이 선발",
+        "url": "https://www.seoul.co.kr/news/newsView.php?id=20261218042003",
         "kind": "일반 뉴스",
         "result": "버림(일반 뉴스)"
       },
       {
         "source": "서울신문",
-        "title": "‘모니모페이’로 결제하면 15%까지 깎아준다 [재테크가 힘이다]",
-        "url": "https://www.seoul.co.kr/news/newsView.php?id=20261217022004",
+        "title": "경상국립대학교, 등록금 전액 지원… 우주항공·AI대학 출범",
+        "url": "https://www.seoul.co.kr/news/newsView.php?id=20261218042002",
         "kind": "일반 뉴스",
         "result": "버림(일반 뉴스)"
       },
       {
         "source": "서울신문",
-        "title": "RA 일임서비스로 ‘투자하는 연금’ 시대 연다 [재테크가 힘이다]",
-        "url": "https://www.seoul.co.kr/news/newsView.php?id=20261217022003",
+        "title": "국립부경대학교, 일반전형 수능 100% 선발… 예능은 실기 60%",
+        "url": "https://www.seoul.co.kr/news/newsView.php?id=20261218042001",
+        "kind": "일반 뉴스",
+        "result": "버림(일반 뉴스)"
+      },
+      {
+        "source": "서울신문",
+        "title": "한국외국어대학교, 송도캠 새 학부 20명 모집… 최초합은 장학금",
+        "url": "https://www.seoul.co.kr/news/newsView.php?id=20261218041004",
+        "kind": "일반 뉴스",
+        "result": "버림(일반 뉴스)"
+      },
+      {
+        "source": "서울신문",
+        "title": "숭실대학교, 영어 2등급도 ‘만점’… 지능전자공학부 신설",
+        "url": "https://www.seoul.co.kr/news/newsView.php?id=20261218041003",
         "kind": "일반 뉴스",
         "result": "버림(일반 뉴스)"
       }
     ],
     "heats": [
       {
-        "size": 15,
+        "size": 21,
         "picks": [
           {
-            "source": "Good News Network",
-            "title": "First Responders Execute Daring Road Tunnel Rescue Moments Before Massive Fireball",
-            "url": "https://www.goodnewsnetwork.org/first-responders-execute-daring-road-tunnel-rescue-moments-before-massive-fireball/",
-            "kind": "비극·범죄",
-            "event": "nevada-tunnel-rescue-2024",
-            "reason": "네바다 터널에서 15중 추돌 사고로 갇힌 운전자들을 구조한 긴박하고 성공적인 구조 사건으로, 실제로 일어난 일이며 긴박하고 흥미로워 점심시간에 읽기 좋다. 누가, 어디서, 무엇을 했는지가 명확하다.",
-            "result": "통과"
-          },
-          {
-            "source": "Daily Star",
-            "title": "Woman died on operating table for 45 minutes and what she saw left doctors baffled",
-            "url": "https://www.dailystar.co.uk/news/weird-news/woman-died-operating-table-45-37975289",
-            "kind": "사람·도전",
-            "event": "near-death-experience-surgery-2024",
-            "reason": "수술 중 45분간 사망 상태였던 여성이 경험한 초자연적 현상에 관한 이야기로, 처음 들으면 놀랍고 신기하며 남에게 이야기하고 싶어지는 내용이다. 누가 어디서 무엇을 했는지가 분명하다.",
-            "result": "통과"
-          },
-          {
-            "source": "서울신문",
-            "title": "골목에 버려진 트럭, 열어 봤다가 ‘깜짝’…시신 15구 줄줄이, 무슨 일 [월드픽]",
-            "url": "https://www.seoul.co.kr/news/newsView.php?id=20261216500108",
-            "kind": "비극·범죄",
-            "event": "la-truck-corpse-discovery-2024",
-            "reason": "미국 LA에서 도난 트럭 안에서 시신 15구가 발견된 충격적인 사건으로, 실제 발생한 일이며 누가 어디서 무엇을 했는지가 명확하다. 오싹하고 신기한 이야기로 직장인들이 점심시간에 흥미롭게 읽을 수 있다.",
-            "result": "통과"
-          },
-          {
             "source": "Hindustan Times",
-            "title": "Khan Sir shares video from hospital bed, says he’s out of danger after car accident",
-            "url": "https://www.hindustantimes.com/trending/khan-sir-shares-video-from-hospital-bed-says-he-s-out-of-danger-after-car-accident-101797418679533.html",
+            "title": "Drunk Florida man tries to steal truck, tells police he thought he was playing GTA 6",
+            "url": "https://www.hindustantimes.com/trending/drunk-florida-man-tries-to-steal-truck-tells-police-he-thought-he-was-playing-gta-6-101797482154054.html",
             "kind": "비극·범죄",
-            "event": "khan-sir-car-accident-2024",
-            "reason": "인도 교육자 Khan Sir가 교통사고 후 병상에서 회복 중임을 알린 이야기로, 실제 사건이며 누가 어디서 무엇을 했는지가 분명하다. 친근하고 훈훈한 느낌을 준다.",
-            "result": "통과"
-          },
-          {
-            "source": "서울신문",
-            "title": "“막히는 길 피한다고 역주행?”…20대 몰던 포르쉐, 결국 트럭과 ‘쾅’ [월드픽]",
-            "url": "https://www.seoul.co.kr/news/newsView.php?id=20261216500268",
-            "kind": "비극·범죄",
-            "event": "hongkong-porsche-crash-2024",
-            "reason": "홍콩에서 20대가 몰던 포르쉐가 역주행하다 트럭과 충돌해 불이 붙은 사고로, 실제 사건이며 누가 어디서 무엇을 했는지가 명확하다. 충격적이고 놀라운 이야기로 점심시간에 읽기 적합하다.",
+            "event": "florida-drunk-truck-theft",
+            "reason": "술에 취해 실제로 트럭을 훔치려다 경찰에 잡힌 플로리다 남성의 황당한 사건은 듣자마자 '진짜?'라는 반응이 나오며, 웃기고 신기해서 점심시간에 가볍게 읽기 좋다. 누가, 어디서, 무엇을 했는지 명확하다.",
             "result": "통과"
           },
           {
             "source": "Vice",
-            "title": "Missy Elliott Is Giving Away Free Gas to Help Families Before Christmas",
-            "url": "https://www.vice.com/en/article/missy-elliott-is-giving-away-free-gas-to-help-families-before-christmas/",
+            "title": "Tourists in Sicily Could Now Be Fined for Taking Selfies With Dead Mafia Bosses",
+            "url": "https://www.vice.com/en/article/tourists-in-sicily-could-now-be-fined-for-taking-selfies-with-dead-mafia-bosses/",
+            "kind": "법·행정",
+            "event": "sicily-mafia-selfie-fine",
+            "reason": "시칠리아에서 죽은 마피아 보스와 셀카를 찍는 관광객에게 벌금을 부과한다는 독특한 법안 소식은 신기하고 웃긴 이야기로, 누가 어디서 무엇을 했는지 분명하다.",
+            "result": "통과"
+          },
+          {
+            "source": "Daily Star",
+            "title": "Chimney sweep finds 50-year-old 'heartmelting' letter to Santa",
+            "url": "https://www.dailystar.co.uk/news/latest-news/chimney-sweep-finds-50-year-37986281",
             "kind": "사람·도전",
-            "event": "missy-elliott-free-gas-2024",
-            "reason": "미국 가수 미시 엘리엇이 고향에서 크리스마스 전 무료 주유를 제공하는 훈훈한 선행 이야기로, 실제 사건이며 누가 어디서 무엇을 했는지가 분명하다. 직장인들이 남에게 이야기하고 싶어할 만한 따뜻한 뉴스다.",
+            "event": "chimney-santa-letter",
+            "reason": "굴청소부가 50년 된 산타에게 쓴 감동적인 편지를 발견한 이야기는 훈훈하고 남에게 말해주고 싶은 내용이며, 누가 어디서 무엇을 했는지 명확하다.",
             "result": "통과"
           },
           {
             "source": "Hindustan Times",
-            "title": "UK MP Adam Jogee asked to leave House of Commons for not being ‘appropriately dressed’",
-            "url": "https://www.hindustantimes.com/trending/uk-mp-adam-jogee-asked-to-leave-house-of-commons-for-not-being-appropriately-dressed-101797388055221.html",
-            "kind": "비극·범죄",
-            "event": "uk-mp-dress-code-2024",
-            "reason": "영국 하원의원이 복장 문제로 퇴장 요청을 받은 사건으로, 실제 일어난 일이며 누가 어디서 무엇을 했는지가 명확하다. 다소 웃기고 신기한 이야기로 점심시간 읽기에 적합하다.",
+            "title": "‘I do not recommend watching this after lunch’: NASA astronaut shows camera flipping in microgravity",
+            "url": "https://www.hindustantimes.com/trending/i-do-not-recommend-watching-this-after-lunch-nasa-astronaut-shows-camera-flipping-in-microgravity-101797503886043.html",
+            "kind": "사람·도전",
+            "event": "nasa-astronaut-camera-flip",
+            "reason": "NASA 우주비행사가 미세중력 상태에서 카메라가 180도 회전하는 영상을 공개한 신기한 사건으로, 과학적이면서도 흥미롭고 누가 어디서 무엇을 했는지 분명하다.",
+            "result": "통과"
+          },
+          {
+            "source": "Hindustan Times",
+            "title": "Taiwan hospital’s ‘Christmas tree’ made of 3,000 gallstones goes viral after holiday makeover",
+            "url": "https://www.hindustantimes.com/trending/taiwan-hospital-s-pyramid-made-of-3-000-gallstones-goes-viral-after-holiday-makeover-101797504214551.html",
+            "kind": "사람·도전",
+            "event": "taiwan-gallstone-christmas-tree",
+            "reason": "대만 병원에서 3,000개의 담석으로 만든 크리스마스 트리가 화제가 된 독특하고 신기한 이야기로, 누가 어디서 무엇을 했는지 명확하다.",
+            "result": "통과"
+          },
+          {
+            "source": "Hindustan Times",
+            "title": "Bengaluru woman auto driver trains women to drive for free, says ‘I can teach her a skill for life’",
+            "url": "https://www.hindustantimes.com/trending/bengaluru-woman-auto-driver-trains-other-women-to-drive-for-free-says-if-i-teach-her-a-skill-she-can-feed-herself-for-a-lifetime-101797521344701.html",
+            "kind": "사람·도전",
+            "event": "bengaluru-woman-auto-driver",
+            "reason": "인도 벵갈루루의 여성 오토바이 운전사가 다른 여성들에게 무료로 운전을 가르치는 훈훈한 이야기로, 누가 어디서 무엇을 했는지 분명하다.",
+            "result": "통과"
+          },
+          {
+            "source": "Good News Network",
+            "title": "Congress Clears Way for Pet Shelters to Receive Donations That Would Otherwise Be Thrown Out",
+            "url": "https://www.goodnewsnetwork.org/congress-clears-way-for-pet-shelters-to-receive-donations-that-would-otherwise-be-thrown-out/",
+            "kind": "법·행정",
+            "event": "us-pet-shelter-donation-law",
+            "reason": "미국 의회가 동물 보호소가 버려질 뻔한 기부품을 받을 수 있도록 법적 장애물을 제거한 긍정적이고 훈훈한 뉴스로, 누가 어디서 무엇을 했는지 명확하다.",
+            "result": "통과"
+          },
+          {
+            "source": "Hindustan Times",
+            "title": "Former EY consultant turns science communicator, making research accessible through viral videos",
+            "url": "https://www.hindustantimes.com/trending/former-ey-consultant-turns-science-communicator-making-research-accessible-through-viral-videos-101797507373046.html",
+            "kind": "사람·도전",
+            "event": "ey-consultant-science-communicator",
+            "reason": "전 EY 컨설턴트가 과학 연구를 쉽게 설명하는 바이럴 영상 제작자로 변신한 이야기로, 신기하고 긍정적이며 누가 어디서 무엇을 했는지 분명하다.",
             "result": "통과"
           }
         ]
       },
       {
-        "size": 14,
+        "size": 20,
         "picks": [
           {
             "source": "Hindustan Times",
-            "title": "From daily-wage labourer to PhD scholar in Singapore: Indian man’s inspiring journey",
-            "url": "https://www.hindustantimes.com/trending/from-daily-wage-labourer-to-phd-scholar-in-singapore-indian-man-s-inspiring-journey-101797417353463.html",
+            "title": "Fan invites auto driver to Karan Aujla’s concert in Mumbai, singer reacts to viral video",
+            "url": "https://www.hindustantimes.com/trending/fan-invites-auto-driver-to-karan-aujla-s-concert-in-mumbai-singer-reacts-to-viral-video-101797477426559.html",
             "kind": "사람·도전",
-            "event": "india-education-inspiration-journey",
-            "reason": "인도 출신 노동자가 싱가포르 국립대학 박사과정에 입학한 실제 이야기로, 어려움을 극복한 감동적인 사례라 직장인들이 점심시간에 읽기 좋고 주변에 소개할 만하다.",
+            "event": "india-music-fan-invite",
+            "reason": "인도에서 실제로 일어난 일이며, 팬이 오토릭샤 운전사를 콘서트에 초대하는 영상이 2500만 뷰 이상으로 화제가 되어 '진짜?'라는 반응을 유발하고, 훈훈한 이야기라 직장인들이 점심시간에 가볍게 읽기 좋다.",
             "result": "통과"
           },
           {
-            "source": "서울신문",
-            "title": "막노동하던 女, 폭력 남편에 5000만원 준 뒤 ‘인생 역전’…무슨 사연? [월드픽]",
-            "url": "https://www.seoul.co.kr/news/newsView.php?id=20261217500002",
+            "source": "Daily Star",
+            "title": "Woman died in motorbike crash, 'met God' and came back with chilling message",
+            "url": "https://www.dailystar.co.uk/news/weird-news/woman-died-motorbike-crash-met-37976809",
             "kind": "사람·도전",
-            "event": "china-woman-empowerment-story",
-            "reason": "중국 여성의 폭력 남편과 이혼 후 인터넷 방송으로 자립에 성공한 이야기로, 진짜 일어난 일이며 훈훈하고 흥미로운 내용이라 공유 가치가 높다.",
-            "result": "통과"
-          },
-          {
-            "source": "서울신문",
-            "title": "쓸개에서 ‘콩알 같은 돌’ 와르르…담석 796개 제거한 33세女, 어쩌다 [월드픽]",
-            "url": "https://www.seoul.co.kr/news/newsView.php?id=20261216500143",
-            "kind": "사람·도전",
-            "event": "china-medical-rare-case",
-            "reason": "중국 30대 여성이 쓸개에서 796개의 담석을 제거한 희귀 의료 사례로, 신기하고 놀라운 실제 사건이라 점심시간 읽을거리로 적합하다.",
-            "result": "통과"
-          },
-          {
-            "source": "서울신문",
-            "title": "[포착] “너희 나라로 돌아가!” 인종차별男 괴롭힘에…한국계 군인 ‘돌려차기’ 꽂았다",
-            "url": "https://www.seoul.co.kr/news/newsView.php?id=20261216500219",
-            "kind": "사람·도전",
-            "event": "us-korean-soldier-racial-incident",
-            "reason": "미국에서 한국계 군인이 인종차별 남성을 돌려차기로 응징한 사건으로, 실제 발생한 일이며 오싹하면서도 통쾌한 이야기라 흥미롭다.",
+            "event": "uk-near-death-experience",
+            "reason": "영국에서 오토바이 사고 후 임사체험을 한 여성이 신을 만났다는 이야기는 신기하고 흥미로워서 주변에 이야기하기 좋다.",
             "result": "통과"
           },
           {
             "source": "Hindustan Times",
-            "title": "Singapore train delayed after passenger confronts 2 women over their outfits: ‘Dress decently’",
-            "url": "https://www.hindustantimes.com/trending/singapore-train-delayed-after-passenger-confronts-2-women-over-their-outfits-dress-decently-101797398881033.html",
+            "title": "From eighth-grade dropout to college graduate at 99: WWII US navy veteran fulfils lifelong dream",
+            "url": "https://www.hindustantimes.com/trending/from-eighth-grade-dropout-to-college-graduate-at-99-wwii-us-navy-veteran-fulfils-lifelong-dream-101797485347920.html",
+            "kind": "사람·도전",
+            "event": "us-veteran-graduation",
+            "reason": "미국에서 99세 노년의 해군 참전용사가 대학 졸업을 한 감동적인 실화로, 훈훈하고 영감을 주는 이야기이다.",
+            "result": "통과"
+          },
+          {
+            "source": "Hindustan Times",
+            "title": "Gujarat woman found buried in London had asked brother about home loan in last call: ‘She wanted to support family’",
+            "url": "https://www.hindustantimes.com/trending/gujarat-woman-found-buried-in-london-had-asked-brother-about-home-loan-in-last-call-she-wanted-to-support-family-101797498608156.html",
             "kind": "비극·범죄",
-            "event": "singapore-train-clothing-incident",
-            "reason": "싱가포르에서 노인이 젊은 여성들의 옷차림 문제로 열차 지연을 초래한 사건으로, 웃기고 신기한 실제 일화라 점심시간 가벼운 읽을거리로 적합하다.",
+            "event": "uk-indian-woman-buried",
+            "reason": "영국에서 인도 출신 여성이 묻힌 사건으로, 가족과의 마지막 통화 내용이 기사에 명확히 나와 있어 실제 사건임을 알 수 있다. 다만 다소 무거운 내용이지만 국내외 사건이라 선정함.",
             "result": "통과"
           },
           {
             "source": "Hindustan Times",
-            "title": "Chennai artist's record-breaking ship in a bottle is so tiny it fits inside an engagement ring",
-            "url": "https://www.hindustantimes.com/trending/chennai-artists-record-breaking-ship-in-a-bottle-is-so-tiny-it-fits-inside-an-engagement-ring-101797410634018.html",
+            "title": "Mechanic takes lost stuffed otter on airport tour, pilot flies toy home to 5-year-old owner",
+            "url": "https://www.hindustantimes.com/trending/lost-pink-stuffed-otter-tours-north-dakota-airport-flies-home-to-5-year-old-owner-101797471490458.html",
             "kind": "사람·도전",
-            "event": "india-artist-miniature-ship",
-            "reason": "인도 첸나이 예술가가 약혼반지 안에 들어가는 초소형 병 속 배를 만들어 기록을 세운 이야기로, 신기하고 흥미로운 실제 사례이다.",
+            "event": "us-airport-stuffed-toy",
+            "reason": "미국 공항에서 분실된 인형을 정비사가 데리고 다니고, 조종사가 아이에게 인형을 돌려준 훈훈한 이야기로, 가볍게 읽기 좋고 공유하고 싶은 내용이다.",
             "result": "통과"
           },
           {
-            "source": "Hindustan Times",
-            "title": "98 years young and 25 push-ups strong: UK’s Bill Kober earns a Guinness World Record",
-            "url": "https://www.hindustantimes.com/trending/98-years-young-and-25-push-ups-strong-uk-s-bill-kober-earns-a-guinness-world-record-101797387293414.html",
+            "source": "서울신문",
+            "title": "‘20억’ 복권 당첨되고 거리에서 돈 뿌린 20대 ‘발칵’…이유 있었다 [월드픽]",
+            "url": "https://www.seoul.co.kr/news/newsView.php?id=20261217500218",
             "kind": "사람·도전",
-            "event": "uk-elderly-pushup-record",
-            "reason": "98세 영국인이 25회 푸시업으로 기네스 기록을 세운 감동적이고 훈훈한 실제 이야기로, 직장인들이 점심시간에 읽기 좋은 내용이다.",
+            "event": "china-lottery-money-sharing",
+            "reason": "중국에서 복권 당첨자가 노인들에게 돈을 나눠주는 훈훈한 이야기로, 실제 인물과 사건이 명확하며 흥미롭다.",
+            "result": "통과"
+          },
+          {
+            "source": "서울신문",
+            "title": "‘이 부위’ 털 한 가닥, 웬만한 ‘팔뚝 길이’…기네스 신기록 세운 62세男 [월드픽]",
+            "url": "https://www.seoul.co.kr/news/newsView.php?id=20261217500156",
+            "kind": "사람·도전",
+            "event": "us-guinness-arm-hair",
+            "reason": "미국 60대 남성이 팔털 길이로 기네스 기록을 세운 신기한 사건으로, 웃기고 신기해서 공유하기 좋다.",
+            "result": "통과"
+          },
+          {
+            "source": "Good News Network",
+            "title": "Meet the 105-Year-Old Prom Queen. See How Her Community Came Together to Celebrate her Big Day",
+            "url": "https://www.goodnewsnetwork.org/105-year-old-winter-wonderland-prom-germantown/",
+            "kind": "사람·도전",
+            "event": "us-105-year-old-prom-queen",
+            "reason": "미국에서 105세 노인이 지역사회와 함께 졸업 무도회를 즐긴 훈훈한 이야기로, 긍정적이고 감동적이며 공유 가치가 높다.",
             "result": "통과"
           }
         ]
@@ -437,115 +306,130 @@
     "final": [
       {
         "source": "Hindustan Times",
-        "title": "Chennai artist's record-breaking ship in a bottle is so tiny it fits inside an engagement ring",
-        "url": "https://www.hindustantimes.com/trending/chennai-artists-record-breaking-ship-in-a-bottle-is-so-tiny-it-fits-inside-an-engagement-ring-101797410634018.html",
+        "title": "From eighth-grade dropout to college graduate at 99: WWII US navy veteran fulfils lifelong dream",
+        "url": "https://www.hindustantimes.com/trending/from-eighth-grade-dropout-to-college-graduate-at-99-wwii-us-navy-veteran-fulfils-lifelong-dream-101797485347920.html",
         "kind": "사람·도전",
-        "event": "india-miniature-ship-ring",
-        "reason": "인도 첸나이의 예술가가 약혼 반지 안에 들어갈 만큼 작은 병 속 배를 만들어 기네스 기록을 세운 이야기로, 매우 신기하고 남에게 자랑하고 싶은 내용이다. 누가, 어디서, 무엇을 했는지가 명확하다.",
-        "result": "선정"
-      },
-      {
-        "source": "Good News Network",
-        "title": "First Responders Execute Daring Road Tunnel Rescue Moments Before Massive Fireball",
-        "url": "https://www.goodnewsnetwork.org/first-responders-execute-daring-road-tunnel-rescue-moments-before-massive-fireball/",
-        "kind": "비극·범죄",
-        "event": "nevada-tunnel-rescue",
-        "reason": "미국 네바다에서 터널 내 15중 추돌 사고에서 구조대가 대담한 구조를 성공시킨 실제 사건으로, 긴박하고 놀라운 이야기라 점심시간에 읽기 좋다. 누가, 어디서, 무엇을 했는지가 분명하다.",
+        "event": "us-veteran-graduates-at-99",
+        "reason": "99세의 미국 해군 참전용사가 대학을 졸업했다는 이야기는 매우 이례적이고 감동적이며, 직장인들이 점심시간에 읽기 좋은 훈훈한 이야기이다.",
         "result": "선정"
       },
       {
         "source": "Hindustan Times",
-        "title": "UK MP Adam Jogee asked to leave House of Commons for not being ‘appropriately dressed’",
-        "url": "https://www.hindustantimes.com/trending/uk-mp-adam-jogee-asked-to-leave-house-of-commons-for-not-being-appropriately-dressed-101797388055221.html",
-        "kind": "비극·범죄",
-        "event": "uk-mp-dress-code",
-        "reason": "영국 하원의원이 복장 문제로 퇴장당한 사건으로, 웃기고 신기한 에피소드이며 누가, 어디서, 무엇을 했는지가 명확하다.",
+        "title": "Mechanic takes lost stuffed otter on airport tour, pilot flies toy home to 5-year-old owner",
+        "url": "https://www.hindustantimes.com/trending/lost-pink-stuffed-otter-tours-north-dakota-airport-flies-home-to-5-year-old-owner-101797471490458.html",
+        "kind": "사람·도전",
+        "event": "airport-mechanic-otter-toy",
+        "reason": "공항 정비사가 잃어버린 장난감을 주워 주인에게 돌려준 따뜻한 이야기로, 실제 인물과 장소가 명확하며 공유하고 싶은 내용이다.",
         "result": "선정"
       },
       {
-        "source": "서울신문",
-        "title": "골목에 버려진 트럭, 열어 봤다가 ‘깜짝’…시신 15구 줄줄이, 무슨 일 [월드픽]",
-        "url": "https://www.seoul.co.kr/news/newsView.php?id=20261216500108",
+        "source": "Hindustan Times",
+        "title": "Drunk Florida man tries to steal truck, tells police he thought he was playing GTA 6",
+        "url": "https://www.hindustantimes.com/trending/drunk-florida-man-tries-to-steal-truck-tells-police-he-thought-he-was-playing-gta-6-101797482154054.html",
         "kind": "비극·범죄",
-        "event": "la-truck-bodies",
-        "reason": "미국 LA에서 도난 트럭 안에서 시신 15구가 발견된 충격적인 실제 사건으로, 처음 들으면 놀라움을 자아내며 누가, 어디서, 무엇을 했는지가 분명하다.",
-        "result": "선정"
-      },
-      {
-        "source": "서울신문",
-        "title": "“막히는 길 피한다고 역주행?”…20대 몰던 포르쉐, 결국 트럭과 ‘쾅’ [월드픽]",
-        "url": "https://www.seoul.co.kr/news/newsView.php?id=20261216500268",
-        "kind": "비극·범죄",
-        "event": "hongkong-porsche-crash",
-        "reason": "홍콩에서 20대가 몰던 포르쉐가 역주행하다 트럭과 충돌해 불이 붙은 사고로, 오싹하고 신기한 사건이며 누가, 어디서, 무엇을 했는지가 명확하다.",
-        "result": "선정"
-      },
-      {
-        "source": "서울신문",
-        "title": "막노동하던 女, 폭력 남편에 5000만원 준 뒤 ‘인생 역전’…무슨 사연? [월드픽]",
-        "url": "https://www.seoul.co.kr/news/newsView.php?id=20261217500002",
-        "kind": "사람·도전",
-        "event": "china-woman-divorce-success",
-        "reason": "중국 여성의 폭력 남편에게 거액을 주고 이혼 후 인터넷 방송으로 성공한 훈훈한 이야기로, 누가, 어디서, 무엇을 했는지가 분명하다.",
+        "event": "florida-man-steals-truck-gta",
+        "reason": "술에 취해 게임과 현실을 혼동해 트럭을 훔치려 한 미국 남성의 황당한 사건으로, 웃기고 신기한 이야기이다.",
         "result": "매체 상한"
       },
       {
-        "source": "서울신문",
-        "title": "[포착] “너희 나라로 돌아가!” 인종차별男 괴롭힘에…한국계 군인 ‘돌려차기’ 꽂았다",
-        "url": "https://www.seoul.co.kr/news/newsView.php?id=20261216500219",
+        "source": "Good News Network",
+        "title": "Meet the 105-Year-Old Prom Queen. See How Her Community Came Together to Celebrate her Big Day",
+        "url": "https://www.goodnewsnetwork.org/105-year-old-winter-wonderland-prom-germantown/",
         "kind": "사람·도전",
-        "event": "boston-korean-soldier-kick",
-        "reason": "미국 보스턴에서 한국계 군인이 인종차별 남성에게 돌려차기로 응징한 사건으로, 오싹하면서도 훈훈한 이야기이며 누가, 어디서, 무엇을 했는지가 명확하다.",
-        "result": "매체 상한"
-      },
-      {
-        "source": "서울신문",
-        "title": "쓸개에서 ‘콩알 같은 돌’ 와르르…담석 796개 제거한 33세女, 어쩌다 [월드픽]",
-        "url": "https://www.seoul.co.kr/news/newsView.php?id=20261216500143",
-        "kind": "사람·도전",
-        "event": "china-gallstones-surgery",
-        "reason": "중국 30대 여성이 쓸개에서 796개의 담석을 제거한 의료 사건으로, 신기하고 놀라운 이야기이며 누가, 어디서, 무엇을 했는지가 분명하다.",
-        "result": "매체 상한"
+        "event": "105-year-old-prom-queen",
+        "reason": "105세 노인이 지역사회와 함께 프로모션을 즐긴 훈훈한 이야기로, 감동적이고 공유할 만하다.",
+        "result": "나라 상한"
       },
       {
         "source": "Daily Star",
-        "title": "Woman died on operating table for 45 minutes and what she saw left doctors baffled",
-        "url": "https://www.dailystar.co.uk/news/weird-news/woman-died-operating-table-45-37975289",
+        "title": "Chimney sweep finds 50-year-old 'heartmelting' letter to Santa",
+        "url": "https://www.dailystar.co.uk/news/latest-news/chimney-sweep-finds-50-year-37986281",
         "kind": "사람·도전",
-        "event": "near-death-experience-brain-surgery",
-        "reason": "실제로 뇌 수술 중 45분간 사망 상태에 있었던 여성이 겪은 근사체험 이야기는 매우 신기하고 놀라워서 점심시간에 읽기에 흥미롭고, 주변에 이야기해주고 싶을 정도로 흥미롭다. 누가 어디서 했는지는 기사에 명확히 나올 것으로 보인다.",
-        "result": "예비"
+        "event": "chimney-sweep-finds-letter-to-santa",
+        "reason": "50년 된 산타에게 쓴 편지를 굴뚝 청소부가 발견했다는 따뜻하고 신기한 이야기로, 남에게 말해주기 좋다.",
+        "result": "선정"
+      },
+      {
+        "source": "서울신문",
+        "title": "‘20억’ 복권 당첨되고 거리에서 돈 뿌린 20대 ‘발칵’…이유 있었다 [월드픽]",
+        "url": "https://www.seoul.co.kr/news/newsView.php?id=20261217500218",
+        "kind": "사람·도전",
+        "event": "china-lottery-winner-gives-money",
+        "reason": "중국 20대 복권 당첨자가 노인들에게 돈을 나눠주는 훈훈한 이야기로, 실제 인물과 장소가 명확하다.",
+        "result": "선정"
+      },
+      {
+        "source": "서울신문",
+        "title": "‘이 부위’ 털 한 가닥, 웬만한 ‘팔뚝 길이’…기네스 신기록 세운 62세男 [월드픽]",
+        "url": "https://www.seoul.co.kr/news/newsView.php?id=20261217500156",
+        "kind": "사람·도전",
+        "event": "guinness-record-long-arm-hair",
+        "reason": "미국 60대 남성이 팔털 길이로 기네스 기록을 세운 신기한 이야기로, 흥미롭고 공유할 만하다.",
+        "result": "나라 상한"
+      },
+      {
+        "source": "Hindustan Times",
+        "title": "Taiwan hospital’s ‘Christmas tree’ made of 3,000 gallstones goes viral after holiday makeover",
+        "url": "https://www.hindustantimes.com/trending/taiwan-hospital-s-pyramid-made-of-3-000-gallstones-goes-viral-after-holiday-makeover-101797504214551.html",
+        "kind": "사람·도전",
+        "event": "taiwan-gallstone-christmas-tree",
+        "reason": "대만 병원에 3,000개의 담석으로 만든 크리스마스 트리가 있다는 독특하고 신기한 이야기로, 실제 장소와 사건이 명확하다.",
+        "result": "매체 상한"
+      },
+      {
+        "source": "Vice",
+        "title": "Tourists in Sicily Could Now Be Fined for Taking Selfies With Dead Mafia Bosses",
+        "url": "https://www.vice.com/en/article/tourists-in-sicily-could-now-be-fined-for-taking-selfies-with-dead-mafia-bosses/",
+        "kind": "법·행정",
+        "event": "sicily-mafia-selfie-ban",
+        "reason": "실제로 일어난 일이며, 관광객들이 죽은 마피아 보스와 셀카를 찍다가 벌금을 물게 된다는 독특하고 신기한 사건입니다. 누가(시칠리아 코를레오네 마을 시장), 어디서(시칠리아 코를레오네), 무엇을 했는지가 명확히 나와 있어 독자들이 흥미를 느끼고 주변에 이야기하기 좋습니다.",
+        "result": "최근 발행"
+      },
+      {
+        "source": "Daily Star",
+        "title": "Woman died in motorbike crash, 'met God' and came back with chilling message",
+        "url": "https://www.dailystar.co.uk/news/weird-news/woman-died-motorbike-crash-met-37976809",
+        "kind": "사람·도전",
+        "event": "uk-motorbike-near-death-experience",
+        "reason": "실제로 오토바이 사고로 거의 죽을 뻔한 경험을 한 여성이 신을 만났다고 주장하며 믿음이 완전히 바뀐 이야기는 처음 들으면 '진짜?' 소리가 나올 만큼 신기하고, 남에게도 이야기해주고 싶은 흥미로운 경험담이다. 누가 어디서 무엇을 했는지도 분명히 나온다.",
+        "result": "선정"
       }
     ],
     "final_out": [
       {
         "source": "Hindustan Times",
-        "title": "98 years young and 25 push-ups strong: UK’s Bill Kober earns a Guinness World Record",
-        "url": "https://www.hindustantimes.com/trending/98-years-young-and-25-push-ups-strong-uk-s-bill-kober-earns-a-guinness-world-record-101797387293414.html",
+        "title": "Fan invites auto driver to Karan Aujla’s concert in Mumbai, singer reacts to viral video",
+        "url": "https://www.hindustantimes.com/trending/fan-invites-auto-driver-to-karan-aujla-s-concert-in-mumbai-singer-reacts-to-viral-video-101797477426559.html",
         "kind": "사람·도전"
       },
       {
         "source": "Hindustan Times",
-        "title": "From daily-wage labourer to PhD scholar in Singapore: Indian man’s inspiring journey",
-        "url": "https://www.hindustantimes.com/trending/from-daily-wage-labourer-to-phd-scholar-in-singapore-indian-man-s-inspiring-journey-101797417353463.html",
-        "kind": "사람·도전"
-      },
-      {
-        "source": "Vice",
-        "title": "Missy Elliott Is Giving Away Free Gas to Help Families Before Christmas",
-        "url": "https://www.vice.com/en/article/missy-elliott-is-giving-away-free-gas-to-help-families-before-christmas/",
+        "title": "Bengaluru woman auto driver trains women to drive for free, says ‘I can teach her a skill for life’",
+        "url": "https://www.hindustantimes.com/trending/bengaluru-woman-auto-driver-trains-other-women-to-drive-for-free-says-if-i-teach-her-a-skill-she-can-feed-herself-for-a-lifetime-101797521344701.html",
         "kind": "사람·도전"
       },
       {
         "source": "Hindustan Times",
-        "title": "Khan Sir shares video from hospital bed, says he’s out of danger after car accident",
-        "url": "https://www.hindustantimes.com/trending/khan-sir-shares-video-from-hospital-bed-says-he-s-out-of-danger-after-car-accident-101797418679533.html",
-        "kind": "비극·범죄"
+        "title": "‘I do not recommend watching this after lunch’: NASA astronaut shows camera flipping in microgravity",
+        "url": "https://www.hindustantimes.com/trending/i-do-not-recommend-watching-this-after-lunch-nasa-astronaut-shows-camera-flipping-in-microgravity-101797503886043.html",
+        "kind": "사람·도전"
+      },
+      {
+        "source": "Good News Network",
+        "title": "Congress Clears Way for Pet Shelters to Receive Donations That Would Otherwise Be Thrown Out",
+        "url": "https://www.goodnewsnetwork.org/congress-clears-way-for-pet-shelters-to-receive-donations-that-would-otherwise-be-thrown-out/",
+        "kind": "법·행정"
       },
       {
         "source": "Hindustan Times",
-        "title": "Singapore train delayed after passenger confronts 2 women over their outfits: ‘Dress decently’",
-        "url": "https://www.hindustantimes.com/trending/singapore-train-delayed-after-passenger-confronts-2-women-over-their-outfits-dress-decently-101797398881033.html",
+        "title": "Former EY consultant turns science communicator, making research accessible through viral videos",
+        "url": "https://www.hindustantimes.com/trending/former-ey-consultant-turns-science-communicator-making-research-accessible-through-viral-videos-101797507373046.html",
+        "kind": "사람·도전"
+      },
+      {
+        "source": "Hindustan Times",
+        "title": "Gujarat woman found buried in London had asked brother about home loan in last call: ‘She wanted to support family’",
+        "url": "https://www.hindustantimes.com/trending/gujarat-woman-found-buried-in-london-had-asked-brother-about-home-loan-in-last-call-she-wanted-to-support-family-101797498608156.html",
         "kind": "비극·범죄"
       }
     ]
@@ -554,58 +438,58 @@
   "published": [
     {
       "source": "Hindustan Times",
-      "headline": "첸나이 예술가, 약혼반지 안에 들어가는 세계에서 가장 작은 병 속 배로 기네스 기록 달성",
-      "url": "https://www.hindustantimes.com/trending/chennai-artists-record-breaking-ship-in-a-bottle-is-so-tiny-it-fits-inside-an-engagement-ring-101797410634018.html",
-      "image": "https://www.hindustantimes.com/ht-img/img/2026/12/16/1600x900/logo/svdvdfcccccccxffcccxxccccccc_1797410848405_ED9p_1797410854578_o1m0_b4785beb-bd25-4195-b0da-9df3f6e2d401_BWFF.jpg",
+      "headline": "99세 제대 미 해군 참전용사, 70년 만에 대학 졸업으로 평생 꿈 이뤄",
+      "url": "https://www.hindustantimes.com/trending/from-eighth-grade-dropout-to-college-graduate-at-99-wwii-us-navy-veteran-fulfils-lifelong-dream-101797485347920.html",
+      "image": "https://www.hindustantimes.com/ht-img/img/2026/12/17/1600x900/logo/99_Year_Old_Graduate_UCF_Ed_Cerni_USA_1797485655485_oEfG_1797485655746_QDK2_63d340bb-07b1-4da3-908a-02c12a13efd9_hhxk.jpg",
       "kind": "사람·도전",
       "topic": "사람",
-      "event": "india-miniature-ship-ring",
-      "reason": "인도 첸나이의 예술가가 약혼 반지 안에 들어갈 만큼 작은 병 속 배를 만들어 기네스 기록을 세운 이야기로, 매우 신기하고 남에게 자랑하고 싶은 내용이다. 누가, 어디서, 무엇을 했는지가 명확하다.",
-      "why": "기네스 세계 기록은 기록 인증 전 증거와 측정, 공식 지침을 엄격히 검토하여 정확성을 보장합니다."
-    },
-    {
-      "source": "Good News Network",
-      "headline": "네바다 터널 15중 추돌 사고, 소방대원들의 신속한 구조로 인명 피해 최소화",
-      "url": "https://www.goodnewsnetwork.org/first-responders-execute-daring-road-tunnel-rescue-moments-before-massive-fireball/",
-      "image": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/12/maxresdefault-19.jpg",
-      "kind": "비극·범죄",
-      "topic": "사건·사고",
-      "event": "nevada-tunnel-rescue",
-      "reason": "미국 네바다에서 터널 내 15중 추돌 사고에서 구조대가 대담한 구조를 성공시킨 실제 사건으로, 긴박하고 놀라운 이야기라 점심시간에 읽기 좋다. 누가, 어디서, 무엇을 했는지가 분명하다.",
-      "why": "사고는 프로판과 휘발유를 실은 대형 트럭이 연쇄 추돌을 일으키면서 발생했고, 경찰은 모든 차량을 확인해 운전자들이 이미 대피했음을 확인했습니다."
+      "event": "us-veteran-graduates-at-99",
+      "reason": "99세의 미국 해군 참전용사가 대학을 졸업했다는 이야기는 매우 이례적이고 감동적이며, 직장인들이 점심시간에 읽기 좋은 훈훈한 이야기이다.",
+      "why": "서니는 8학년 때 아버지 사망으로 가족 부양 책임을 지게 되어 학업을 중단했으며, 이후 군 복무와 사업 경력을 쌓는 동안에도 교육에 대한 열망을 잃지 않았습니다."
     },
     {
       "source": "Hindustan Times",
-      "headline": "영국 하원의원, 복장 문제로 퇴장 요구받아…청바지 착용 논란",
-      "url": "https://www.hindustantimes.com/trending/uk-mp-adam-jogee-asked-to-leave-house-of-commons-for-not-being-appropriately-dressed-101797388055221.html",
-      "image": "https://www.hindustantimes.com/ht-img/img/2026/12/16/1600x900/logo/Adam_Jogee_1797388099072_UXNZ_1797388099206_pmyI_39691b26-47f6-4f47-b585-8d9b71c2b60d_Whz8.jpg",
-      "kind": "비극·범죄",
-      "topic": "법·행정",
-      "event": "uk-mp-dress-code",
-      "reason": "영국 하원의원이 복장 문제로 퇴장당한 사건으로, 웃기고 신기한 에피소드이며 누가, 어디서, 무엇을 했는지가 명확하다.",
-      "why": "영국 의회 규정은 일반적으로 공식적인 비즈니스 복장을 요구하지만, 투표 시에는 정장 착용이 필수는 아니며, 부의장이 비공식 복장에 대해 이의를 제기한 사례가 여러 차례 있었습니다."
+      "headline": "공항 정비사가 분실된 인형 수달과 공항 투어, 조종사가 장난감 주인에게 비행기로 전달",
+      "url": "https://www.hindustantimes.com/trending/lost-pink-stuffed-otter-tours-north-dakota-airport-flies-home-to-5-year-old-owner-101797471490458.html",
+      "image": "https://www.hindustantimes.com/ht-img/img/2026/12/17/1600x900/logo/North_Dakota_Airport_Pink_Stuffed_Otter_Reunite_1797471486541_8McL_1797471486741_Gtpb_54a6ee9e-e5bc-423d-87f0-6b455c3e8650_36s0.jpg",
+      "kind": "사람·도전",
+      "topic": "사람",
+      "event": "airport-mechanic-otter-toy",
+      "reason": "공항 정비사가 잃어버린 장난감을 주워 주인에게 돌려준 따뜻한 이야기로, 실제 인물과 장소가 명확하며 공유하고 싶은 내용이다.",
+      "why": "인형의 주인을 찾기 위해 정비사가 페이스북 커뮤니티에 사진을 올렸고, 공항 측과 조종사가 협력해 인형을 안전하게 가족에게 돌려주기 위해 비행을 계획했습니다."
+    },
+    {
+      "source": "Daily Star",
+      "headline": "굴뚝 청소부가 발견한 50년 된 산타에게 쓴 감동 편지",
+      "url": "https://www.dailystar.co.uk/news/latest-news/chimney-sweep-finds-50-year-37986281",
+      "image": "https://i2-prod.dailystar.co.uk/article37986276.ece/ALTERNATES/s1200d/1_Jam_Press_JMP948754.jpg",
+      "kind": "사람·도전",
+      "topic": "사람",
+      "event": "chimney-sweep-finds-letter-to-santa",
+      "reason": "50년 된 산타에게 쓴 편지를 굴뚝 청소부가 발견했다는 따뜻하고 신기한 이야기로, 남에게 말해주기 좋다.",
+      "why": "편지의 작성 시기를 추정하기 위해 1976년 신문과 2009년 폐점한 상점 전단지가 함께 발견되었습니다."
     },
     {
       "source": "서울신문",
-      "headline": "도난 트럭서 시신 15구와 유골 발견, 경찰 수사 진행 중",
-      "url": "https://www.seoul.co.kr/news/newsView.php?id=20261216500108",
-      "image": "https://img.seoul.co.kr//img/upload/2026/12/16/SSC_20261216115906_O2.jpg.webp",
-      "kind": "비극·범죄",
-      "topic": "사건·사고",
-      "event": "la-truck-bodies",
-      "reason": "미국 LA에서 도난 트럭 안에서 시신 15구가 발견된 충격적인 실제 사건으로, 처음 들으면 놀라움을 자아내며 누가, 어디서, 무엇을 했는지가 분명하다.",
-      "why": "경찰은 복잡한 증거와 수사 절차로 인해 정확한 내용을 확인하는 데 시간이 필요하다고 밝혔습니다."
+      "headline": "복권 당첨 20대 남성, 폐지 수집 노인들에게 현금 나눔",
+      "url": "https://www.seoul.co.kr/news/newsView.php?id=20261217500218",
+      "image": "https://img.seoul.co.kr//img/upload/2026/12/17/SSC_20261217150105_O2.png.webp",
+      "kind": "사람·도전",
+      "topic": "사람",
+      "event": "china-lottery-winner-gives-money",
+      "reason": "중국 20대 복권 당첨자가 노인들에게 돈을 나눠주는 훈훈한 이야기로, 실제 인물과 장소가 명확하다.",
+      "why": "중국에서는 복권 당첨자들이 사회에 보답하기 위해 당첨금 일부를 기부하는 경우가 많지만, A씨처럼 거리에서 직접 돈을 나눠주는 방식은 이례적입니다."
     },
     {
-      "source": "서울신문",
-      "headline": "홍콩 다푸 도로서 역주행 포르쉐, 공사 트럭과 정면 충돌해 동승자 사망",
-      "url": "https://www.seoul.co.kr/news/newsView.php?id=20261216500268",
-      "image": "https://img.seoul.co.kr//img/upload/2026/12/16/SSC_20261216165021_O2.jpg.webp",
-      "kind": "비극·범죄",
-      "topic": "사건·사고",
-      "event": "hongkong-porsche-crash",
-      "reason": "홍콩에서 20대가 몰던 포르쉐가 역주행하다 트럭과 충돌해 불이 붙은 사고로, 오싹하고 신기한 사건이며 누가, 어디서, 무엇을 했는지가 명확하다.",
-      "why": "포르쉐 운전자가 도로 공사로 인한 정체를 피하려 반대 차선으로 넘어가 사고가 발생했습니다."
+      "source": "Daily Star",
+      "headline": "오토바이 사고 후 임사체험한 여성, 신을 만나 삶이 완전히 바뀌다",
+      "url": "https://www.dailystar.co.uk/news/weird-news/woman-died-motorbike-crash-met-37976809",
+      "image": "https://i2-prod.dailystar.co.uk/article37976923.ece/ALTERNATES/s1200d/0_Screenshot-2026-12-14-at-144931-2.jpg",
+      "kind": "사람·도전",
+      "topic": "사람",
+      "event": "uk-motorbike-near-death-experience",
+      "reason": "실제로 오토바이 사고로 거의 죽을 뻔한 경험을 한 여성이 신을 만났다고 주장하며 믿음이 완전히 바뀐 이야기는 처음 들으면 '진짜?' 소리가 나올 만큼 신기하고, 남에게도 이야기해주고 싶은 흥미로운 경험담이다. 누가 어디서 무엇을 했는지도 분명히 나온다.",
+      "why": "베벌리는 사고 후 극심한 고통 속에서 신에게 도움을 청했고, 그 순간부터 임사체험이 시작되어 신과의 만남과 깊은 깨달음을 얻었다고 전했습니다."
     }
   ]
 }

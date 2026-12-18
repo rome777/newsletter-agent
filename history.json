@@ -1,40 +1,5 @@
 [
  {
-  "date": "2026-12-03",
-  "source": "서울신문",
-  "title": "불 붙은 풍등, 얼굴에 그대로 ‘퍽’…‘인생샷 명소’ 태국 축제서 관광객 봉변 [월드픽]",
-  "url": "https://www.seoul.co.kr/news/newsView.php?id=20261202500282",
-  "event": "thailand-lantern-festival-accident"
- },
- {
-  "date": "2026-12-03",
-  "source": "Hindustan Times",
-  "title": "'Love the peace': Man takes 30% pay cut, returns to Bhopal after 16 years in Mumbai, Bengaluru",
-  "url": "https://www.hindustantimes.com/trending/love-the-peace-man-takes-30-pay-cut-returns-to-bhopal-after-16-years-in-mumbai-bengaluru-101796196676446.html",
-  "event": "india-man-returns-home-pay-cut"
- },
- {
-  "date": "2026-12-03",
-  "source": "Good News Network",
-  "title": "Hundreds Turn Out to Honor Army Veteran Who Died Without Relatives",
-  "url": "https://www.goodnewsnetwork.org/hundreds-turn-out-to-honor-army-veteran-who-died-without-relatives/",
-  "event": "uk-army-veteran-honored"
- },
- {
-  "date": "2026-12-03",
-  "source": "Daily Star",
-  "title": "Darts legend who lives in arrow-shaped mansion puts his amputated toe up for auction",
-  "url": "https://www.dailystar.co.uk/sport/darts/darts-legend-who-lives-arrow-37936821",
-  "event": "uk-darts-legend-auction-toe"
- },
- {
-  "date": "2026-12-03",
-  "source": "Daily Star",
-  "title": "Xerox issues 'do not use' QR code warning as UK users sent to Chinese adult websites",
-  "url": "https://www.dailystar.co.uk/tech/news/xerox-issues-do-not-use-37936887",
-  "event": "uk-xerox-qr-code-issue"
- },
- {
   "date": "2026-12-04",
   "source": "Good News Network",
   "title": "Internet Raises over $119K for 79-year-old DoorDash Driver after Viral Video",
@@ -460,5 +425,40 @@
   "title": "“막히는 길 피한다고 역주행?”…20대 몰던 포르쉐, 결국 트럭과 ‘쾅’ [월드픽]",
   "url": "https://www.seoul.co.kr/news/newsView.php?id=20261216500268",
   "event": "hongkong-porsche-crash"
+ },
+ {
+  "date": "2026-12-18",
+  "source": "Hindustan Times",
+  "title": "From eighth-grade dropout to college graduate at 99: WWII US navy veteran fulfils lifelong dream",
+  "url": "https://www.hindustantimes.com/trending/from-eighth-grade-dropout-to-college-graduate-at-99-wwii-us-navy-veteran-fulfils-lifelong-dream-101797485347920.html",
+  "event": "us-veteran-graduates-at-99"
+ },
+ {
+  "date": "2026-12-18",
+  "source": "Hindustan Times",
+  "title": "Mechanic takes lost stuffed otter on airport tour, pilot flies toy home to 5-year-old owner",
+  "url": "https://www.hindustantimes.com/trending/lost-pink-stuffed-otter-tours-north-dakota-airport-flies-home-to-5-year-old-owner-101797471490458.html",
+  "event": "airport-mechanic-otter-toy"
+ },
+ {
+  "date": "2026-12-18",
+  "source": "Daily Star",
+  "title": "Chimney sweep finds 50-year-old 'heartmelting' letter to Santa",
+  "url": "https://www.dailystar.co.uk/news/latest-news/chimney-sweep-finds-50-year-37986281",
+  "event": "chimney-sweep-finds-letter-to-santa"
+ },
+ {
+  "date": "2026-12-18",
+  "source": "서울신문",
+  "title": "‘20억’ 복권 당첨되고 거리에서 돈 뿌린 20대 ‘발칵’…이유 있었다 [월드픽]",
+  "url": "https://www.seoul.co.kr/news/newsView.php?id=20261217500218",
+  "event": "china-lottery-winner-gives-money"
+ },
+ {
+  "date": "2026-12-18",
+  "source": "Daily Star",
+  "title": "Woman died in motorbike crash, 'met God' and came back with chilling message",
+  "url": "https://www.dailystar.co.uk/news/weird-news/woman-died-motorbike-crash-met-37976809",
+  "event": "uk-motorbike-near-death-experience"
  }
 ]

@@ -1,40 +1,5 @@
 [
  {
-  "date": "2026-12-04",
-  "source": "Good News Network",
-  "title": "Internet Raises over $119K for 79-year-old DoorDash Driver after Viral Video",
-  "url": "https://www.goodnewsnetwork.org/79-year-old-doordash-driver-115k-fundraiser/",
-  "event": "usa-doordash-driver-viral-support"
- },
- {
-  "date": "2026-12-04",
-  "source": "Hindustan Times",
-  "title": "South Dakota cat gets shipped nearly 965 km after hiding inside owner's Amazon return box",
-  "url": "https://www.hindustantimes.com/trending/south-dakota-cat-gets-shipped-nearly-965-km-after-hiding-inside-owners-amazon-return-box-101796297508396.html",
-  "event": "usa-cat-shipped-in-amazon-box"
- },
- {
-  "date": "2026-12-04",
-  "source": "Hindustan Times",
-  "title": "Switzerland moves 510-tonne historic building 50 metres without demolishing it",
-  "url": "https://www.hindustantimes.com/trending/switzerland-moves-510-tonne-historic-building-50-metres-without-demolishing-it-101796274670330.html",
-  "event": "switzerland-building-move"
- },
- {
-  "date": "2026-12-04",
-  "source": "Daily Star",
-  "title": "Dad says girl, 14, might stop school after project makes thousands in month",
-  "url": "https://www.dailystar.co.uk/news/latest-news/dad-says-girl-14-might-37939926",
-  "event": "uk-teen-entrepreneur-school"
- },
- {
-  "date": "2026-12-04",
-  "source": "Vice",
-  "title": "Metal Band Reveals It Recorded a Song by Slapping Their Own Butts",
-  "url": "https://www.vice.com/en/article/metal-band-reveals-it-recorded-a-song-by-slapping-their-own-butts/",
-  "event": "sweden-metal-band-butt-song"
- },
- {
   "date": "2026-12-05",
   "source": "Daily Star",
   "title": "NASA contractor admits trying to flog stolen £30k lunar rover wheel on Facebook for £1.5k",
@@ -460,5 +425,40 @@
   "title": "Woman died in motorbike crash, 'met God' and came back with chilling message",
   "url": "https://www.dailystar.co.uk/news/weird-news/woman-died-motorbike-crash-met-37976809",
   "event": "uk-motorbike-near-death-experience"
+ },
+ {
+  "date": "2026-12-19",
+  "source": "Good News Network",
+  "title": "She Received 500,000 Christmas Cards as a Dying Wish – Then Lived to Tell the Story 66 Years Later",
+  "url": "https://www.goodnewsnetwork.org/dorothy-ridgeway-500000-christmas-cards-1960/",
+  "event": "dorthy-christmas-cards-66years"
+ },
+ {
+  "date": "2026-12-19",
+  "source": "Hindustan Times",
+  "title": "Deaf cat Donut sets Guinness record with 82.7-decibel meow, becomes world's loudest cat",
+  "url": "https://www.hindustantimes.com/trending/deaf-cat-donut-sets-guinness-record-with-82-7-decibel-meow-becomes-worlds-loudest-cat-101797594876033.html",
+  "event": "deaf-cat-guinness-record"
+ },
+ {
+  "date": "2026-12-19",
+  "source": "Hindustan Times",
+  "title": "In a first for a chimpanzee, 35-year-old Florida sanctuary resident gets a lifesaving pacemaker",
+  "url": "https://www.hindustantimes.com/trending/in-a-first-for-a-chimpanzee-35-year-old-florida-sanctuary-resident-gets-a-lifesaving-pacemaker-101797580338565.html",
+  "event": "chimpanzee-pacemaker-florida"
+ },
+ {
+  "date": "2026-12-19",
+  "source": "서울신문",
+  "title": "덥수룩한 ‘진짜 수염’ 기르던 36세女…20년 만에 ‘면도한 얼굴’ 공개, 왜 [월드픽]",
+  "url": "https://www.seoul.co.kr/news/newsView.php?id=20261218500337",
+  "event": "uk-beard-woman-face-shave"
+ },
+ {
+  "date": "2026-12-19",
+  "source": "서울신문",
+  "title": "“한국서 레이저 시술 받다가 얼굴 퉁퉁”…대만 여배우 공개한 반전 결말 [월드픽]",
+  "url": "https://www.seoul.co.kr/news/newsView.php?id=20261218500334",
+  "event": "taiwan-actress-korea-laser"
  }
 ]

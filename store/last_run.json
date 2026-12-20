@@ -1,250 +1,180 @@
 {
-  "at": "2026-12-19T10:13:36",
+  "at": "2026-12-20T09:02:50",
   "sent": "sent",
   "log": [
-    "① 수집   24시간 time window · 47건 · 소스 7곳 · 응답 없음 ['Indian Express']",
-    "② 선별   47 → 홍보 제외 46 → 라벨 제외 38 → 예선 2조 16 → 5건 + 예비 3",
-    "   선정 [Good News Network] She Received 500,000 Christmas Cards as a Dying Wi — 9살 때 죽을 병에 걸려 크리스마스 카드 50만 장을 받았던 도로시가 66년 후 살아 돌아온 감동적인 이야기로, 실제 사건이며 놀랍고 훈훈해 직장인들이 점심시간에 읽기 좋다.",
-    "   선정 [Hindustan Times] Deaf cat Donut sets Guinness record with 82.7-deci — 청각장애가 있는 고양이가 세계에서 가장 큰 소리를 내는 고양이로 기네스 기록을 세운 신기하고 웃긴 이야기로, 출처가 명확해 공유하기 좋다.",
-    "   선정 [Hindustan Times] In a first for a chimpanzee, 35-year-old Florida s — 35세 침팬지가 미국 플로리다 보호구역에서 생명을 구하는 심박조율기를 이식받은 최초 사례로, 신기하고 훈훈한 동물 관련 뉴스이다.",
-    "   선정 [서울신문] 덥수룩한 ‘진짜 수염’ 기르던 36세女…20년 만에 ‘면도한 얼굴’ 공개, 왜 [월드픽] — 영국 인플루언서 하르남 카우르가 20년간 기른 수염을 면도한 얼굴을 처음 공개했다는 점이 매우 이색적이고 놀랍다. 누가, 어디서, 무엇을 했는지가 명확하며, 진짜? 소리가 나올 만한 이야기다. 직장인들이 점심시간에 가볍게 읽고 주변에 이야기하기 좋은 훈훈한 내용이다.",
-    "   선정 [서울신문] “한국서 레이저 시술 받다가 얼굴 퉁퉁”…대만 여배우 공개한 반전 결말 [월드픽] — 대만 여배우가 한국에서 레이저 시술 후 얼굴이 심하게 부어올랐다는 실제 경험담으로, 반전 결말까지 있어 흥미롭다. 누가, 어디서, 무엇을 했는지가 분명하며, 직장인들이 점심시간에 읽기 좋은 신기한 이야기다.",
-    "   예비 [Good News Network] Critically-Endangered Crocodile Reintroduction Cel — 콜롬비아에서 세계적으로 멸종 위기인 오리노코 악어를 야생에 다시 방사한 기적 같은 사건으로, 자연과 동물에 관심 있는 독자에게 신기하고 훈훈한 이야기다. 누가, 어디서, 무엇을 했는지가 명확하다.",
-    "   예비 [Vice] How Archaeologists Discovered a 1,000-Year-Old Kno — 고고학자들이 1000년 된 가짜 바이킹 검을 발견했다는 흥미로운 고고학 뉴스로, 신기하고 웃음을 자아낼 수 있는 이야기다. 누가, 어디서, 무엇을 했는지가 분명하다.",
-    "   예비 [Vice] Why One of The Greatest Songwriters of All Time Co — 세계적인 작곡가 랜디 뉴먼이 테일러 스위프트를 맥카트니와 스프링스틴에 비유하며 극찬한 일은 국내 20~30대 직장인들이 점심시간에 흥미롭게 읽을 만한 훈훈하고 신기한 이야기입니다. 누가, 언제, 무엇을 했는지가 분명히 나와 있고, 실제로 일어난 일이라 '진짜?'라는 반응을 이끌 수 있습니다.",
-    "④ 검수   8 → 5건",
+    "① 수집   24시간 time window · 32건 · 소스 7곳 · 응답 없음 ['Indian Express'] · 0건 ['Metro']",
+    "② 선별   32 → 홍보 제외 32 → 라벨 제외 30 → 예선 2조 14 → 5건 · 최근 발행 1",
+    "   선정 [Daily Star] Dad scoffs 400 sprouts in 20 minutes as fans send  — 영국에서 한 아버지가 20분 만에 400개의 방울양배추를 먹는 도전으로 화제가 된 이야기로, 웃기고 신기해서 점심시간에 읽기 좋다. 누가, 어디서, 무엇을 했는지 분명하다.",
+    "   선정 [Hindustan Times] US dentist sets Guinness World Record for stand-up — 미국 치과의사가 아프리카 최고봉 킬리만자로에서 스탠드업 코미디 공연으로 기네스 기록을 세운 이야기로, 신기하고 훈훈하며 누가, 어디서, 무엇을 했는지 명확하다.",
+    "   선정 [Vice] Rescue Workers Issue Public Warning After Removing — 태국에서 구조대가 남성의 음경에 낀 금속 고리를 제거한 독특한 사건으로, 처음 들으면 '진짜?' 소리가 나올 만큼 신기하고 누가, 어디서, 무엇을 했는지 명확하다.",
+    "   선정 [Hindustan Times] Spanish man urges Italian PM Giorgia Meloni to fix — 스페인 남성이 이탈리아 총리에게 고대 로마 도로의 포트홀 수리를 요청하는 유머러스한 편지를 보낸 이야기로, 웃기고 신기하며 누가, 어디서, 무엇을 했는지 분명하다.",
+    "   선정 [Vice] NASA Scientists Looked at Earth From 10 Million Mi — NASA 과학자들이 1천만 마일 떨어진 곳에서 지구를 관찰해 외계인이 볼 때 지구가 거주 가능해 보이는지 연구한 이야기로, 신기하고 누가, 어디서, 무엇을 했는지 분명하다.",
+    "④ 검수   5 → 5건",
     "⑤ 발행   5건 · sent"
   ],
   "selection": {
-    "candidates": 47,
+    "candidates": 32,
     "already_sent": [],
-    "promo": [
-      {
-        "source": "서울신문",
-        "title": "SFG, 정미년 설 선물세트 출시…한우·양념육 등 할인",
-        "url": "https://www.seoul.co.kr/news/newsView.php?id=20261218500149",
-        "kind": null
-      }
-    ],
+    "promo": [],
     "labels": {
-      "사람·도전": 11,
-      "동물": 6,
-      "비극·범죄": 8,
-      "법·행정": 1,
-      "일반 뉴스": 8,
-      "발견·장소": 4,
-      "연예·운세": 7,
-      "음식·물건": 1
+      "기타": 6,
+      "일반 뉴스": 2,
+      "사람·도전": 7,
+      "연예·운세": 5,
+      "비극·범죄": 3,
+      "법·행정": 4,
+      "동물": 1,
+      "발견·장소": 4
     },
     "label_dropped": [
       {
-        "source": "Hindustan Times",
-        "title": "US library gets overdue book back after nearly 20 years, charges no late fee",
-        "url": "https://www.hindustantimes.com/trending/us-library-gets-overdue-book-back-after-nearly-20-years-charges-no-late-fee-101797608086004.html",
+        "source": "Daily Star",
+        "title": "Infamous AI 'human' names most realistic sci-fi film ever - and it's grim for humanity",
+        "url": "https://www.dailystar.co.uk/news/latest-news/infamous-ai-human-names-most-37994635",
         "kind": "일반 뉴스",
         "result": "버림(일반 뉴스)"
       },
       {
-        "source": "Hindustan Times",
-        "title": "Tesla's driving display gets a festive Christmas makeover, Musk calls it ‘Winter wonderland mode’",
-        "url": "https://www.hindustantimes.com/trending/teslas-driving-display-gets-a-festive-christmas-makeover-musk-calls-it-winter-wonderland-mode-101797591191882.html",
-        "kind": "일반 뉴스",
-        "result": "버림(일반 뉴스)"
-      },
-      {
-        "source": "Hindustan Times",
-        "title": "Palo Alto CEO Nikesh Arora says firing employees is a ‘joint responsibility’",
-        "url": "https://www.hindustantimes.com/trending/palo-alto-ceo-nikesh-arora-says-firing-employees-is-a-joint-responsibility-101797567604765.html",
-        "kind": "일반 뉴스",
-        "result": "버림(일반 뉴스)"
-      },
-      {
-        "source": "서울신문",
-        "title": "백악관, 한미정상회담 맞아 ‘470조원 대미 투자’ 트럼프 성과로 부각",
-        "url": "https://www.seoul.co.kr/news/newsView.php?id=20261219500003",
-        "kind": "일반 뉴스",
-        "result": "버림(일반 뉴스)"
-      },
-      {
-        "source": "서울신문",
-        "title": "용인 반도체 공장 방류수 ‘따로 배출’…우회관로 만든다",
-        "url": "https://www.seoul.co.kr/news/newsView.php?id=20261218500177",
-        "kind": "일반 뉴스",
-        "result": "버림(일반 뉴스)"
-      },
-      {
-        "source": "서울신문",
-        "title": "[인사] 대구시교육청",
-        "url": "https://www.seoul.co.kr/news/newsView.php?id=20261218500168",
-        "kind": "일반 뉴스",
-        "result": "버림(일반 뉴스)"
-      },
-      {
-        "source": "서울신문",
-        "title": "현대건설, 부천 중동역 도심복합 수주…6627억원 규모",
-        "url": "https://www.seoul.co.kr/news/newsView.php?id=20261218500147",
-        "kind": "일반 뉴스",
-        "result": "버림(일반 뉴스)"
-      },
-      {
-        "source": "서울신문",
-        "title": "대우건설, 파푸아뉴기니 LNG 프로젝트 수주…3조 2000억원 규모",
-        "url": "https://www.seoul.co.kr/news/newsView.php?id=20261218500146",
+        "source": "Good News Network",
+        "title": "Hearing Test May Detect Deadly Diseases Like Cancer Before Other Symptoms Show",
+        "url": "https://www.goodnewsnetwork.org/hearing-test-may-detect-deadly-diseases-like-cancer/",
         "kind": "일반 뉴스",
         "result": "버림(일반 뉴스)"
       }
     ],
     "heats": [
       {
-        "size": 19,
+        "size": 15,
         "picks": [
           {
-            "source": "Good News Network",
-            "title": "Critically-Endangered Crocodile Reintroduction Celebrated as ‘Miracle on the Orinoco’",
-            "url": "https://www.goodnewsnetwork.org/critically-endangered-crocodile-reintroduction-celebrated-as-miracle-on-the-orinoco/",
-            "kind": "동물",
-            "event": "colombia-orinoco-crocodile-reintroduction",
-            "reason": "콜롬비아에서 세계적으로 멸종 위기에 처한 오리노코 악어 19마리를 야생에 다시 방사한 사건으로, 실제로 일어난 일이며 '기적'으로 불릴 만큼 신기하고 훈훈한 이야기라 직장인들이 점심시간에 읽기 좋다.",
-            "result": "통과"
-          },
-          {
             "source": "Hindustan Times",
-            "title": "In a first for a chimpanzee, 35-year-old Florida sanctuary resident gets a lifesaving pacemaker",
-            "url": "https://www.hindustantimes.com/trending/in-a-first-for-a-chimpanzee-35-year-old-florida-sanctuary-resident-gets-a-lifesaving-pacemaker-101797580338565.html",
-            "kind": "동물",
-            "event": "florida-chimpanzee-pacemaker",
-            "reason": "플로리다에서 35세 침팬지가 생명을 구하는 심박조율기를 이식받은 최초 사례로, 동물과 의료가 결합된 신기한 실제 사건이며 누가 어디서 무엇을 했는지 명확해 흥미롭다.",
-            "result": "통과"
-          },
-          {
-            "source": "Hindustan Times",
-            "title": "Mom’s kidney gives 2-year-old a new lease of life in US, she says ‘it felt like a privilege’ to donate",
-            "url": "https://www.hindustantimes.com/trending/moms-kidney-gives-2-year-old-a-new-lease-of-life-in-us-she-says-it-felt-like-a-privilege-to-donate-101797586958361.html",
-            "kind": "사람·도전",
-            "event": "us-kidney-donation-child",
-            "reason": "미국에서 2세 아이가 엄마의 신장 기증으로 새 삶을 얻은 감동적인 실제 이야기로, 훈훈하고 남에게 소개하고 싶은 내용이다.",
-            "result": "통과"
-          },
-          {
-            "source": "Hindustan Times",
-            "title": "Wildlife crews use boats and ropes to guide giraffe trapped in Kenyan river to safety",
-            "url": "https://www.hindustantimes.com/trending/wildlife-crews-use-boats-and-ropes-to-guide-giraffe-trapped-in-kenyan-river-to-safety-101797561724822.html",
-            "kind": "동물",
-            "event": "kenya-giraffe-rescue",
-            "reason": "케냐에서 기린이 강에 갇혔다가 구조된 실제 사건으로, 구체적인 장소와 상황이 명확하며 신기하고 훈훈한 이야기라 점심시간 읽기에 적합하다.",
-            "result": "통과"
-          },
-          {
-            "source": "Hindustan Times",
-            "title": "Police in Spain find 100 kg cocaine hidden inside fake onions, 6 arrested",
-            "url": "https://www.hindustantimes.com/trending/police-in-spain-find-100-kg-cocaine-hidden-inside-fake-onions-6-arrested-101797590358460.html",
+            "title": "Man collapses on road in Mumbai, four traffic cops rush to save him with CPR",
+            "url": "https://www.hindustantimes.com/trending/man-collapses-on-road-in-mumbai-four-traffic-cops-rush-to-save-him-with-cpr-101797681752033.html",
             "kind": "비극·범죄",
-            "event": "spain-cocaine-fake-onions",
-            "reason": "스페인 경찰이 가짜 양파 안에 100kg 코카인을 숨긴 사건을 적발해 6명을 체포한 실제 사건으로, 처음 들으면 놀라움을 자아내며 누가 어디서 무엇을 했는지 분명하다.",
+            "event": "mumbai-cpr-rescue",
+            "reason": "실제로 일어난 일이며, 네 명의 교통 경찰이 길에서 쓰러진 남성을 심폐소생술로 구한 이야기라서 훈훈하고 남에게 말해주기 좋음. 누가, 어디서, 무엇을 했는지가 분명히 나옴.",
+            "result": "통과"
+          },
+          {
+            "source": "Hindustan Times",
+            "title": "Former Starbucks cashier became a millionaire at 23, says wealth cost her some friendships",
+            "url": "https://www.hindustantimes.com/trending/former-starbucks-cashier-became-a-millionaire-at-23-says-wealth-cost-her-some-friendships-101797673040672.html",
+            "kind": "사람·도전",
+            "event": "starbucks-millionaire",
+            "reason": "23세에 백만장자가 된 전 스타벅스 계산원의 이야기로, 신기하고 흥미로우며 누가, 어디서, 무엇을 했는지가 분명히 나옴.",
+            "result": "통과"
+          },
+          {
+            "source": "Daily Star",
+            "title": "Dad scoffs 400 sprouts in 20 minutes as fans send 'thoughts and prayers' to family",
+            "url": "https://www.dailystar.co.uk/news/weird-news/dad-scoffs-400-sprouts-20-37987023",
+            "kind": "사람·도전",
+            "event": "sprouts-eating-challenge",
+            "reason": "한 아버지가 20분 만에 400개의 방울양배추를 먹는 도전 이야기로 웃기고 신기하며, 누가, 어디서, 무엇을 했는지가 분명히 나옴.",
+            "result": "통과"
+          },
+          {
+            "source": "Hindustan Times",
+            "title": "US dentist sets Guinness World Record for stand-up comedy show atop Mount Kilimanjaro",
+            "url": "https://www.hindustantimes.com/trending/us-dentist-sets-guinness-world-record-for-stand-up-comedy-show-atop-mount-kilimanjaro-101797693026913.html",
+            "kind": "사람·도전",
+            "event": "kilimanjaro-comedy-record",
+            "reason": "미국 치과의사가 아프리카 최고봉 킬리만자로에서 스탠드업 코미디 공연으로 기네스 기록을 세운 이야기로 신기하고 훈훈하며, 누가, 어디서, 무엇을 했는지가 분명히 나옴.",
             "result": "통과"
           },
           {
             "source": "Vice",
-            "title": "Why One of The Greatest Songwriters of All Time Compared Taylor Swift to Paul McCartney and Bruce Springsteen",
-            "url": "https://www.vice.com/en/article/why-one-of-the-greatest-songwriters-of-all-time-compared-taylor-swift-to-paul-mccartney-and-bruce-springsteen/",
-            "kind": "연예·운세",
-            "event": "randy-newman-praises-taylor-swift",
-            "reason": "세계적인 작곡가 랜디 뉴먼이 테일러 스위프트를 맥카트니와 스프링스틴에 비유하며 극찬한 실제 사건으로, 음악 팬들에게 흥미롭고 이야기할 만한 내용이다.",
-            "result": "통과"
-          },
-          {
-            "source": "Vice",
-            "title": "How Archaeologists Discovered a 1,000-Year-Old Knockoff Viking Sword",
-            "url": "https://www.vice.com/en/article/how-archaeologists-discovered-a-1000-year-old-knockoff-viking-sword/",
+            "title": "NASA Scientists Looked at Earth From 10 Million Miles Away to See if It Appeared Habitable",
+            "url": "https://www.vice.com/en/article/nasa-scientists-looked-at-earth-from-10-million-miles-away-to-see-if-it-appeared-habitable/",
             "kind": "발견·장소",
-            "event": "viking-knockoff-sword-discovery",
-            "reason": "고고학자들이 1000년 된 가짜 바이킹 검을 발견한 실제 사건으로, 역사와 고고학에 관심 있는 독자에게 신기하고 흥미로운 이야기다.",
+            "event": "nasa-earth-habitable",
+            "reason": "NASA 과학자들이 1천만 마일 떨어진 곳에서 지구를 관찰해 외계인이 봤을 때 지구가 거주 가능해 보이는지 연구한 이야기로 신기하고 흥미로움.",
             "result": "통과"
           },
           {
             "source": "Vice",
-            "title": "Jack Black Wants to Make a Heavy Metal Rock Opera With Céline Dion",
-            "url": "https://www.vice.com/en/article/jack-black-wants-to-make-a-heavy-metal-rock-opera-with-celine-dion/",
-            "kind": "연예·운세",
-            "event": "jack-black-celine-dion-metal-opera",
-            "reason": "잭 블랙과 셀린 디온이 라스베이거스에서 메탈 콘서트를 함께 관람한 후 헤비메탈 록 오페라를 만들고 싶다는 실제 계획을 밝힌 이야기로, 유명 인물과 음악 팬들에게 흥미롭다.",
+            "title": "Meet Vasuki, the 47-Million-Year-Old Snake That Might Have Been Bigger Than Titanoboa",
+            "url": "https://www.vice.com/en/article/meet-vasuki-the-47-million-year-old-snake-that-might-have-been-bigger-than-titanoboa/",
+            "kind": "발견·장소",
+            "event": "vasuki-ancient-snake",
+            "reason": "4700만 년 전 살았던 거대한 뱀 바수키에 관한 이야기로 신기하고 오싹하며, 누가, 어디서, 무엇을 했는지가 분명히 나옴.",
+            "result": "통과"
+          },
+          {
+            "source": "Hindustan Times",
+            "title": "Spanish man urges Italian PM Giorgia Meloni to fix potholes on road built by ancient Romans",
+            "url": "https://www.hindustantimes.com/trending/spanish-man-urges-italian-pm-giorgia-meloni-to-fix-potholes-on-road-built-by-ancient-romans-101797687405119.html",
+            "kind": "사람·도전",
+            "event": "spanish-man-roman-road",
+            "reason": "스페인 남성이 이탈리아 총리에게 고대 로마인이 만든 도로의 포트홀 수리를 요청하는 유머러스한 편지가 화제가 된 이야기로 웃기고 신기함.",
             "result": "통과"
           }
         ]
       },
       {
-        "size": 19,
+        "size": 15,
         "picks": [
           {
-            "source": "Good News Network",
-            "title": "She Received 500,000 Christmas Cards as a Dying Wish – Then Lived to Tell the Story 66 Years Later",
-            "url": "https://www.goodnewsnetwork.org/dorothy-ridgeway-500000-christmas-cards-1960/",
+            "source": "Vice",
+            "title": "Rescue Workers Issue Public Warning After Removing Metal Ring From Man’s Penis",
+            "url": "https://www.vice.com/en/article/rescue-workers-issue-public-warning-after-removing-metal-ring-from-mans-penis/",
+            "kind": "비극·범죄",
+            "event": "thailand-metal-ring-rescue",
+            "reason": "태국에서 구조대가 남성의 음경에 낀 금속 반지를 제거하는 특이한 사건이 실제로 일어났고, 처음 들으면 '진짜?' 소리가 나올 만큼 놀랍고 웃긴 이야기입니다. 누가, 어디서, 무엇을 했는지가 명확히 나와 있어 독자들이 점심시간에 가볍게 읽기 좋습니다.",
+            "result": "통과"
+          },
+          {
+            "source": "서울신문",
+            "title": "“20년 넘게 같은 번호로 복권 샀더니”…1등 당첨된 여성 ‘34억원 잭팟’[월드픽]",
+            "url": "https://www.seoul.co.kr/news/newsView.php?id=20261219500016",
             "kind": "사람·도전",
-            "event": "dying-girl-christmas-cards-then-lived-66-years",
-            "reason": "9살 소녀가 죽기 전에 크리스마스 카드 50만 장을 받았고 66년 후 살아남은 감동적인 실화로, 처음 들으면 '진짜?' 소리가 나고 훈훈해 남에게 이야기하기 좋음. 미국에서 일어난 일이며 출처도 명확함.",
+            "event": "china-lottery-jackpot",
+            "reason": "중국 상하이에서 20년 넘게 같은 번호로 복권을 사온 여성이 34억원 당첨금을 받은 훈훈하고 신기한 실제 사건입니다. 누가, 어디서, 무엇을 했는지가 분명히 나와 있어 직장인들이 점심시간에 공유하기 좋은 이야기입니다.",
             "result": "통과"
           },
           {
             "source": "Hindustan Times",
-            "title": "Deaf cat Donut sets Guinness record with 82.7-decibel meow, becomes world's loudest cat",
-            "url": "https://www.hindustantimes.com/trending/deaf-cat-donut-sets-guinness-record-with-82-7-decibel-meow-becomes-worlds-loudest-cat-101797594876033.html",
+            "title": "‘Humanity beyond duty’: CISF personnel rescue mother dog and puppies amid freezing conditions",
+            "url": "https://www.hindustantimes.com/trending/humanity-beyond-duty-cisf-personnel-rescue-mother-dog-and-puppies-amid-freezing-conditions-101797669526718.html",
             "kind": "동물",
-            "event": "deaf-cat-guinness-record",
-            "reason": "청각장애가 있는 고양이가 세계에서 가장 큰 소리로 야옹해 기네스 기록을 세운 신기한 사건으로, 영국에서 일어난 일이며 웃기고 신기해서 공유할 만함.",
-            "result": "통과"
-          },
-          {
-            "source": "서울신문",
-            "title": "덥수룩한 ‘진짜 수염’ 기르던 36세女…20년 만에 ‘면도한 얼굴’ 공개, 왜 [월드픽]",
-            "url": "https://www.seoul.co.kr/news/newsView.php?id=20261218500337",
-            "kind": "사람·도전",
-            "event": "bearded-woman-shaves-after-20-years",
-            "reason": "영국 인플루언서가 20년간 기른 수염을 면도한 사연으로, 처음 들으면 놀랍고 훈훈한 이야기이며 출처와 인물, 장소가 명확함.",
+            "event": "india-dog-rescue",
+            "reason": "인도 CISF 인력이 추운 날씨에 어미 개와 강아지들을 구조한 훈훈한 이야기로, 실제 사건이며 누가, 어디서, 무엇을 했는지가 명확히 나와 있습니다. 직장인들이 점심시간에 읽고 주변에 이야기하기 좋은 내용입니다.",
             "result": "통과"
           },
           {
             "source": "Hindustan Times",
-            "title": "Mexico's baby monkey Pablito clings to soft toy, reminds internet of Japan’s Punch",
-            "url": "https://www.hindustantimes.com/trending/mexicos-baby-monkey-pablito-clings-to-soft-toy-reminds-internet-of-japan-s-punch-101797587683244.html",
-            "kind": "동물",
-            "event": "mexico-baby-monkey-soft-toy",
-            "reason": "멕시코 동물원의 아기 원숭이가 인형을 꼭 안고 있는 귀여운 모습이 일본 인터넷 유명 원숭이를 떠올리게 하는 훈훈한 이야기로, 해외에서 실제 일어난 일임.",
-            "result": "통과"
-          },
-          {
-            "source": "서울신문",
-            "title": "“한국서 레이저 시술 받다가 얼굴 퉁퉁”…대만 여배우 공개한 반전 결말 [월드픽]",
-            "url": "https://www.seoul.co.kr/news/newsView.php?id=20261218500334",
-            "kind": "비극·범죄",
-            "event": "taiwan-actress-swelling-after-korea-laser",
-            "reason": "대만 여배우가 한국에서 레이저 시술 후 얼굴이 부어올랐던 경험을 공개한 이야기로, 신기하고 훈훈한 반전이 있어 공유할 만함.",
-            "result": "통과"
-          },
-          {
-            "source": "Good News Network",
-            "title": "Christmas Lights Were This Pest Control Boss’ Chance to Keep His Team Employed in Winter",
-            "url": "https://www.goodnewsnetwork.org/christmas-lights-were-this-pest-control-boss-chance-to-keep-his-team-employed-in-winter/",
-            "kind": "사람·도전",
-            "event": "pest-control-boss-christmas-lights",
-            "reason": "겨울철 비수기에도 직원들을 고용 유지하기 위해 해충 방제 사업자가 크리스마스 조명 사업으로 전환한 훈훈한 실화로, 미국에서 일어난 일임.",
-            "result": "통과"
-          },
-          {
-            "source": "서울신문",
-            "title": "[포착] “온몸에 붉은 반점, 배엔 거대한 종양” 중국서 싹 사라진 영상…도축장 ‘충격 실태’",
-            "url": "https://www.seoul.co.kr/news/newsView.php?id=20261218500098",
-            "kind": "비극·범죄",
-            "event": "china-sick-pigs-slaughter-scandal",
-            "reason": "중국 하얼빈에서 병든 돼지를 도축해 유통한 충격적인 실태가 언론 취재로 밝혀졌으나 영상이 삭제된 사건으로, 처음 들으면 놀랍고 오싹한 이야기임.",
+            "title": "NASA astronaut shares space photo of ‘moonlight reflecting off the rivers of Bangladesh’",
+            "url": "https://www.hindustantimes.com/trending/nasa-astronaut-shares-space-photo-of-moonlight-reflecting-off-the-rivers-of-bangladesh-101797649327688.html",
+            "kind": "발견·장소",
+            "event": "nasa-moonlight-photo",
+            "reason": "NASA 우주비행사가 방글라데시 강에 비치는 달빛 사진을 공유한 신기하고 아름다운 실제 사건입니다. 누가, 어디서, 무엇을 했는지가 분명히 나와 있어 독자들이 흥미롭게 읽을 수 있습니다.",
             "result": "통과"
           },
           {
             "source": "Hindustan Times",
-            "title": "Thai woman found living at Bangkok airport with newborn, claims husband abandoned them",
-            "url": "https://www.hindustantimes.com/trending/thai-woman-found-living-at-suvarnabhumi-airport-with-10-day-old-baby-101797582543603.html",
-            "kind": "비극·범죄",
-            "event": "thai-woman-living-airport-with-baby",
-            "reason": "태국 방콕 공항에서 신생아와 함께 생활하는 여성이 남편에게 버림받았다고 주장한 사연으로, 신기하고 훈훈한 해외 실화임.",
+            "title": "‘All we want for Christmas is you’: 2 suspects surrender after receiving Christmas cards from UK police",
+            "url": "https://www.hindustantimes.com/trending/all-we-want-for-christmas-is-you-2-suspects-surrender-after-receiving-christmas-cards-from-uk-police-101797645276278.html",
+            "kind": "법·행정",
+            "event": "uk-police-christmas-cards",
+            "reason": "영국 경찰이 크리스마스 카드를 보내 두 용의자가 자수한 독특하고 웃긴 실제 사건입니다. 누가, 어디서, 무엇을 했는지가 명확히 나와 있어 점심시간에 읽기 좋습니다.",
+            "result": "통과"
+          },
+          {
+            "source": "Vice",
+            "title": "What Is a ‘Personal Curriculum’? The TikTok Trend That Has Adults Going Back to School (Sort Of)",
+            "url": "https://www.vice.com/en/article/what-is-a-personal-curriculum-the-tiktok-trend-that-has-adults-going-back-to-school-sort-of/",
+            "kind": "기타",
+            "event": "tiktok-personal-curriculum",
+            "reason": "틱톡에서 유행하는 '개인 커리큘럼' 트렌드에 관한 이야기로, 실제로 많은 성인이 관심을 갖고 있는 신기한 문화 현상입니다. 누가, 어디서, 무엇을 했는지가 분명히 나와 있어 직장인들이 가볍게 읽기 좋습니다.",
+            "result": "통과"
+          },
+          {
+            "source": "Hindustan Times",
+            "title": "Founder shares how his daughter inspired him to build a startup after ‘108 job rejections,  ₹2 crore loan’",
+            "url": "https://www.hindustantimes.com/trending/founder-shares-how-his-daughter-inspired-him-to-build-a-startup-after-108-job-rejections-2-crore-loan-101797655356523.html",
+            "kind": "사람·도전",
+            "event": "india-founder-startup-inspiration",
+            "reason": "인도 델리의 창업자가 108번의 구직 실패와 큰 대출 후 딸의 영감으로 스타트업을 세운 실제 이야기로, 누가, 어디서, 무엇을 했는지가 분명히 나와 있습니다. 직장인들이 점심시간에 읽고 공유하기 좋은 훈훈한 내용입니다.",
             "result": "통과"
           }
         ]
@@ -252,203 +182,170 @@
     ],
     "final": [
       {
-        "source": "Good News Network",
-        "title": "She Received 500,000 Christmas Cards as a Dying Wish – Then Lived to Tell the Story 66 Years Later",
-        "url": "https://www.goodnewsnetwork.org/dorothy-ridgeway-500000-christmas-cards-1960/",
+        "source": "Daily Star",
+        "title": "Dad scoffs 400 sprouts in 20 minutes as fans send 'thoughts and prayers' to family",
+        "url": "https://www.dailystar.co.uk/news/weird-news/dad-scoffs-400-sprouts-20-37987023",
         "kind": "사람·도전",
-        "event": "dorthy-christmas-cards-66years",
-        "reason": "9살 때 죽을 병에 걸려 크리스마스 카드 50만 장을 받았던 도로시가 66년 후 살아 돌아온 감동적인 이야기로, 실제 사건이며 놀랍고 훈훈해 직장인들이 점심시간에 읽기 좋다.",
+        "event": "uk-sprouts-eating-challenge",
+        "reason": "영국에서 한 아버지가 20분 만에 400개의 방울양배추를 먹는 도전으로 화제가 된 이야기로, 웃기고 신기해서 점심시간에 읽기 좋다. 누가, 어디서, 무엇을 했는지 분명하다.",
         "result": "선정"
       },
       {
         "source": "Hindustan Times",
-        "title": "Deaf cat Donut sets Guinness record with 82.7-decibel meow, becomes world's loudest cat",
-        "url": "https://www.hindustantimes.com/trending/deaf-cat-donut-sets-guinness-record-with-82-7-decibel-meow-becomes-worlds-loudest-cat-101797594876033.html",
-        "kind": "동물",
-        "event": "deaf-cat-guinness-record",
-        "reason": "청각장애가 있는 고양이가 세계에서 가장 큰 소리를 내는 고양이로 기네스 기록을 세운 신기하고 웃긴 이야기로, 출처가 명확해 공유하기 좋다.",
-        "result": "선정"
-      },
-      {
-        "source": "Hindustan Times",
-        "title": "In a first for a chimpanzee, 35-year-old Florida sanctuary resident gets a lifesaving pacemaker",
-        "url": "https://www.hindustantimes.com/trending/in-a-first-for-a-chimpanzee-35-year-old-florida-sanctuary-resident-gets-a-lifesaving-pacemaker-101797580338565.html",
-        "kind": "동물",
-        "event": "chimpanzee-pacemaker-florida",
-        "reason": "35세 침팬지가 미국 플로리다 보호구역에서 생명을 구하는 심박조율기를 이식받은 최초 사례로, 신기하고 훈훈한 동물 관련 뉴스이다.",
-        "result": "선정"
-      },
-      {
-        "source": "Hindustan Times",
-        "title": "Mom’s kidney gives 2-year-old a new lease of life in US, she says ‘it felt like a privilege’ to donate",
-        "url": "https://www.hindustantimes.com/trending/moms-kidney-gives-2-year-old-a-new-lease-of-life-in-us-she-says-it-felt-like-a-privilege-to-donate-101797586958361.html",
+        "title": "US dentist sets Guinness World Record for stand-up comedy show atop Mount Kilimanjaro",
+        "url": "https://www.hindustantimes.com/trending/us-dentist-sets-guinness-world-record-for-stand-up-comedy-show-atop-mount-kilimanjaro-101797693026913.html",
         "kind": "사람·도전",
-        "event": "kidney-donation-us",
-        "reason": "미국에서 2살 아이가 엄마의 신장 기증으로 새 삶을 얻은 감동적인 실제 이야기로, 직장인들이 읽기 좋은 훈훈한 뉴스이다.",
-        "result": "매체 상한"
-      },
-      {
-        "source": "Hindustan Times",
-        "title": "Thai woman found living at Bangkok airport with newborn, claims husband abandoned them",
-        "url": "https://www.hindustantimes.com/trending/thai-woman-found-living-at-suvarnabhumi-airport-with-10-day-old-baby-101797582543603.html",
-        "kind": "비극·범죄",
-        "event": "thai-woman-bangkok-airport",
-        "reason": "태국 방콕 공항에서 신생아와 함께 생활하는 여성이 남편에게 버림받았다고 주장하는 실제 사건으로, 신기하고 궁금증을 자아낸다.",
-        "result": "매체 상한"
-      },
-      {
-        "source": "Good News Network",
-        "title": "Christmas Lights Were This Pest Control Boss’ Chance to Keep His Team Employed in Winter",
-        "url": "https://www.goodnewsnetwork.org/christmas-lights-were-this-pest-control-boss-chance-to-keep-his-team-employed-in-winter/",
-        "kind": "사람·도전",
-        "event": "pest-control-christmas-lights",
-        "reason": "뉴저지 해충 방제업자가 겨울철 직원 고용 유지를 위해 크리스마스 조명 사업으로 전환한 훈훈하고 독특한 실제 사례이다.",
-        "result": "나라 상한"
-      },
-      {
-        "source": "Hindustan Times",
-        "title": "Wildlife crews use boats and ropes to guide giraffe trapped in Kenyan river to safety",
-        "url": "https://www.hindustantimes.com/trending/wildlife-crews-use-boats-and-ropes-to-guide-giraffe-trapped-in-kenyan-river-to-safety-101797561724822.html",
-        "kind": "동물",
-        "event": "giraffe-rescue-kenya",
-        "reason": "케냐에서 강에 갇힌 기린을 구조대가 보트와 밧줄로 안전하게 구출한 감동적인 동물 구조 이야기로, 실제 사건이며 공유 가치가 높다.",
-        "result": "매체 상한"
-      },
-      {
-        "source": "Hindustan Times",
-        "title": "Mexico's baby monkey Pablito clings to soft toy, reminds internet of Japan’s Punch",
-        "url": "https://www.hindustantimes.com/trending/mexicos-baby-monkey-pablito-clings-to-soft-toy-reminds-internet-of-japan-s-punch-101797587683244.html",
-        "kind": "동물",
-        "event": "baby-monkey-pablito-soft-toy",
-        "reason": "멕시코 동물원이 소개한 아기 원숭이 파블리토가 인형을 꼭 안고 있는 귀엽고 웃긴 모습이 일본 인터넷 스타 펀치를 떠올리게 하는 실제 이야기이다.",
-        "result": "매체 상한"
-      },
-      {
-        "source": "서울신문",
-        "title": "덥수룩한 ‘진짜 수염’ 기르던 36세女…20년 만에 ‘면도한 얼굴’ 공개, 왜 [월드픽]",
-        "url": "https://www.seoul.co.kr/news/newsView.php?id=20261218500337",
-        "kind": "사람·도전",
-        "event": "uk-beard-woman-face-shave",
-        "reason": "영국 인플루언서 하르남 카우르가 20년간 기른 수염을 면도한 얼굴을 처음 공개했다는 점이 매우 이색적이고 놀랍다. 누가, 어디서, 무엇을 했는지가 명확하며, 진짜? 소리가 나올 만한 이야기다. 직장인들이 점심시간에 가볍게 읽고 주변에 이야기하기 좋은 훈훈한 내용이다.",
+        "event": "us-dentist-kilimanjaro-comedy",
+        "reason": "미국 치과의사가 아프리카 최고봉 킬리만자로에서 스탠드업 코미디 공연으로 기네스 기록을 세운 이야기로, 신기하고 훈훈하며 누가, 어디서, 무엇을 했는지 명확하다.",
         "result": "선정"
-      },
-      {
-        "source": "서울신문",
-        "title": "“한국서 레이저 시술 받다가 얼굴 퉁퉁”…대만 여배우 공개한 반전 결말 [월드픽]",
-        "url": "https://www.seoul.co.kr/news/newsView.php?id=20261218500334",
-        "kind": "비극·범죄",
-        "event": "taiwan-actress-korea-laser",
-        "reason": "대만 여배우가 한국에서 레이저 시술 후 얼굴이 심하게 부어올랐다는 실제 경험담으로, 반전 결말까지 있어 흥미롭다. 누가, 어디서, 무엇을 했는지가 분명하며, 직장인들이 점심시간에 읽기 좋은 신기한 이야기다.",
-        "result": "선정"
-      },
-      {
-        "source": "Good News Network",
-        "title": "Critically-Endangered Crocodile Reintroduction Celebrated as ‘Miracle on the Orinoco’",
-        "url": "https://www.goodnewsnetwork.org/critically-endangered-crocodile-reintroduction-celebrated-as-miracle-on-the-orinoco/",
-        "kind": "동물",
-        "event": "colombia-orinoco-crocodile-reintroduction",
-        "reason": "콜롬비아에서 세계적으로 멸종 위기인 오리노코 악어를 야생에 다시 방사한 기적 같은 사건으로, 자연과 동물에 관심 있는 독자에게 신기하고 훈훈한 이야기다. 누가, 어디서, 무엇을 했는지가 명확하다.",
-        "result": "예비"
       },
       {
         "source": "Vice",
-        "title": "How Archaeologists Discovered a 1,000-Year-Old Knockoff Viking Sword",
-        "url": "https://www.vice.com/en/article/how-archaeologists-discovered-a-1000-year-old-knockoff-viking-sword/",
+        "title": "Rescue Workers Issue Public Warning After Removing Metal Ring From Man’s Penis",
+        "url": "https://www.vice.com/en/article/rescue-workers-issue-public-warning-after-removing-metal-ring-from-mans-penis/",
+        "kind": "비극·범죄",
+        "event": "thailand-metal-ring-rescue",
+        "reason": "태국에서 구조대가 남성의 음경에 낀 금속 고리를 제거한 독특한 사건으로, 처음 들으면 '진짜?' 소리가 나올 만큼 신기하고 누가, 어디서, 무엇을 했는지 명확하다.",
+        "result": "선정"
+      },
+      {
+        "source": "Hindustan Times",
+        "title": "Spanish man urges Italian PM Giorgia Meloni to fix potholes on road built by ancient Romans",
+        "url": "https://www.hindustantimes.com/trending/spanish-man-urges-italian-pm-giorgia-meloni-to-fix-potholes-on-road-built-by-ancient-romans-101797687405119.html",
+        "kind": "사람·도전",
+        "event": "spain-italy-roman-road-letter",
+        "reason": "스페인 남성이 이탈리아 총리에게 고대 로마 도로의 포트홀 수리를 요청하는 유머러스한 편지를 보낸 이야기로, 웃기고 신기하며 누가, 어디서, 무엇을 했는지 분명하다.",
+        "result": "선정"
+      },
+      {
+        "source": "Hindustan Times",
+        "title": "NASA astronaut shares space photo of ‘moonlight reflecting off the rivers of Bangladesh’",
+        "url": "https://www.hindustantimes.com/trending/nasa-astronaut-shares-space-photo-of-moonlight-reflecting-off-the-rivers-of-bangladesh-101797649327688.html",
         "kind": "발견·장소",
-        "event": "viking-knockoff-sword-discovery",
-        "reason": "고고학자들이 1000년 된 가짜 바이킹 검을 발견했다는 흥미로운 고고학 뉴스로, 신기하고 웃음을 자아낼 수 있는 이야기다. 누가, 어디서, 무엇을 했는지가 분명하다.",
-        "result": "예비"
-      },
-      {
-        "source": "서울신문",
-        "title": "[포착] “온몸에 붉은 반점, 배엔 거대한 종양” 중국서 싹 사라진 영상…도축장 ‘충격 실태’",
-        "url": "https://www.seoul.co.kr/news/newsView.php?id=20261218500098",
-        "kind": "비극·범죄",
-        "event": "china-sick-pig-slaughter-scandal",
-        "reason": "중국 하얼빈에서 병든 돼지를 도축해 유통한 충격적인 실태가 언론 취재로 밝혀졌다는 실제 사건이다. 누가, 어디서, 무엇을 했는지가 명확하지만 다소 불편할 수 있으나 오싹하고 신기한 이야기로 분류 가능하다. 다만 한국 국내 사건은 아니므로 허용 범위 내이다.",
+        "event": "nasa-bangladesh-moonlight-photo",
+        "reason": "NASA 우주비행사가 방글라데시 강에 비친 달빛 사진을 공유해 감탄을 자아낸 이야기로, 신기하고 누가, 어디서, 무엇을 했는지 명확하다.",
         "result": "매체 상한"
       },
       {
         "source": "Vice",
-        "title": "Why One of The Greatest Songwriters of All Time Compared Taylor Swift to Paul McCartney and Bruce Springsteen",
-        "url": "https://www.vice.com/en/article/why-one-of-the-greatest-songwriters-of-all-time-compared-taylor-swift-to-paul-mccartney-and-bruce-springsteen/",
-        "kind": "연예·운세",
-        "event": "music-celebrity-praise-2026",
-        "reason": "세계적인 작곡가 랜디 뉴먼이 테일러 스위프트를 맥카트니와 스프링스틴에 비유하며 극찬한 일은 국내 20~30대 직장인들이 점심시간에 흥미롭게 읽을 만한 훈훈하고 신기한 이야기입니다. 누가, 언제, 무엇을 했는지가 분명히 나와 있고, 실제로 일어난 일이라 '진짜?'라는 반응을 이끌 수 있습니다.",
-        "result": "예비"
+        "title": "NASA Scientists Looked at Earth From 10 Million Miles Away to See if It Appeared Habitable",
+        "url": "https://www.vice.com/en/article/nasa-scientists-looked-at-earth-from-10-million-miles-away-to-see-if-it-appeared-habitable/",
+        "kind": "발견·장소",
+        "event": "nasa-earth-habitable-observation",
+        "reason": "NASA 과학자들이 1천만 마일 떨어진 곳에서 지구를 관찰해 외계인이 볼 때 지구가 거주 가능해 보이는지 연구한 이야기로, 신기하고 누가, 어디서, 무엇을 했는지 분명하다.",
+        "result": "선정"
+      },
+      {
+        "source": "서울신문",
+        "title": "“20년 넘게 같은 번호로 복권 샀더니”…1등 당첨된 여성 ‘34억원 잭팟’[월드픽]",
+        "url": "https://www.seoul.co.kr/news/newsView.php?id=20261219500016",
+        "kind": "사람·도전",
+        "event": "china-lottery-jackpot",
+        "reason": "중국 상하이에서 20년 넘게 같은 번호로 복권을 산 여성이 1등에 당첨되어 34억원을 받았다는 이야기로, 실제로 일어난 일이며 '진짜?'라는 반응을 유발할 만하고, 훈훈한 내용이라 직장인들이 점심시간에 가볍게 읽기 좋다.",
+        "result": "최근 발행"
       }
     ],
     "final_out": [
       {
+        "source": "Vice",
+        "title": "What Is a ‘Personal Curriculum’? The TikTok Trend That Has Adults Going Back to School (Sort Of)",
+        "url": "https://www.vice.com/en/article/what-is-a-personal-curriculum-the-tiktok-trend-that-has-adults-going-back-to-school-sort-of/",
+        "kind": "기타"
+      },
+      {
         "source": "Hindustan Times",
-        "title": "Police in Spain find 100 kg cocaine hidden inside fake onions, 6 arrested",
-        "url": "https://www.hindustantimes.com/trending/police-in-spain-find-100-kg-cocaine-hidden-inside-fake-onions-6-arrested-101797590358460.html",
+        "title": "Founder shares how his daughter inspired him to build a startup after ‘108 job rejections,  ₹2 crore loan’",
+        "url": "https://www.hindustantimes.com/trending/founder-shares-how-his-daughter-inspired-him-to-build-a-startup-after-108-job-rejections-2-crore-loan-101797655356523.html",
+        "kind": "사람·도전"
+      },
+      {
+        "source": "Hindustan Times",
+        "title": "Man collapses on road in Mumbai, four traffic cops rush to save him with CPR",
+        "url": "https://www.hindustantimes.com/trending/man-collapses-on-road-in-mumbai-four-traffic-cops-rush-to-save-him-with-cpr-101797681752033.html",
         "kind": "비극·범죄"
       },
       {
         "source": "Vice",
-        "title": "Jack Black Wants to Make a Heavy Metal Rock Opera With Céline Dion",
-        "url": "https://www.vice.com/en/article/jack-black-wants-to-make-a-heavy-metal-rock-opera-with-celine-dion/",
-        "kind": "연예·운세"
+        "title": "Meet Vasuki, the 47-Million-Year-Old Snake That Might Have Been Bigger Than Titanoboa",
+        "url": "https://www.vice.com/en/article/meet-vasuki-the-47-million-year-old-snake-that-might-have-been-bigger-than-titanoboa/",
+        "kind": "발견·장소"
+      },
+      {
+        "source": "Hindustan Times",
+        "title": "‘All we want for Christmas is you’: 2 suspects surrender after receiving Christmas cards from UK police",
+        "url": "https://www.hindustantimes.com/trending/all-we-want-for-christmas-is-you-2-suspects-surrender-after-receiving-christmas-cards-from-uk-police-101797645276278.html",
+        "kind": "법·행정"
+      },
+      {
+        "source": "Hindustan Times",
+        "title": "‘Humanity beyond duty’: CISF personnel rescue mother dog and puppies amid freezing conditions",
+        "url": "https://www.hindustantimes.com/trending/humanity-beyond-duty-cisf-personnel-rescue-mother-dog-and-puppies-amid-freezing-conditions-101797669526718.html",
+        "kind": "동물"
+      },
+      {
+        "source": "Hindustan Times",
+        "title": "Former Starbucks cashier became a millionaire at 23, says wealth cost her some friendships",
+        "url": "https://www.hindustantimes.com/trending/former-starbucks-cashier-became-a-millionaire-at-23-says-wealth-cost-her-some-friendships-101797673040672.html",
+        "kind": "사람·도전"
       }
     ]
   },
   "rejected": [],
   "published": [
     {
-      "source": "Good News Network",
-      "headline": "1960년 희귀병 소녀 도로시, 크리스마스 카드 50만 장 받아",
-      "url": "https://www.goodnewsnetwork.org/dorothy-ridgeway-500000-christmas-cards-1960/",
-      "image": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/12/maxresdefault-20.jpg",
+      "source": "Daily Star",
+      "headline": "영국 아빠, 20분 만에 방울양배추 400개 먹기 도전 성공",
+      "url": "https://www.dailystar.co.uk/news/weird-news/dad-scoffs-400-sprouts-20-37987023",
+      "image": "https://i2-prod.dailystar.co.uk/article37987645.ece/ALTERNATES/s1200d/3_PAY-KNM_BLOKE_EATS_400_SPROUTS_1.jpg",
       "kind": "사람·도전",
       "topic": "사람",
-      "event": "dorthy-christmas-cards-66years",
-      "reason": "9살 때 죽을 병에 걸려 크리스마스 카드 50만 장을 받았던 도로시가 66년 후 살아 돌아온 감동적인 이야기로, 실제 사건이며 놀랍고 훈훈해 직장인들이 점심시간에 읽기 좋다.",
-      "why": "도로시가 앓았던 희귀병은 핸드-슐러-크리스천 병으로, 당시 국제 기상통신망을 통해 소식이 전해져 많은 사람들이 카드 보내기에 동참했습니다."
+      "event": "uk-sprouts-eating-challenge",
+      "reason": "영국에서 한 아버지가 20분 만에 400개의 방울양배추를 먹는 도전으로 화제가 된 이야기로, 웃기고 신기해서 점심시간에 읽기 좋다. 누가, 어디서, 무엇을 했는지 분명하다.",
+      "why": "댄은 크리스마스를 맞아 사람들에게 웃음을 주고자 매일 새로운 먹방 도전을 진행하며, 방울양배추 400개는 약 1,200칼로리에 달하는 양입니다."
     },
     {
       "source": "Hindustan Times",
-      "headline": "영국 청각장애 고양이 도넛, 82.7데시벨 고양이 울음으로 기네스 세계기록 달성",
-      "url": "https://www.hindustantimes.com/trending/deaf-cat-donut-sets-guinness-record-with-82-7-decibel-meow-becomes-worlds-loudest-cat-101797594876033.html",
-      "image": "https://www.hindustantimes.com/ht-img/img/2026/12/18/1600x900/logo/Untitled_Design_1797595007284_nCWC_1797595010935_nBaT_b5051d54-9032-496c-8fc9-cb8163dd14cb_9htp.png",
-      "kind": "동물",
-      "topic": "동물",
-      "event": "deaf-cat-guinness-record",
-      "reason": "청각장애가 있는 고양이가 세계에서 가장 큰 소리를 내는 고양이로 기네스 기록을 세운 신기하고 웃긴 이야기로, 출처가 명확해 공유하기 좋다.",
-      "why": "도넛의 울음 소리는 주인들의 관심을 끌기 위한 행동이며, 기네스 기록 측정 당시 도넛이 카메라가 없을 때 더 크게 울어 기록을 세웠습니다."
-    },
-    {
-      "source": "Hindustan Times",
-      "headline": "플로리다 침팬지 로저, 세계 최초로 심장박동기 이식 성공",
-      "url": "https://www.hindustantimes.com/trending/in-a-first-for-a-chimpanzee-35-year-old-florida-sanctuary-resident-gets-a-lifesaving-pacemaker-101797580338565.html",
-      "image": "https://www.hindustantimes.com/ht-img/img/2026/12/18/1600x900/logo/Chimpanzee_Florida_Pacemaker_First_Time_1797580745770_tbFI_1797580745940_Mhk8_445f6123-4b7d-4960-a3dc-58232b97c2a9_oydX.jpg",
-      "kind": "동물",
-      "topic": "동물",
-      "event": "chimpanzee-pacemaker-florida",
-      "reason": "35세 침팬지가 미국 플로리다 보호구역에서 생명을 구하는 심박조율기를 이식받은 최초 사례로, 신기하고 훈훈한 동물 관련 뉴스이다.",
-      "why": "대형 유인원은 증상을 말로 표현할 수 없어 심장 질환이 갑작스러운 사망으로 나타나는 경우가 많아 조기 진단과 치료가 매우 어렵기 때문입니다."
-    },
-    {
-      "source": "서울신문",
-      "headline": "수염 난 여성 인플루언서 하르남 카우르, 20년 만에 면도한 얼굴 공개하며 새 출발 선언",
-      "url": "https://www.seoul.co.kr/news/newsView.php?id=20261218500337",
-      "image": "https://img.seoul.co.kr//img/upload/2026/12/18/SSC_20261218220058_O2.jpg.webp",
+      "headline": "미국 치과의사, 킬리만자로 정상서 스탠드업 코미디 공연으로 기네스 세계기록 달성",
+      "url": "https://www.hindustantimes.com/trending/us-dentist-sets-guinness-world-record-for-stand-up-comedy-show-atop-mount-kilimanjaro-101797693026913.html",
+      "image": "https://www.hindustantimes.com/ht-img/img/2026/12/19/1600x900/logo/kilimanjaro-comedy-header-image_1797693370912_PkL3_1797693378857_IXyh_b49d9d5d-0c20-4f50-9bc2-0629da28539f_ZAhQ.jpg",
       "kind": "사람·도전",
       "topic": "사람",
-      "event": "uk-beard-woman-face-shave",
-      "reason": "영국 인플루언서 하르남 카우르가 20년간 기른 수염을 면도한 얼굴을 처음 공개했다는 점이 매우 이색적이고 놀랍다. 누가, 어디서, 무엇을 했는지가 명확하며, 진짜? 소리가 나올 만한 이야기다. 직장인들이 점심시간에 가볍게 읽고 주변에 이야기하기 좋은 훈훈한 내용이다.",
-      "why": "하르남 카우르는 다낭성난소증후군으로 인해 얼굴에 수염이 자라왔으며, 이 질환은 여성 불임의 주요 원인 중 하나입니다."
+      "event": "us-dentist-kilimanjaro-comedy",
+      "reason": "미국 치과의사가 아프리카 최고봉 킬리만자로에서 스탠드업 코미디 공연으로 기네스 기록을 세운 이야기로, 신기하고 훈훈하며 누가, 어디서, 무엇을 했는지 명확하다.",
+      "why": "기네스 세계기록에 따르면 이 기록은 육지에서 가장 높은 고도에서 펼쳐진 스탠드업 코미디 공연으로 인정받았습니다."
     },
     {
-      "source": "서울신문",
-      "headline": "대만 배우 양천희, 한국 레이저 시술 후 얼굴 부기 경험 공개",
-      "url": "https://www.seoul.co.kr/news/newsView.php?id=20261218500334",
-      "image": "https://img.seoul.co.kr//img/upload/2026/12/18/SSC_20261218201157_O2.jpg.webp",
+      "source": "Vice",
+      "headline": "태국서 56세 남성 음경에 낀 금속 반지 제거 작업 진행",
+      "url": "https://www.vice.com/en/article/rescue-workers-issue-public-warning-after-removing-metal-ring-from-mans-penis/",
+      "image": "https://www.vice.com/wp-content/uploads/sites/2/2026/12/Rescue-Workers-Issue-Public-Warning-After-Removing-Metal-Ring-From-Mans-Penis.jpg?w=1280",
       "kind": "비극·범죄",
-      "topic": "사람",
-      "event": "taiwan-actress-korea-laser",
-      "reason": "대만 여배우가 한국에서 레이저 시술 후 얼굴이 심하게 부어올랐다는 실제 경험담으로, 반전 결말까지 있어 흥미롭다. 누가, 어디서, 무엇을 했는지가 분명하며, 직장인들이 점심시간에 읽기 좋은 신기한 이야기다.",
-      "why": "시술 전 피지를 짜내는 관리로 피부가 자극받은 상태였고, 레이저 강도가 강하게 설정되었으며 스트레스로 면역력이 떨어진 점이 부작용 원인으로 분석되었습니다."
+      "topic": "사건·사고",
+      "event": "thailand-metal-ring-rescue",
+      "reason": "태국에서 구조대가 남성의 음경에 낀 금속 고리를 제거한 독특한 사건으로, 처음 들으면 '진짜?' 소리가 나올 만큼 신기하고 누가, 어디서, 무엇을 했는지 명확하다.",
+      "why": "구조대는 혈액 순환 장애로 인한 조직 손상, 감염, 괴사 위험 때문에 생식기 주변에 물건을 끼우는 행위를 경고했습니다."
+    },
+    {
+      "source": "Hindustan Times",
+      "headline": "스페인 남성, 고대 로마 도로 보수 위해 이탈리아 총리에게 유머러스한 공개서한 발송",
+      "url": "https://www.hindustantimes.com/trending/spanish-man-urges-italian-pm-giorgia-meloni-to-fix-potholes-on-road-built-by-ancient-romans-101797687405119.html",
+      "image": "https://www.hindustantimes.com/ht-img/img/2026/12/19/1600x900/logo/Italy-Chile-6_1797689197498_Yu7K_1797689210285_VCsZ_72567f4e-961e-4b93-a903-c2d1cad7ed60_88f2.jpg",
+      "kind": "사람·도전",
+      "topic": "사건·사고",
+      "event": "spain-italy-roman-road-letter",
+      "reason": "스페인 남성이 이탈리아 총리에게 고대 로마 도로의 포트홀 수리를 요청하는 유머러스한 편지를 보낸 이야기로, 웃기고 신기하며 누가, 어디서, 무엇을 했는지 분명하다.",
+      "why": "이 도로는 매달 6만 5천 대 이상의 차량이 이용하지만, 과디아나 강 유역 당국과 에스트레마두라 지방 정부 간 소유권 분쟁으로 인해 수리가 지연되고 있습니다."
+    },
+    {
+      "source": "Vice",
+      "headline": "NASA 연구진, 지구를 외계인의 시선으로 관찰해 거주 가능 행성 탐색법 연구",
+      "url": "https://www.vice.com/en/article/nasa-scientists-looked-at-earth-from-10-million-miles-away-to-see-if-it-appeared-habitable/",
+      "image": "https://www.vice.com/wp-content/uploads/sites/2/2026/12/NASA-Scientists-Looked-at-Earth-From-10-Million-Miles-Away-to-See-if-It-Appeared-Habitable.jpg?w=1280",
+      "kind": "발견·장소",
+      "topic": "발견·장소",
+      "event": "nasa-earth-habitable-observation",
+      "reason": "NASA 과학자들이 1천만 마일 떨어진 곳에서 지구를 관찰해 외계인이 볼 때 지구가 거주 가능해 보이는지 연구한 이야기로, 신기하고 누가, 어디서, 무엇을 했는지 분명하다.",
+      "why": "OSIRIS-APEX 위성은 지구 근처 소행성 아포피스 주변을 돌며 10년간 우주를 탐사해왔고, 지구의 빛 반사와 대기 성분을 분석할 수 있는 장비를 갖추고 있습니다."
     }
   ]
 }

@@ -1,40 +1,5 @@
 [
  {
-  "date": "2026-12-05",
-  "source": "Daily Star",
-  "title": "NASA contractor admits trying to flog stolen £30k lunar rover wheel on Facebook for £1.5k",
-  "url": "https://www.dailystar.co.uk/news/us-news/nasa-contractor-admits-trying-flog-37944179",
-  "event": "nasa-lunar-rover-wheel-theft"
- },
- {
-  "date": "2026-12-05",
-  "source": "Vice",
-  "title": "WATCH: Horse Racing Announcer Has Entirely Too Much Fun Saying the Name ‘Mister Mmmmm’",
-  "url": "https://www.vice.com/en/article/watch-horse-racing-announcer-has-entirely-too-much-fun-saying-the-name-mister-mmmmm/",
-  "event": "horse-racing-announcer"
- },
- {
-  "date": "2026-12-05",
-  "source": "Daily Star",
-  "title": "I proposed while my partner was on the operating table having a C-section",
-  "url": "https://www.dailystar.co.uk/news/latest-news/proposed-partner-operating-table-having-37943779",
-  "event": "c-section-proposal"
- },
- {
-  "date": "2026-12-05",
-  "source": "Vice",
-  "title": "Scientists Just Filmed an Anglerfish Eating for the First Time, and It’s Nightmare Fuel",
-  "url": "https://www.vice.com/en/article/scientists-just-filmed-an-anglerfish-eating-for-the-first-time-and-its-nightmare-fuel/",
-  "event": "anglerfish-eating"
- },
- {
-  "date": "2026-12-05",
-  "source": "Hindustan Times",
-  "title": "UK businessman Raja Hussain uses horse and cart after getting parking fine for 38-second stop",
-  "url": "https://www.hindustantimes.com/trending/uk-businessman-raja-hussain-uses-horse-and-cart-after-getting-parking-fine-for-38-second-stop-101796375124061.html",
-  "event": "horse-cart-parking-fine"
- },
- {
   "date": "2026-12-06",
   "source": "Hindustan Times",
   "title": "Vietnamese man rescues unconscious biker from railway tracks seconds before train arrives, discovers he is an old friend",
@@ -460,5 +425,40 @@
   "title": "“한국서 레이저 시술 받다가 얼굴 퉁퉁”…대만 여배우 공개한 반전 결말 [월드픽]",
   "url": "https://www.seoul.co.kr/news/newsView.php?id=20261218500334",
   "event": "taiwan-actress-korea-laser"
+ },
+ {
+  "date": "2026-12-20",
+  "source": "Daily Star",
+  "title": "Dad scoffs 400 sprouts in 20 minutes as fans send 'thoughts and prayers' to family",
+  "url": "https://www.dailystar.co.uk/news/weird-news/dad-scoffs-400-sprouts-20-37987023",
+  "event": "uk-sprouts-eating-challenge"
+ },
+ {
+  "date": "2026-12-20",
+  "source": "Hindustan Times",
+  "title": "US dentist sets Guinness World Record for stand-up comedy show atop Mount Kilimanjaro",
+  "url": "https://www.hindustantimes.com/trending/us-dentist-sets-guinness-world-record-for-stand-up-comedy-show-atop-mount-kilimanjaro-101797693026913.html",
+  "event": "us-dentist-kilimanjaro-comedy"
+ },
+ {
+  "date": "2026-12-20",
+  "source": "Vice",
+  "title": "Rescue Workers Issue Public Warning After Removing Metal Ring From Man’s Penis",
+  "url": "https://www.vice.com/en/article/rescue-workers-issue-public-warning-after-removing-metal-ring-from-mans-penis/",
+  "event": "thailand-metal-ring-rescue"
+ },
+ {
+  "date": "2026-12-20",
+  "source": "Hindustan Times",
+  "title": "Spanish man urges Italian PM Giorgia Meloni to fix potholes on road built by ancient Romans",
+  "url": "https://www.hindustantimes.com/trending/spanish-man-urges-italian-pm-giorgia-meloni-to-fix-potholes-on-road-built-by-ancient-romans-101797687405119.html",
+  "event": "spain-italy-roman-road-letter"
+ },
+ {
+  "date": "2026-12-20",
+  "source": "Vice",
+  "title": "NASA Scientists Looked at Earth From 10 Million Miles Away to See if It Appeared Habitable",
+  "url": "https://www.vice.com/en/article/nasa-scientists-looked-at-earth-from-10-million-miles-away-to-see-if-it-appeared-habitable/",
+  "event": "nasa-earth-habitable-observation"
  }
 ]

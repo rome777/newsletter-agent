@@ -1,40 +1,5 @@
 [
  {
-  "date": "2026-12-06",
-  "source": "Hindustan Times",
-  "title": "Vietnamese man rescues unconscious biker from railway tracks seconds before train arrives, discovers he is an old friend",
-  "url": "https://www.hindustantimes.com/trending/vietnamese-man-rescues-unconscious-biker-from-railway-tracks-seconds-before-train-arrives-discovers-he-is-an-old-friend-101796465264593.html",
-  "event": "vietnam-rescue-old-friend"
- },
- {
-  "date": "2026-12-06",
-  "source": "Hindustan Times",
-  "title": "Malaysians turn CCTV footage of exam paper leak suspect into mock trigonometry question",
-  "url": "https://www.hindustantimes.com/trending/malaysians-turn-cctv-footage-of-exam-paper-leak-suspect-into-mock-trigonometry-question-101796485755413.html",
-  "event": "malaysia-exam-leak-humor"
- },
- {
-  "date": "2026-12-06",
-  "source": "Good News Network",
-  "title": "Pub Turns Car Crash Damage into Hilarious Festive Display",
-  "url": "https://www.goodnewsnetwork.org/pub-turns-car-crash-damage-into-hilarious-festive-display/",
-  "event": "uk-pub-car-crash-display"
- },
- {
-  "date": "2026-12-06",
-  "source": "Good News Network",
-  "title": "UK’s ‘Best Boss’ Stuns Employees with VERY Generous Christmas Gifts (WATCH)",
-  "url": "https://www.goodnewsnetwork.org/uk-best-boss-stuns-employees-with-very-generous-christmas-gifts/",
-  "event": "uk-best-boss-christmas-gifts"
- },
- {
-  "date": "2026-12-06",
-  "source": "Daily Star",
-  "title": "Woman died for two minutes and what she saw in afterlife changed her forever",
-  "url": "https://www.dailystar.co.uk/news/weird-news/woman-died-two-minutes-what-37948027",
-  "event": "afterlife-experience-1"
- },
- {
   "date": "2026-12-07",
   "source": "Hindustan Times",
   "title": "Australian teenager stranded at sea for around 8 hours after losing jet ski key, rescued after firing his last flare",
@@ -460,5 +425,40 @@
   "title": "NASA Scientists Looked at Earth From 10 Million Miles Away to See if It Appeared Habitable",
   "url": "https://www.vice.com/en/article/nasa-scientists-looked-at-earth-from-10-million-miles-away-to-see-if-it-appeared-habitable/",
   "event": "nasa-earth-habitable-observation"
+ },
+ {
+  "date": "2026-12-21",
+  "source": "서울신문",
+  "title": "9살 꼬마가 뽑은 마이클 조던 카드, 경매서 75억원에 팔려",
+  "url": "https://www.seoul.co.kr/news/newsView.php?id=20261220500058",
+  "event": "michael-jordan-card-auction"
+ },
+ {
+  "date": "2026-12-21",
+  "source": "Vice",
+  "title": "Drone Flies Straight Into EDM Star’s Head While Performing at Festival",
+  "url": "https://www.vice.com/en/article/drone-flies-straight-into-edm-stars-head-while-performing-at-festival/",
+  "event": "edm-drone-incident"
+ },
+ {
+  "date": "2026-12-21",
+  "source": "Hindustan Times",
+  "title": "US zoo uses lifelike bird puppet to raise chick after its parents abandon eggs",
+  "url": "https://www.hindustantimes.com/trending/us-zoo-uses-lifelike-bird-puppet-to-raise-chick-after-its-parents-abandon-eggs-101797737301323.html",
+  "event": "bronx-zoo-bird-puppet"
+ },
+ {
+  "date": "2026-12-21",
+  "source": "Hindustan Times",
+  "title": "Two-storey tiny house with spiral staircase and balconies listed on Amazon for $42,000",
+  "url": "https://www.hindustantimes.com/trending/twostorey-tiny-house-with-spiral-staircase-and-balconies-listed-on-amazon-for-42000-101797741448927.html",
+  "event": "amazon-tiny-house"
+ },
+ {
+  "date": "2026-12-21",
+  "source": "Good News Network",
+  "title": "Human Jawbone Found on the Beach Believed to Belong to Viking",
+  "url": "https://www.goodnewsnetwork.org/human-jawbone-found-on-the-beach-believed-to-belong-to-viking/",
+  "event": "viking-jawbone-discovery"
  }
 ]

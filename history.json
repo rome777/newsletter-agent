@@ -1,40 +1,5 @@
 [
  {
-  "date": "2026-12-07",
-  "source": "Hindustan Times",
-  "title": "Australian teenager stranded at sea for around 8 hours after losing jet ski key, rescued after firing his last flare",
-  "url": "https://www.hindustantimes.com/trending/australian-teenager-stranded-at-sea-for-around-8-hours-after-losing-jet-ski-key-rescued-after-firing-his-last-flare-101796607137399.html",
-  "event": "australian-teenager-sea-rescue"
- },
- {
-  "date": "2026-12-07",
-  "source": "서울신문",
-  "title": "“축구공이 아들 살렸다”…배에 공 맞은 6살, 검사해보니 ‘4기 암’ [월드픽]",
-  "url": "https://www.seoul.co.kr/news/newsView.php?id=20261206500069",
-  "event": "australian-boy-saved-by-soccer-ball"
- },
- {
-  "date": "2026-12-07",
-  "source": "서울신문",
-  "title": "“AI 알려준 지름길로 가다 죽을 뻔”…7.6m 아래로 추락한 美등산객 [월드픽]",
-  "url": "https://www.seoul.co.kr/news/newsView.php?id=20261206500050",
-  "event": "us-hiker-falls-following-ai"
- },
- {
-  "date": "2026-12-07",
-  "source": "Hindustan Times",
-  "title": "Woman buys abandoned house in rural Japan for $12,000 after travelling to 50 countries",
-  "url": "https://www.hindustantimes.com/trending/i-found-a-place-i-didn-t-want-to-leave-woman-buys-abandoned-house-in-rural-japan-for-12000-101796550628296.html",
-  "event": "woman-buys-abandoned-house-japan"
- },
- {
-  "date": "2026-12-07",
-  "source": "Good News Network",
-  "title": "Teen Makes $20k Repairing and Reselling Gaming Consoles–And Learned it All on YouTube",
-  "url": "https://www.goodnewsnetwork.org/teen-makes-20k-repairing-and-reselling-gaming-consoles/",
-  "event": "teen-earnings-gaming-consoles"
- },
- {
   "date": "2026-12-08",
   "source": "Hindustan Times",
   "title": "US woman allegedly faked cancer for years, collected $200,000 from friends and family for treatment",
@@ -460,5 +425,40 @@
   "title": "Human Jawbone Found on the Beach Believed to Belong to Viking",
   "url": "https://www.goodnewsnetwork.org/human-jawbone-found-on-the-beach-believed-to-belong-to-viking/",
   "event": "viking-jawbone-discovery"
+ },
+ {
+  "date": "2026-12-22",
+  "source": "Good News Network",
+  "title": "Non-Verbal Autistic Man Recycles 1 Million Cans and Bottles, Raising $32K for Charity",
+  "url": "https://www.goodnewsnetwork.org/non-verbal-autist-recycles-1-million-cans-and-bottles-raising-32k-for-charity/",
+  "event": "australia-autistic-recycling-charity"
+ },
+ {
+  "date": "2026-12-22",
+  "source": "Good News Network",
+  "title": "Barber’s Custom Hairpieces Help Over 200 Kids Reclaim Confidence After Injuries",
+  "url": "https://www.goodnewsnetwork.org/barbers-custom-hairpieces-help-over-200-kids-reclaim-confidence-after-injuries/",
+  "event": "brazil-barber-custom-hairpieces"
+ },
+ {
+  "date": "2026-12-22",
+  "source": "Hindustan Times",
+  "title": "African man makes 204-kg roti in Kenya, breaks world record previously held by an Indian group",
+  "url": "https://www.hindustantimes.com/trending/african-man-makes-204-kg-roti-in-kenya-breaks-world-record-previously-held-by-an-indian-group-101797904167848.html",
+  "event": "kenya-world-record-roti"
+ },
+ {
+  "date": "2026-12-22",
+  "source": "Hindustan Times",
+  "title": "US man buried up to his chin inside industrial silo rescued after nine-hour operation",
+  "url": "https://www.hindustantimes.com/trending/us-man-buried-up-to-his-chin-inside-industrial-silo-rescued-after-nine-hour-operation-101797834702507.html",
+  "event": "us-man-trapped-silo-rescue"
+ },
+ {
+  "date": "2026-12-22",
+  "source": "Daily Star",
+  "title": "Man who 'married' hologram of fictional pop star, 16, awarded 'Medal of Honour'",
+  "url": "https://www.dailystar.co.uk/news/world-news/man-who-married-hologram-fictional-37998555",
+  "event": "japan-hologram-marriage"
  }
 ]

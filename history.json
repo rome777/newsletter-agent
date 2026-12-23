@@ -1,40 +1,5 @@
 [
  {
-  "date": "2026-12-08",
-  "source": "Hindustan Times",
-  "title": "US woman allegedly faked cancer for years, collected $200,000 from friends and family for treatment",
-  "url": "https://www.hindustantimes.com/trending/us/us-woman-allegedly-faked-cancer-for-years-collected-200-000-from-friends-and-family-for-treatment-101796647864545.html",
-  "event": "us-fake-cancer-fraud"
- },
- {
-  "date": "2026-12-08",
-  "source": "서울신문",
-  "title": "친구들은 다 화려한 파티하는데…아빠 쓰레기차 앞에서 생일 축하한 15세女 ‘감동 사연’ [월드픽]",
-  "url": "https://www.seoul.co.kr/news/newsView.php?id=20261208500010",
-  "event": "mexico-birthday-trash-truck"
- },
- {
-  "date": "2026-12-08",
-  "source": "Hindustan Times",
-  "title": "Dutch man embarks on hitchhiking journey from England to North Korea because it ‘sounded kind of funny’",
-  "url": "https://www.hindustantimes.com/trending/dutch-man-embarks-on-hitchhiking-journey-from-england-to-north-korea-because-it-sounded-kind-of-funny-101796660031425.html",
-  "event": "netherlands-hitchhiking-north-korea"
- },
- {
-  "date": "2026-12-08",
-  "source": "Vice",
-  "title": "42,000 Years Ago, Humans Were Taking Wallabies on Ocean Voyages (And Scientists Think They Know Why)",
-  "url": "https://www.vice.com/en/article/42000-years-ago-humans-were-taking-wallabies-on-ocean-voyages-and-scientists-think-they-know-why/",
-  "event": "prehistoric-wallaby-voyage"
- },
- {
-  "date": "2026-12-08",
-  "source": "Vice",
-  "title": "4 Prehistoric Animals That Sound Completely Made Up (But Actually Existed)",
-  "url": "https://www.vice.com/en/article/4-prehistoric-animals-that-sound-completely-made-up-but-actually-existed/",
-  "event": "prehistoric-animals"
- },
- {
   "date": "2026-12-09",
   "source": "Hindustan Times",
   "title": "Man gets 34 years to life for starting Park Fire, largest arson blaze in California history",
@@ -460,5 +425,40 @@
   "title": "Man who 'married' hologram of fictional pop star, 16, awarded 'Medal of Honour'",
   "url": "https://www.dailystar.co.uk/news/world-news/man-who-married-hologram-fictional-37998555",
   "event": "japan-hologram-marriage"
+ },
+ {
+  "date": "2026-12-23",
+  "source": "서울신문",
+  "title": "돌진하는 상어와 ‘맨손 사투’…털끝하나 안 다친 강심장 64세男 [월드픽]",
+  "url": "https://www.seoul.co.kr/news/newsView.php?id=20261222500204",
+  "event": "australia-shark-attack-2024"
+ },
+ {
+  "date": "2026-12-23",
+  "source": "서울신문",
+  "title": "“포켓몬 카드 15상자 발견, 저희가 살게요”…유품 정리하던 청소업체 ‘잭팟’[월드픽]",
+  "url": "https://www.seoul.co.kr/news/newsView.php?id=20261222500159",
+  "event": "japan-pokemon-card-discovery-2024"
+ },
+ {
+  "date": "2026-12-23",
+  "source": "Good News Network",
+  "title": "Three Fifth Graders Raise More Than $4,500 for Their Teacher After Her Husband’s Brain Cancer Diagnosis",
+  "url": "https://www.goodnewsnetwork.org/utah-fifth-graders-hot-chocolate-stand-teacher/",
+  "event": "utah-fifth-graders-fundraiser-2024"
+ },
+ {
+  "date": "2026-12-23",
+  "source": "Hindustan Times",
+  "title": "Indian-American founder accuses influencers of leaving fake 1-star reviews to ‘destroy’ his business",
+  "url": "https://www.hindustantimes.com/trending/us/indianamerican-founder-accuses-influencers-of-leaving-fake-1-star-reviews-to-destroy-his-business-101797945321450.html",
+  "event": "indian-american-business-fake-reviews-2024"
+ },
+ {
+  "date": "2026-12-23",
+  "source": "Daily Star",
+  "title": "'I explored the deepest place on Earth and discovered something extraordinary'",
+  "url": "https://www.dailystar.co.uk/news/weird-news/i-explored-deepest-place-earth-38004417",
+  "event": "deep-sea-exploration-2024"
  }
 ]

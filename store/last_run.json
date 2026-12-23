@@ -1,374 +1,370 @@
 {
-  "at": "2026-12-22T11:54:05",
+  "at": "2026-12-23T10:47:19",
   "sent": "sent",
   "log": [
-    "① 수집   24시간 time window · 59건 · 소스 7곳 · 응답 없음 ['Indian Express'] · 0건 ['Metro']",
-    "② 선별   59 → 홍보 제외 57 → 라벨 제외 32 → 예선 2조 16 → 5건 + 예비 3",
-    "   선정 [Good News Network] Non-Verbal Autistic Man Recycles 1 Million Cans an — 호주의 자폐인이 100만 개 이상의 캔과 병을 재활용해 자선기금을 모은 감동적인 실화로, 긍정적이고 훈훈한 이야기라 독자층에 적합함.",
-    "   선정 [Good News Network] Barber’s Custom Hairpieces Help Over 200 Kids Recl — 브라질 이발사가 부상당한 아이들에게 맞춤 가발을 만들어 자신감을 되찾게 해주는 훈훈한 이야기로, 직장인 독자들이 가볍게 읽기 좋음.",
-    "   선정 [Hindustan Times] African man makes 204-kg roti in Kenya, breaks wor — 케냐 남성이 세계 최대 로티를 만들어 세계 기록을 깬 신기한 실화로, '진짜?' 소리가 나올 만한 흥미로운 이야기임.",
-    "   선정 [Hindustan Times] US man buried up to his chin inside industrial sil — 미국에서 남성이 산업용 사일로에 갇혀 9시간 만에 구조된 실제 사건으로, 긴박하면서도 신기한 이야기라 흥미를 끌기에 충분함.",
-    "   선정 [Daily Star] Man who 'married' hologram of fictional pop star,  — 일본에서 실제로 일어난 독특한 사건으로, 가상의 팝스타 홀로그램과 결혼한 남성이 훈훈하거나 신기한 이야기로 남에게 말해주기 좋음.",
-    "   예비 [Vice] Jason Momoa Ranks This Moment From Black Sabbath’s — 유명 배우 제이슨 모모아가 블랙 사바스 마지막 콘서트에서 소개한 경험을 자신의 자녀 출산과 비교한 흥미로운 이야기로, 대중문화에 관심 있는 독자에게 적합함.",
-    "   예비 [Daily Star] Model throws lavish Christmas party for her £15,00 — 실제로 일어난 독특하고 웃긴 사건으로, 영국에서 모델이 자신의 가슴을 위해 크리스마스 파티를 열었다는 내용이 명확히 나와 있어 흥미롭고 남에게 이야기하기 좋음.",
-    "   예비 [Vice] Hardcore Punk Band Reunites With Original Frontman — 영국의 하드코어 펑크 밴드가 15년 만에 원래 보컬리스트와 재결합한다는 소식은 국내 20~30대 직장인들이 점심시간에 가볍게 읽기 좋고, '진짜?'라는 반응을 이끌어낼 수 있으며, 누가 어디서 무엇을 했는지 명확하게 나와 있어 흥미롭다.",
+    "① 수집   24시간 time window · 64건 · 소스 7곳 · 응답 없음 ['Indian Express'] · 0건 ['Metro']",
+    "② 선별   64 → 이미 보냄 제외 63 → 홍보 제외 63 → 라벨 제외 38 → 예선 2조 16 → 5건 + 예비 3 · 같은 사건 1 · 최근 발행 1",
+    "   선정 [서울신문] 돌진하는 상어와 ‘맨손 사투’…털끝하나 안 다친 강심장 64세男 [월드픽] — 호주에서 60대 서퍼가 상어 공격을 맨손으로 막아내고 무사히 해안으로 돌아온 실제 사건으로, 오싹하고 신기하며 남에게 이야기하기 좋은 기사이다. 누가, 어디서, 무엇을 했는지 분명하다.",
+    "   선정 [서울신문] “포켓몬 카드 15상자 발견, 저희가 살게요”…유품 정리하던 청소업체 ‘잭팟’[월드픽] — 일본 청소업체가 고인의 유품에서 미개봉 포켓몬 카드 15상자를 발견해 해외 경매에서 큰 금액에 팔린 실제 사건으로, 신기하고 흥미로운 이야기이다. 누가, 어디서, 무엇을 했는지 명확하다.",
+    "   선정 [Good News Network] Three Fifth Graders Raise More Than $4,500 for The — 미국 유타의 5학년 학생들이 선생님의 가족을 위해 모금한 훈훈한 이야기로, 듣자마자 남에게 전하고 싶은 따뜻한 내용이다. 누가, 어디서, 무엇을 했는지 분명하다.",
+    "   선정 [Hindustan Times] Indian-American founder accuses influencers of lea — 인도계 미국인이 인플루언서들이 가짜 1성 리뷰를 남겨 사업을 망치려 한다고 고발한 실제 사건으로, 신기하고 흥미로운 이야기이다. 누가, 어디서, 무엇을 했는지 명확하다.",
+    "   선정 [Daily Star] 'I explored the deepest place on Earth and discove — 깊은 바다 탐험 중 기이한 생물을 발견한 탐험가의 이야기로, 신기하고 흥미로운 실제 사건이다. 누가, 어디서, 무엇을 했는지 분명하다.",
+    "   예비 [Vice] Portland Strippers Raise $70,000 for Hospitalized  — 포틀랜드 지역 스트리퍼들이 병원에 입원한 아이들을 위해 7만 달러를 모금했다는 사실이 신기하고 훈훈하다. 누가, 어디서, 무엇을 했는지가 명확하며, 직장인들이 점심시간에 읽기 좋은 따뜻한 이야기다.",
+    "   예비 [Good News Network] Ancient Forests Swallowed by the Ocean Have Become — 모잠비크 해안에 있던 고대 숲이 바다에 잠기면서 해양 생물로 가득 찬 '이탄 산호초'가 되었다는 자연의 신비로운 현상이다. 실제 발견된 사실로 신기하고 흥미로운 이야기다.",
+    "   예비 [Daily Star] Ex-PM David Cameron accidentally spends the night  — 전 영국 총리 데이비드 캐머런이 멕시코에서 가족 나들이 중 우연히 레슬링장에 하룻밤을 보내는 해프닝이 웃기고 흥미롭다. 누가, 어디서, 무엇을 했는지가 분명하다.",
     "④ 검수   8 → 5건",
     "⑤ 발행   5건 · sent"
   ],
   "selection": {
-    "candidates": 59,
-    "already_sent": [],
-    "promo": [
+    "candidates": 64,
+    "already_sent": [
       {
         "source": "Hindustan Times",
-        "title": "'I really cannot deal with it': North Wales woman calls police over giant spider near daughter's bedroom",
-        "url": "https://www.hindustantimes.com/trending/i-really-cannot-deal-with-it-north-wales-woman-calls-police-over-giant-spider-near-daughters-bedroom-101797823958115.html",
-        "kind": null
-      },
-      {
-        "source": "Vice",
-        "title": "Families Attending DaBaby’s Christmas Toy Giveaway Hit With $480 Towing Bills",
-        "url": "https://www.vice.com/en/article/families-attending-dababys-christmas-toy-giveaway-hit-with-480-towing-bills/",
+        "title": "African man makes 204-kg roti in Kenya, breaks world record previously held by an Indian group",
+        "url": "https://www.hindustantimes.com/trending/african-man-makes-204-kg-roti-in-kenya-breaks-world-record-previously-held-by-an-indian-group-101797904167848.html",
         "kind": null
       }
     ],
+    "promo": [],
     "labels": {
-      "비극·범죄": 9,
-      "사람·도전": 16,
-      "일반 뉴스": 20,
-      "음식·물건": 1,
-      "발견·장소": 3,
-      "연예·운세": 7,
-      "기타": 1
+      "사람·도전": 20,
+      "일반 뉴스": 22,
+      "비극·범죄": 10,
+      "발견·장소": 5,
+      "연예·운세": 1,
+      "기타": 2,
+      "법·행정": 1,
+      "동물": 1,
+      "음식·물건": 1
     },
     "label_dropped": [
       {
-        "source": "Hindustan Times",
-        "title": "Left behind in auto, returned in an hour: Dehradun Police reunite student with iPhone 18 Pro",
-        "url": "https://www.hindustantimes.com/trending/left-behind-in-auto-returned-in-an-hour-dehradun-police-reunite-student-with-iphone-18-pro-101797906735479.html",
+        "source": "Daily Star",
+        "title": "Xbox Live network down as GTA6 players hit by outage - 'why did I take time off'",
+        "url": "https://www.dailystar.co.uk/news/latest-news/breaking-xbox-live-network-down-38003219",
         "kind": "일반 뉴스",
         "result": "버림(일반 뉴스)"
       },
       {
         "source": "Hindustan Times",
-        "title": "Prince Harry and Meghan fly commercial from London to US for Christmas: report",
-        "url": "https://www.hindustantimes.com/trending/prince-harry-and-meghan-fly-commercial-from-london-to-us-for-christmas-report-101797867672840.html",
+        "title": "Airtel customer care’s comment on PM Modi’s tweet baffles the internet: 'Is this a joke'",
+        "url": "https://www.hindustantimes.com/trending/airtel-customer-care-s-comment-on-pm-modi-s-tweet-baffles-the-internet-is-this-a-joke-101797989387120.html",
         "kind": "일반 뉴스",
         "result": "버림(일반 뉴스)"
       },
       {
         "source": "Hindustan Times",
-        "title": "OYO’s Ritesh Agarwal reflects on journey from cleaning hotel rooms to leading a $2.8 billion company",
-        "url": "https://www.hindustantimes.com/trending/oyos-ritesh-agarwal-reflects-on-journey-from-cleaning-hotel-rooms-to-leading-a-2-8-billion-company-101797862599014.html",
+        "title": "Japan to raise Emperor Naruhito’s family allowance for first time in 30 years",
+        "url": "https://www.hindustantimes.com/trending/japan-to-raise-emperor-naruhito-s-family-allowance-for-first-time-in-30-years-101797940312451.html",
         "kind": "일반 뉴스",
         "result": "버림(일반 뉴스)"
       },
       {
         "source": "Hindustan Times",
-        "title": "American content creator denied entry to Thailand after washing passport in washing machine",
-        "url": "https://www.hindustantimes.com/trending/american-content-creator-denied-entry-to-thailand-after-washing-passport-in-washing-machine-101797855985449.html",
+        "title": "Duolingo’s 2-week winter break for all employees ‘costs money’, but CEO says it’s worth it",
+        "url": "https://www.hindustantimes.com/trending/duolingos-2-week-winter-break-for-all-employees-costs-money-but-ceo-says-it-s-worth-it-101797935812764.html",
         "kind": "일반 뉴스",
         "result": "버림(일반 뉴스)"
       },
       {
         "source": "Hindustan Times",
-        "title": "Lufthansa responds to Indian CA who went hungry on 8-hour flight due to lack of vegetarian options",
-        "url": "https://www.hindustantimes.com/trending/lufthansa-responds-to-indian-ca-who-went-hungry-on-8-hour-flight-due-to-lack-of-vegetarian-options-101797846860865.html",
-        "kind": "일반 뉴스",
-        "result": "버림(일반 뉴스)"
-      },
-      {
-        "source": "Hindustan Times",
-        "title": "Cisco's Jeetu Patel responds to Neel Nanda's resignation from Google, raises concerns over AI safety",
-        "url": "https://www.hindustantimes.com/trending/ciscos-jeetu-patel-responds-to-neel-nandas-resignation-from-google-raises-concerns-over-ai-safety-101797844019079.html",
-        "kind": "일반 뉴스",
-        "result": "버림(일반 뉴스)"
-      },
-      {
-        "source": "Hindustan Times",
-        "title": "Anand Mahindra suggests ‘mandatory’ visit to 900-year-old Karnataka temple for manufacturing teams, Tourism Ministry reacts",
-        "url": "https://www.hindustantimes.com/trending/anand-mahindra-suggests-mandatory-visit-to-900-year-old-karnataka-temple-for-manufacturing-teams-tourism-ministry-reacts-101797841486623.html",
+        "title": "Italian island of Sicily to offer young residents up to €500 a month to stop them from leaving",
+        "url": "https://www.hindustantimes.com/trending/italian-island-of-sicily-to-offer-young-residents-up-to-500-a-month-to-stop-them-from-leaving-101797912506218.html",
         "kind": "일반 뉴스",
         "result": "버림(일반 뉴스)"
       },
       {
         "source": "Vice",
-        "title": "Nintendo Direct Zelda Movie – Start Time and How to Watch the First Look",
-        "url": "https://www.vice.com/en/article/nintendo-direct-zelda-movie-start-time-how-to-watch/",
+        "title": "How Well Does Prozac Work Over Time? Here’s What a New Review Found.",
+        "url": "https://www.vice.com/en/article/how-well-does-prozac-work-over-time-heres-what-a-new-review-found/",
         "kind": "일반 뉴스",
         "result": "버림(일반 뉴스)"
       },
       {
         "source": "Vice",
-        "title": "How to Unlock All 14 Magazine Hairstyles in GTA 6",
-        "url": "https://www.vice.com/en/article/how-to-unlock-all-14-magazine-hairstyles-in-gta-6/",
+        "title": "What Is Glemway? What to Know About the New Weight-Loss Shot From the Maker of Wegovy.",
+        "url": "https://www.vice.com/en/article/what-is-glemway-what-to-know-about-the-new-weight-loss-shot-from-the-maker-of-wegovy/",
         "kind": "일반 뉴스",
         "result": "버림(일반 뉴스)"
       },
       {
         "source": "Vice",
-        "title": "5 Cozy Steam Games for Anyone Who Needs a Break From the Holidays",
-        "url": "https://www.vice.com/en/article/5-cozy-steam-games-for-anyone-who-needs-a-break-from-the-holidays/",
-        "kind": "일반 뉴스",
-        "result": "버림(일반 뉴스)"
-      },
-      {
-        "source": "Vice",
-        "title": "The ‘BioShock’ Remake Is Bringing Back That Lighthouse. Here’s a New Look.",
-        "url": "https://www.vice.com/en/article/the-bioshock-remake-is-bringing-back-that-lighthouse-heres-a-new-look/",
-        "kind": "일반 뉴스",
-        "result": "버림(일반 뉴스)"
-      },
-      {
-        "source": "Good News Network",
-        "title": "Solar Panels Power Ohio Water Treatment Plant While Floating on its Reservoir",
-        "url": "https://www.goodnewsnetwork.org/solar-panels-power-ohio-water-treatment-plant-while-floating-on-its-reservoir/",
+        "title": "How ‘Red Dead Redemption 2’ Inspired Exploration in ‘The Witcher 4’",
+        "url": "https://www.vice.com/en/article/how-red-dead-redemption-2-inspired-exploration-in-the-witcher-4/",
         "kind": "일반 뉴스",
         "result": "버림(일반 뉴스)"
       },
       {
         "source": "서울신문",
-        "title": "이란 “미국이 영공 침범…미군 쿠웨이트 기지 공격”",
-        "url": "https://www.seoul.co.kr/news/newsView.php?id=20261222500021",
-        "kind": "일반 뉴스",
-        "result": "버림(일반 뉴스)"
-      },
-      {
-        "source": "서울신문",
-        "title": "英 700년 귀족 정치 몰아낸다?… 왕실 ‘헛기침’ 여당도 ‘손사래’[뉴스 프리즘]",
-        "url": "https://www.seoul.co.kr/news/newsView.php?id=20261222012007",
-        "kind": "일반 뉴스",
-        "result": "버림(일반 뉴스)"
-      },
-      {
-        "source": "서울신문",
-        "title": "전쟁에 발목 잡힌 미국 국방수권법… 65년 만에 연내 처리 무산",
-        "url": "https://www.seoul.co.kr/news/newsView.php?id=20261222012005",
-        "kind": "일반 뉴스",
-        "result": "버림(일반 뉴스)"
-      },
-      {
-        "source": "서울신문",
-        "title": "미국 항공모함 빠진 태평양, 中 랴오닝함 두달간 실전훈련",
-        "url": "https://www.seoul.co.kr/news/newsView.php?id=20261221500303",
-        "kind": "일반 뉴스",
-        "result": "버림(일반 뉴스)"
-      },
-      {
-        "source": "서울신문",
-        "title": "‘삼백’이 정원이 된다…상주 정원박람회 내년 10월 개최",
-        "url": "https://www.seoul.co.kr/news/newsView.php?id=20261222500012",
-        "kind": "발견·장소",
-        "result": "버림(국내)"
-      },
-      {
-        "source": "서울신문",
-        "title": "“옷 벗고 춤춰” “팬티 내리고 성행위 강요”… 남양주 군부대 가혹행위 피해자 최소 6명",
-        "url": "https://www.seoul.co.kr/news/newsView.php?id=20261222500011",
-        "kind": "비극·범죄",
-        "result": "버림(국내)"
-      },
-      {
-        "source": "서울신문",
-        "title": "6시간반 ‘밤샘 학생총회’…연대생 2714명 “탄핵 규탄”",
-        "url": "https://www.seoul.co.kr/news/newsView.php?id=20261222500008",
+        "title": "피자스쿨에 1년 구애한 英 록밴드, 경고받고 ‘오열’…‘깜짝 반전’ 있었다",
+        "url": "https://www.seoul.co.kr/news/newsView.php?id=20261223500022",
         "kind": "사람·도전",
         "result": "버림(국내)"
       },
       {
         "source": "서울신문",
-        "title": "[종합] 선원은 모두 구조됐지만… 제주 해상서 하루새 또·또 어선 화재",
-        "url": "https://www.seoul.co.kr/news/newsView.php?id=20261222500004",
+        "title": "“첫 명중, 100% 성공” 들뜬 젤렌스키…우크라, 독자 개발 탄도미사일로 러軍 때렸다 [배틀라인]",
+        "url": "https://www.seoul.co.kr/news/newsView.php?id=20261223500004",
+        "kind": "일반 뉴스",
+        "result": "버림(일반 뉴스)"
+      },
+      {
+        "source": "서울신문",
+        "title": "트럼프가 끝장낸 ‘아메리칸드림’… 美 이민 72년 만에 ‘마이너스’ [글로벌 인사이트]",
+        "url": "https://www.seoul.co.kr/news/newsView.php?id=20261223016001",
+        "kind": "일반 뉴스",
+        "result": "버림(일반 뉴스)"
+      },
+      {
+        "source": "서울신문",
+        "title": "미·이란 또 치고받았다… 중동 다시 전운",
+        "url": "https://www.seoul.co.kr/news/newsView.php?id=20261223014012",
+        "kind": "일반 뉴스",
+        "result": "버림(일반 뉴스)"
+      },
+      {
+        "source": "서울신문",
+        "title": "미국 “러와 안보 협정 맺어라” 유럽 “종전 전까지 어림없다”",
+        "url": "https://www.seoul.co.kr/news/newsView.php?id=20261223014008",
+        "kind": "일반 뉴스",
+        "result": "버림(일반 뉴스)"
+      },
+      {
+        "source": "서울신문",
+        "title": "“알바하다 정규직 됐다” 파격 전환…하루 4시간만 일해도 된다는 이곳",
+        "url": "https://www.seoul.co.kr/news/newsView.php?id=20261222500208",
+        "kind": "일반 뉴스",
+        "result": "버림(일반 뉴스)"
+      },
+      {
+        "source": "서울신문",
+        "title": "“대만 흔들고 中 관영매체가 받아썼다”…中 여론 공작에 대만 NSC ‘예방적 반격’ 꺼냈다 [밀리터리노트]",
+        "url": "https://www.seoul.co.kr/news/newsView.php?id=20261222500122",
+        "kind": "일반 뉴스",
+        "result": "버림(일반 뉴스)"
+      },
+      {
+        "source": "서울신문",
+        "title": "칠곡 경부고속도로 부산 방향 화물차 3대 추돌…2개 차로 차단·정체",
+        "url": "https://www.seoul.co.kr/news/newsView.php?id=20261223500011",
         "kind": "비극·범죄",
         "result": "버림(국내)"
       },
       {
         "source": "서울신문",
-        "title": "1시간도 안 돼 정족수…연세대 ‘曺 탄핵 규탄’ 3767명 운집",
-        "url": "https://www.seoul.co.kr/news/newsView.php?id=20261222500003",
-        "kind": "사람·도전",
+        "title": "1200억 다단계 사기 일망타진 경찰 ‘대한민국 공무원상’",
+        "url": "https://www.seoul.co.kr/news/newsView.php?id=20261223023009",
+        "kind": "비극·범죄",
         "result": "버림(국내)"
       },
       {
         "source": "서울신문",
-        "title": "GTX 삼성역 ‘철근 누락’ 철거 대신 전면 보강",
-        "url": "https://www.seoul.co.kr/news/newsView.php?id=20261222010004",
+        "title": "기둥 뜯고 통 유리창… ‘91년 역사’ 목포 문화유산 말소",
+        "url": "https://www.seoul.co.kr/news/newsView.php?id=20261223010006",
         "kind": "일반 뉴스",
         "result": "버림(일반 뉴스)"
       },
       {
         "source": "서울신문",
-        "title": "한수원, 안심가로등·청년 창업 등 ‘지역 상생’",
-        "url": "https://www.seoul.co.kr/news/newsView.php?id=20261222023006",
+        "title": "삶의 끝맺음도 내가 미리 정한다… 말기 환자 ‘사전 돌봄’ 추진",
+        "url": "https://www.seoul.co.kr/news/newsView.php?id=20261223010005",
         "kind": "일반 뉴스",
         "result": "버림(일반 뉴스)"
       },
       {
         "source": "서울신문",
-        "title": "현대제철, ‘함께 하는 미래’ 지역사회공헌 박차",
-        "url": "https://www.seoul.co.kr/news/newsView.php?id=20261222023005",
+        "title": "내년 장기요양보험료 월평균 2만원 돌파… 고령화 가속에 3년 새 흑자 88% 줄었다",
+        "url": "https://www.seoul.co.kr/news/newsView.php?id=20261223008001",
         "kind": "일반 뉴스",
         "result": "버림(일반 뉴스)"
       },
       {
         "source": "서울신문",
-        "title": "롯데 60년·타워 10년 ‘더 카운트다운’ 불꽃쇼",
-        "url": "https://www.seoul.co.kr/news/newsView.php?id=20261222023004",
+        "title": "탄핵심판 조기 종결 전례 없어… 권한쟁의 땐 무변론 각하 많아",
+        "url": "https://www.seoul.co.kr/news/newsView.php?id=20261223005001",
+        "kind": "일반 뉴스",
+        "result": "버림(일반 뉴스)"
+      },
+      {
+        "source": "서울신문",
+        "title": "AI, 똑똑할수록 멀어진다",
+        "url": "https://www.seoul.co.kr/news/newsView.php?id=20261223030001",
+        "kind": "일반 뉴스",
+        "result": "버림(일반 뉴스)"
+      },
+      {
+        "source": "서울신문",
+        "title": "100만원 빌려 월 1만원씩 상환… ‘금융 사다리’ 놓는다",
+        "url": "https://www.seoul.co.kr/news/newsView.php?id=20261223029002",
+        "kind": "일반 뉴스",
+        "result": "버림(일반 뉴스)"
+      },
+      {
+        "source": "서울신문",
+        "title": "삼양 수당재단, 가족돌봄 청소년 장학금 증액",
+        "url": "https://www.seoul.co.kr/news/newsView.php?id=20261223023008",
+        "kind": "일반 뉴스",
+        "result": "버림(일반 뉴스)"
+      },
+      {
+        "source": "서울신문",
+        "title": "반도체 훈풍을 일자리로… 239만명에 취업·훈련 기회 [2027 경제정책방향]",
+        "url": "https://www.seoul.co.kr/news/newsView.php?id=20261223006008",
         "kind": "일반 뉴스",
         "result": "버림(일반 뉴스)"
       }
     ],
     "heats": [
       {
-        "size": 16,
+        "size": 19,
         "picks": [
           {
-            "source": "Hindustan Times",
-            "title": "African man makes 204-kg roti in Kenya, breaks world record previously held by an Indian group",
-            "url": "https://www.hindustantimes.com/trending/african-man-makes-204-kg-roti-in-kenya-breaks-world-record-previously-held-by-an-indian-group-101797904167848.html",
-            "kind": "사람·도전",
-            "event": "kenya-roti-world-record",
-            "reason": "실제로 일어난 일이며, 아프리카 케냐에서 204kg 로티를 만들어 세계 기록을 깼다는 점이 신기하고 흥미로워 점심시간에 읽기 좋다.",
-            "result": "통과"
-          },
-          {
-            "source": "Daily Star",
-            "title": "Man who 'married' hologram of fictional pop star, 16, awarded 'Medal of Honour'",
-            "url": "https://www.dailystar.co.uk/news/world-news/man-who-married-hologram-fictional-37998555",
-            "kind": "사람·도전",
-            "event": "japan-hologram-marriage",
-            "reason": "일본에서 가상의 16세 팝스타 홀로그램과 결혼한 남성이 명예 훈장을 받았다는 독특하고 웃긴 이야기로, 국내 20~30대 직장인들이 흥미를 가질 만하다.",
+            "source": "서울신문",
+            "title": "“포켓몬 카드 15상자 발견, 저희가 살게요”…유품 정리하던 청소업체 ‘잭팟’[월드픽]",
+            "url": "https://www.seoul.co.kr/news/newsView.php?id=20261222500159",
+            "kind": "음식·물건",
+            "event": "japan-pokemon-card-discovery",
+            "reason": "일본에서 특수청소업체가 고령 집주인의 유품에서 미개봉 포켓몬 카드 15상자를 발견해 해외 경매에서 상자당 8000만원대에 팔린 사건은 실제로 일어난 일이며, 처음 들으면 '진짜?' 소리가 나오는 신기한 이야기다. 누가, 어디서, 무엇을 했는지가 명확히 나온다.",
             "result": "통과"
           },
           {
             "source": "Good News Network",
-            "title": "Non-Verbal Autistic Man Recycles 1 Million Cans and Bottles, Raising $32K for Charity",
-            "url": "https://www.goodnewsnetwork.org/non-verbal-autist-recycles-1-million-cans-and-bottles-raising-32k-for-charity/",
+            "title": "Three Fifth Graders Raise More Than $4,500 for Their Teacher After Her Husband’s Brain Cancer Diagnosis",
+            "url": "https://www.goodnewsnetwork.org/utah-fifth-graders-hot-chocolate-stand-teacher/",
             "kind": "사람·도전",
-            "event": "australia-autistic-recycling",
-            "reason": "호주에서 비언어 자폐인이 100만 개 이상의 캔과 병을 재활용해 자선기금을 모았다는 훈훈한 이야기로, 남에게 소개하고 싶은 감동적인 내용이다.",
+            "event": "us-fifth-graders-fundraiser",
+            "reason": "미국 유타주에서 5학년 학생들이 선생님의 가족을 위해 핫초코 판매로 4500달러 이상을 모금한 훈훈한 이야기로, 실제 사건이며 남에게 이야기해주고 싶은 따뜻한 내용이다.",
+            "result": "통과"
+          },
+          {
+            "source": "Vice",
+            "title": "Portland Strippers Raise $70,000 for Hospitalized Children in ‘Tatas for Toys’ Fundraiser",
+            "url": "https://www.vice.com/en/article/portland-strippers-raise-70000-for-hospitalized-children-in-tatas-for-toys-fundraiser/",
+            "kind": "사람·도전",
+            "event": "us-portland-strippers-fundraiser",
+            "reason": "포틀랜드 지역 스트리퍼들이 병원에 입원한 아이들을 위해 7만 달러를 모금한 실제 사건으로, 웃기고 훈훈한 이야기라 직장인 점심시간 읽기에 적합하다.",
             "result": "통과"
           },
           {
             "source": "Hindustan Times",
-            "title": "US man buried up to his chin inside industrial silo rescued after nine-hour operation",
-            "url": "https://www.hindustantimes.com/trending/us-man-buried-up-to-his-chin-inside-industrial-silo-rescued-after-nine-hour-operation-101797834702507.html",
+            "title": "US firefighters break through concrete wall to rescue puppy after its head gets stuck",
+            "url": "https://www.hindustantimes.com/trending/us/us-firefighters-break-through-concrete-wall-to-rescue-puppy-after-its-head-gets-stuck-101797931854803.html",
+            "kind": "사람·도전",
+            "event": "us-firefighters-puppy-rescue",
+            "reason": "미국에서 소방관들이 콘크리트 벽에 머리가 낀 강아지를 구출한 사건으로, 실제 일어난 일이며 오싹하거나 훈훈한 이야기로 남에게 말해주기 좋다.",
+            "result": "통과"
+          },
+          {
+            "source": "Daily Star",
+            "title": "'I explored the deepest place on Earth and discovered something extraordinary'",
+            "url": "https://www.dailystar.co.uk/news/weird-news/i-explored-deepest-place-earth-38004417",
+            "kind": "사람·도전",
+            "event": "deep-sea-explorer-discovery",
+            "reason": "한 탐험가가 지구에서 가장 깊은 곳을 탐험하며 신비한 생물을 발견한 이야기로, 실제 사건이며 신기하고 흥미로운 내용이다.",
+            "result": "통과"
+          },
+          {
+            "source": "Vice",
+            "title": "Man Sentenced After Attacking Workers at Two Stores With a Homemade Flamethrower",
+            "url": "https://www.vice.com/en/article/man-sentenced-after-attacking-workers-at-two-stores-with-a-homemade-flamethrower/",
             "kind": "비극·범죄",
-            "event": "us-silo-rescue",
-            "reason": "미국에서 산업용 사일로에 턱까지 묻힌 남성이 9시간 만에 구조된 실제 사건으로, 긴박하고 신기한 이야기라 흥미롭다.",
+            "event": "us-flamethrower-attack",
+            "reason": "미국에서 자작 화염방사기로 두 가게 직원을 공격한 남성이 유죄 판결을 받은 사건으로, 실제 일어난 일이며 처음 들으면 놀라운 이야기다.",
             "result": "통과"
           },
           {
-            "source": "Daily Star",
-            "title": "Boy, 3, 'died' in surgery and came back knowing things it was 'impossible for him to know'",
-            "url": "https://www.dailystar.co.uk/news/weird-news/three-year-old-boy-died-37982963",
-            "kind": "사람·도전",
-            "event": "us-boy-heaven-experience",
-            "reason": "미국에서 3세 소년이 수술 중 죽었다가 돌아와 불가능한 지식을 알게 되었다는 신기하고 오싹한 이야기로, 점심시간에 읽기 좋다.",
+            "source": "Vice",
+            "title": "Kanye West and Bianca Censori Sent Bloodied Fake Cow Head for Christmas by PETA",
+            "url": "https://www.vice.com/en/article/kanye-west-and-bianca-censori-sent-bloodied-fake-cow-head-for-christmas-by-peta/",
+            "kind": "연예·운세",
+            "event": "kanye-peta-bloodied-cow-head",
+            "reason": "카녜이 웨스트와 비앙카 센소리가 크리스마스에 PETA로부터 피 묻은 가짜 소 머리를 선물 받은 사건으로, 유명인 관련 실제 사건이며 웃기고 신기한 이야기다.",
             "result": "통과"
           },
           {
-            "source": "Good News Network",
-            "title": "Prague Reproduces Kindergarten Christmas Drawings as Festive Lights–12 in All",
-            "url": "https://www.goodnewsnetwork.org/prague-reproduces-kindergarten-christmas-drawings-as-festive-lights-12-in-all/",
-            "kind": "발견·장소",
-            "event": "prague-christmas-lights",
-            "reason": "체코 프라하에서 유치원생들의 크리스마스 그림을 축제 조명으로 재현한 훈훈하고 신기한 이야기로, 가볍게 읽기 좋다.",
-            "result": "통과"
-          },
-          {
-            "source": "Daily Star",
-            "title": "Model throws lavish Christmas party for her £15,000 boobs – 'my top employees'",
-            "url": "https://www.dailystar.co.uk/real-life/model-throws-lavish-christmas-party-38000140",
-            "kind": "사람·도전",
-            "event": "uk-model-christmas-party",
-            "reason": "영국 모델이 1만 5천 파운드짜리 가슴을 위해 호화로운 크리스마스 파티를 열었다는 웃긴 이야기로, 가볍게 읽기 좋다.",
-            "result": "통과"
-          },
-          {
-            "source": "Hindustan Times",
-            "title": "Odisha’s Koraput Coffee enters Guinness World Records with a display made of 5.43 lakh coffee beans",
-            "url": "https://www.hindustantimes.com/trending/odishas-koraput-coffee-enters-guinness-world-records-with-a-display-made-of-5-43-lakh-coffee-beans-101797823394709.html",
-            "kind": "사람·도전",
-            "event": "india-coffee-world-record",
-            "reason": "인도 오디샤에서 54만 3천 개 커피콩으로 세계 기록을 세운 실제 사건으로, 신기하고 흥미로운 이야기다.",
+            "source": "서울신문",
+            "title": "20대 한국인 남성, 일본서 체포…“죽이겠다” 협박에 전화 600통 ‘전 여친 스토킹’",
+            "url": "https://www.seoul.co.kr/news/newsView.php?id=20261222500277",
+            "kind": "비극·범죄",
+            "event": "japan-korean-stalking-arrest",
+            "reason": "일본에서 한국인 남성이 전 여자친구를 600회 이상 협박하며 스토킹하다 체포된 사건으로, 실제 일어난 일이며 누가, 어디서, 무엇을 했는지가 분명히 나온다.",
             "result": "통과"
           }
         ]
       },
       {
-        "size": 16,
+        "size": 19,
         "picks": [
           {
-            "source": "Good News Network",
-            "title": "Singing Amazon Driver Receives More than $5,000 After Viral Video",
-            "url": "https://www.goodnewsnetwork.org/singing-amazon-driver-amos-jackson-5170-christmas-surprise/",
-            "kind": "사람·도전",
-            "event": "amazon-driver-viral-song-georgia",
-            "reason": "아마존 배달원이 크리스마스 캐롤을 부르는 영상이 가족의 초인종 카메라에 찍혀 화제가 되었고, 이로 인해 5,000달러 이상의 기부금을 받았다는 훈훈한 이야기로, 누가 어디서 무엇을 했는지가 명확하며, 듣자마자 '진짜?'라는 반응이 나올 수 있다.",
-            "result": "통과"
-          },
-          {
-            "source": "Good News Network",
-            "title": "Barber’s Custom Hairpieces Help Over 200 Kids Reclaim Confidence After Injuries",
-            "url": "https://www.goodnewsnetwork.org/barbers-custom-hairpieces-help-over-200-kids-reclaim-confidence-after-injuries/",
-            "kind": "사람·도전",
-            "event": "brazil-barber-custom-hairpieces",
-            "reason": "브라질의 이발사가 부상당한 아이들에게 맞춤 가발을 만들어 자신감을 되찾게 해준다는 훈훈한 이야기로, 누가 어디서 무엇을 했는지가 분명하며, 직장인들이 점심시간에 읽기 좋은 감동적인 내용이다.",
-            "result": "통과"
-          },
-          {
-            "source": "Hindustan Times",
-            "title": "Flydubai pilot Smit Machchhar visits Abu Dhabi temple in first appearance after recovery",
-            "url": "https://www.hindustantimes.com/trending/flydubai-pilot-smit-machchhar-visits-abu-dhabi-temple-in-first-appearance-after-recovery-101797838333855.html",
-            "kind": "사람·도전",
-            "event": "flydubai-pilot-recovery-abu-dhabi",
-            "reason": "플라이두바이 조종사가 조종석 공격 후 회복하여 아부다비 힌두 사원을 방문한 첫 공식 모습이라는 신기한 사건으로, 누가 어디서 무엇을 했는지가 명확하다.",
-            "result": "통과"
-          },
-          {
-            "source": "Vice",
-            "title": "Hardcore Punk Band Reunites With Original Frontman After 15 Years Apart",
-            "url": "https://www.vice.com/en/article/hardcore-punk-band-reunites-with-original-frontman-after-15-years-apart/",
-            "kind": "연예·운세",
-            "event": "gallows-band-reunion",
-            "reason": "영국 하드코어 펑크 밴드가 15년 만에 원래 보컬리스트와 재결합했다는 음악계의 흥미로운 소식으로, 누가 어디서 무엇을 했는지가 분명하며, 젊은 직장인들이 흥미를 가질 만하다.",
-            "result": "통과"
-          },
-          {
-            "source": "Vice",
-            "title": "Jason Momoa Ranks This Moment From Black Sabbath’s Final Concert Alongside the Birth of His Children",
-            "url": "https://www.vice.com/en/article/jason-momoa-ranks-this-moment-from-black-sabbaths-final-concert-alongside-the-birth-of-his-children/",
-            "kind": "연예·운세",
-            "event": "jason-momoa-black-sabbath-final-concert",
-            "reason": "제이슨 모모아가 블랙 사바스의 마지막 콘서트에서 소개하는 특별한 순간을 자신의 자녀 출생과 비교했다는 신기하고 흥미로운 이야기로, 누가 어디서 무엇을 했는지가 명확하다.",
-            "result": "통과"
-          },
-          {
-            "source": "Hindustan Times",
-            "title": "Bihar's Barabar and Nagarjuni caves added to UNESCO World Heritage Tentative List",
-            "url": "https://www.hindustantimes.com/trending/bihars-barabar-and-nagarjuni-caves-added-to-unesco-world-heritage-tentative-list-101797848470537.html",
+            "source": "서울신문",
+            "title": "다이아 원석이 땅에 ‘데굴데굴’…3만7천개 쏟아진 이곳, 또 3.82캐럿 횡재 [월드픽]",
+            "url": "https://www.seoul.co.kr/news/newsView.php?id=20261222500176",
             "kind": "발견·장소",
-            "event": "india-bihar-caves-unesco",
-            "reason": "인도 비하르 주의 고대 동굴들이 유네스코 세계문화유산 잠정 목록에 올랐다는 신기한 문화유산 소식으로, 누가 어디서 무엇을 했는지가 분명하다.",
+            "event": "usa-arkansas-diamond-finding",
+            "reason": "미국 아칸소 주립공원에서 가족이 3.82캐럿 다이아몬드를 발견한 실제 사건으로, '진짜?' 소리가 나올 만큼 신기하고 훈훈한 이야기이며, 누가 어디서 무엇을 했는지 명확하다.",
             "result": "통과"
           },
           {
-            "source": "Hindustan Times",
-            "title": "Bengaluru woman quits Big 4 company within 30 days of joining",
-            "url": "https://www.hindustantimes.com/trending/bengaluru-woman-quits-kpmg-within-30-days-of-joining-says-i-dont-regret-it-101797821294160.html",
-            "kind": "사람·도전",
-            "event": "bengaluru-woman-quits-big4",
-            "reason": "인도 벵갈루루의 한 여성이 빅4 회사에 입사 후 30일 만에 퇴사한 경험담으로, 누가 어디서 무엇을 했는지가 명확하며, 직장인 독자들이 공감할 만한 이야기다.",
+            "source": "서울신문",
+            "title": "돌진하는 상어와 ‘맨손 사투’…털끝하나 안 다친 강심장 64세男 [월드픽]",
+            "url": "https://www.seoul.co.kr/news/newsView.php?id=20261222500204",
+            "kind": "동물",
+            "event": "australia-shark-attack-survival",
+            "reason": "호주에서 60대 서퍼가 상어 공격을 맨손으로 막아내고 무사히 해안에 도착한 실제 사건으로, 오싹하고 놀라운 이야기이며 누가 어디서 무엇을 했는지 분명하다.",
             "result": "통과"
           },
           {
             "source": "Good News Network",
-            "title": "Good News in History, December 21",
-            "url": "https://www.goodnewsnetwork.org/events061221/",
-            "kind": "기타",
-            "event": "winter-solstice-history",
-            "reason": "12월 21일 동지에 관한 역사적이고 신기한 사실을 소개하는 내용으로, 가볍게 읽기 좋고 누가 어디서 무엇을 했는지가 명확한 일반적인 좋은 소식이다.",
+            "title": "A Faint Cry Led Rescuers to Lost Boy Who Survived a Freezing Arizona Mountain Night",
+            "url": "https://www.goodnewsnetwork.org/6-yo-found-alive-after-spending-a-freezing-night-alone-lost-in-the-arizona-high-desert/",
+            "kind": "사람·도전",
+            "event": "usa-arizona-boy-rescue",
+            "reason": "미국 애리조나에서 6세 소년이 추운 산에서 홀로 밤을 보내고 구조된 실제 사건으로, 훈훈하고 신기한 이야기이며 누가 어디서 무엇을 했는지 명확하다.",
+            "result": "통과"
+          },
+          {
+            "source": "Daily Star",
+            "title": "Ex-PM David Cameron accidentally spends the night at Mexican wrestling",
+            "url": "https://www.dailystar.co.uk/sport/other-sports/ex-pm-david-cameron-accidentally-38004226",
+            "kind": "사람·도전",
+            "event": "mexico-david-cameron-wrestling-night",
+            "reason": "전 영국 총리가 멕시코에서 가족과 함께 레슬링장에 하룻밤을 보내는 해프닝으로, 웃기고 신기한 이야기이며 누가 어디서 무엇을 했는지 분명하다.",
+            "result": "통과"
+          },
+          {
+            "source": "Hindustan Times",
+            "title": "Indian-American founder accuses influencers of leaving fake 1-star reviews to ‘destroy’ his business",
+            "url": "https://www.hindustantimes.com/trending/us/indianamerican-founder-accuses-influencers-of-leaving-fake-1-star-reviews-to-destroy-his-business-101797945321450.html",
+            "kind": "비극·범죄",
+            "event": "usa-indian-american-business-fake-reviews",
+            "reason": "인도계 미국인이 인플루언서들이 가짜 별점 리뷰로 사업을 망치려 한다고 고발한 실제 사건으로, 신기하고 남에게 말해주기 좋은 이야기이며 누가 어디서 무엇을 했는지 명확하다.",
+            "result": "통과"
+          },
+          {
+            "source": "Good News Network",
+            "title": "Ancient Forests Swallowed by the Ocean Have Become ‘Peat Reefs’ Teeming with Marine Life",
+            "url": "https://www.goodnewsnetwork.org/ancient-forests-swallowed-by-the-ocean-have-become-peat-reefs-teeming-with-marine-life/",
+            "kind": "발견·장소",
+            "event": "mozambique-ancient-forests-peat-reefs",
+            "reason": "모잠비크 해안의 고대 숲이 바다에 잠기면서 해양 생물 다양성이 풍부한 이탄 암초가 된 사실이 밝혀진 신기한 자연 현상으로, 누가 어디서 무엇을 했는지 분명하다.",
+            "result": "통과"
+          },
+          {
+            "source": "Hindustan Times",
+            "title": "Scientists identify new dinosaur species with short arms and remarkably well-preserved ‘killing claw’ from Mongolia",
+            "url": "https://www.hindustantimes.com/trending/scientists-identify-new-dinosaur-species-with-short-arms-and-remarkably-well-preserved-killing-claw-from-mongolia-101797916378844.html",
+            "kind": "발견·장소",
+            "event": "mongolia-new-dinosaur-species",
+            "reason": "몽골에서 새로운 공룡 종이 발견된 과학적 사실로, 신기하고 흥미로운 이야기이며 누가 어디서 무엇을 했는지 명확하다.",
+            "result": "통과"
+          },
+          {
+            "source": "Vice",
+            "title": "Founding Bassist of Influential 80s Rock Band Beloved by Taylor Swift and The 1975 Dies at 74",
+            "url": "https://www.vice.com/en/article/founding-bassist-of-influential-80s-rock-band-beloved-by-taylor-swift-and-the-1975-dies-at-74/",
+            "kind": "비극·범죄",
+            "event": "uk-rock-bassist-death",
+            "reason": "영국의 영향력 있는 80년대 록 밴드 베이시스트가 74세로 사망한 실제 사건으로, 음악 팬들에게 흥미로운 이야기이며 누가 어디서 무엇을 했는지 분명하다.",
             "result": "통과"
           }
         ]
@@ -377,187 +373,193 @@
     "final": [
       {
         "source": "Good News Network",
-        "title": "Non-Verbal Autistic Man Recycles 1 Million Cans and Bottles, Raising $32K for Charity",
-        "url": "https://www.goodnewsnetwork.org/non-verbal-autist-recycles-1-million-cans-and-bottles-raising-32k-for-charity/",
+        "title": "A Faint Cry Led Rescuers to Lost Boy Who Survived a Freezing Arizona Mountain Night",
+        "url": "https://www.goodnewsnetwork.org/6-yo-found-alive-after-spending-a-freezing-night-alone-lost-in-the-arizona-high-desert/",
         "kind": "사람·도전",
-        "event": "australia-autistic-recycling-charity",
-        "reason": "호주의 자폐인이 100만 개 이상의 캔과 병을 재활용해 자선기금을 모은 감동적인 실화로, 긍정적이고 훈훈한 이야기라 독자층에 적합함.",
+        "event": "arizona-boy-rescue-2024",
+        "reason": "6세 소년이 아리조나 산에서 한밤중에 홀로 추위 속에서 살아남아 구조된 실제 사건으로, 듣자마자 '진짜?'라는 반응이 나올 만큼 놀랍고 훈훈한 이야기이다. 누가, 어디서, 무엇을 했는지 명확히 나온다.",
+        "result": "최근 발행"
+      },
+      {
+        "source": "서울신문",
+        "title": "돌진하는 상어와 ‘맨손 사투’…털끝하나 안 다친 강심장 64세男 [월드픽]",
+        "url": "https://www.seoul.co.kr/news/newsView.php?id=20261222500204",
+        "kind": "동물",
+        "event": "australia-shark-attack-2024",
+        "reason": "호주에서 60대 서퍼가 상어 공격을 맨손으로 막아내고 무사히 해안으로 돌아온 실제 사건으로, 오싹하고 신기하며 남에게 이야기하기 좋은 기사이다. 누가, 어디서, 무엇을 했는지 분명하다.",
+        "result": "선정"
+      },
+      {
+        "source": "서울신문",
+        "title": "“포켓몬 카드 15상자 발견, 저희가 살게요”…유품 정리하던 청소업체 ‘잭팟’[월드픽]",
+        "url": "https://www.seoul.co.kr/news/newsView.php?id=20261222500159",
+        "kind": "음식·물건",
+        "event": "japan-pokemon-card-discovery-2024",
+        "reason": "일본 청소업체가 고인의 유품에서 미개봉 포켓몬 카드 15상자를 발견해 해외 경매에서 큰 금액에 팔린 실제 사건으로, 신기하고 흥미로운 이야기이다. 누가, 어디서, 무엇을 했는지 명확하다.",
         "result": "선정"
       },
       {
         "source": "Good News Network",
-        "title": "Barber’s Custom Hairpieces Help Over 200 Kids Reclaim Confidence After Injuries",
-        "url": "https://www.goodnewsnetwork.org/barbers-custom-hairpieces-help-over-200-kids-reclaim-confidence-after-injuries/",
+        "title": "Three Fifth Graders Raise More Than $4,500 for Their Teacher After Her Husband’s Brain Cancer Diagnosis",
+        "url": "https://www.goodnewsnetwork.org/utah-fifth-graders-hot-chocolate-stand-teacher/",
         "kind": "사람·도전",
-        "event": "brazil-barber-custom-hairpieces",
-        "reason": "브라질 이발사가 부상당한 아이들에게 맞춤 가발을 만들어 자신감을 되찾게 해주는 훈훈한 이야기로, 직장인 독자들이 가볍게 읽기 좋음.",
+        "event": "utah-fifth-graders-fundraiser-2024",
+        "reason": "미국 유타의 5학년 학생들이 선생님의 가족을 위해 모금한 훈훈한 이야기로, 듣자마자 남에게 전하고 싶은 따뜻한 내용이다. 누가, 어디서, 무엇을 했는지 분명하다.",
         "result": "선정"
       },
       {
         "source": "Hindustan Times",
-        "title": "African man makes 204-kg roti in Kenya, breaks world record previously held by an Indian group",
-        "url": "https://www.hindustantimes.com/trending/african-man-makes-204-kg-roti-in-kenya-breaks-world-record-previously-held-by-an-indian-group-101797904167848.html",
-        "kind": "사람·도전",
-        "event": "kenya-world-record-roti",
-        "reason": "케냐 남성이 세계 최대 로티를 만들어 세계 기록을 깬 신기한 실화로, '진짜?' 소리가 나올 만한 흥미로운 이야기임.",
-        "result": "선정"
-      },
-      {
-        "source": "Hindustan Times",
-        "title": "US man buried up to his chin inside industrial silo rescued after nine-hour operation",
-        "url": "https://www.hindustantimes.com/trending/us-man-buried-up-to-his-chin-inside-industrial-silo-rescued-after-nine-hour-operation-101797834702507.html",
+        "title": "Indian-American founder accuses influencers of leaving fake 1-star reviews to ‘destroy’ his business",
+        "url": "https://www.hindustantimes.com/trending/us/indianamerican-founder-accuses-influencers-of-leaving-fake-1-star-reviews-to-destroy-his-business-101797945321450.html",
         "kind": "비극·범죄",
-        "event": "us-man-trapped-silo-rescue",
-        "reason": "미국에서 남성이 산업용 사일로에 갇혀 9시간 만에 구조된 실제 사건으로, 긴박하면서도 신기한 이야기라 흥미를 끌기에 충분함.",
+        "event": "indian-american-business-fake-reviews-2024",
+        "reason": "인도계 미국인이 인플루언서들이 가짜 1성 리뷰를 남겨 사업을 망치려 한다고 고발한 실제 사건으로, 신기하고 흥미로운 이야기이다. 누가, 어디서, 무엇을 했는지 명확하다.",
         "result": "선정"
       },
       {
-        "source": "Daily Star",
-        "title": "Man who 'married' hologram of fictional pop star, 16, awarded 'Medal of Honour'",
-        "url": "https://www.dailystar.co.uk/news/world-news/man-who-married-hologram-fictional-37998555",
+        "source": "Hindustan Times",
+        "title": "US firefighters break through concrete wall to rescue puppy after its head gets stuck",
+        "url": "https://www.hindustantimes.com/trending/us/us-firefighters-break-through-concrete-wall-to-rescue-puppy-after-its-head-gets-stuck-101797931854803.html",
         "kind": "사람·도전",
-        "event": "japan-hologram-marriage",
-        "reason": "일본에서 실제로 일어난 독특한 사건으로, 가상의 팝스타 홀로그램과 결혼한 남성이 훈훈하거나 신기한 이야기로 남에게 말해주기 좋음.",
-        "result": "선정"
+        "event": "arizona-puppy-rescue-2024",
+        "reason": "미국 아리조나에서 소방관들이 머리가 끼인 강아지를 구조한 실제 사건으로, 귀엽고 훈훈하며 남에게 이야기하기 좋은 기사이다. 누가, 어디서, 무엇을 했는지 분명하다.",
+        "result": "같은 사건"
       },
       {
-        "source": "Vice",
-        "title": "Jason Momoa Ranks This Moment From Black Sabbath’s Final Concert Alongside the Birth of His Children",
-        "url": "https://www.vice.com/en/article/jason-momoa-ranks-this-moment-from-black-sabbaths-final-concert-alongside-the-birth-of-his-children/",
-        "kind": "연예·운세",
-        "event": "jason-momoa-black-sabbath",
-        "reason": "유명 배우 제이슨 모모아가 블랙 사바스 마지막 콘서트에서 소개한 경험을 자신의 자녀 출산과 비교한 흥미로운 이야기로, 대중문화에 관심 있는 독자에게 적합함.",
-        "result": "예비"
-      },
-      {
-        "source": "Good News Network",
-        "title": "Prague Reproduces Kindergarten Christmas Drawings as Festive Lights–12 in All",
-        "url": "https://www.goodnewsnetwork.org/prague-reproduces-kindergarten-christmas-drawings-as-festive-lights-12-in-all/",
+        "source": "서울신문",
+        "title": "다이아 원석이 땅에 ‘데굴데굴’…3만7천개 쏟아진 이곳, 또 3.82캐럿 횡재 [월드픽]",
+        "url": "https://www.seoul.co.kr/news/newsView.php?id=20261222500176",
         "kind": "발견·장소",
-        "event": "prague-kindergarten-christmas-lights",
-        "reason": "체코 프라하에서 유치원생들의 크리스마스 그림을 도시의 축제 조명으로 재현한 훈훈하고 신기한 이야기로, 가볍게 읽기 좋음.",
+        "event": "arkansas-diamond-park-2024",
+        "reason": "미국 아칸소 다이아몬드 주립공원에서 가족이 3.82캐럿 다이아몬드를 발견한 실제 사건으로, 신기하고 흥미로운 이야기이다. 누가, 어디서, 무엇을 했는지 명확하다.",
         "result": "매체 상한"
       },
       {
         "source": "Daily Star",
-        "title": "Model throws lavish Christmas party for her £15,000 boobs – 'my top employees'",
-        "url": "https://www.dailystar.co.uk/real-life/model-throws-lavish-christmas-party-38000140",
+        "title": "'I explored the deepest place on Earth and discovered something extraordinary'",
+        "url": "https://www.dailystar.co.uk/news/weird-news/i-explored-deepest-place-earth-38004417",
         "kind": "사람·도전",
-        "event": "uk-model-christmas-party-boobs",
-        "reason": "실제로 일어난 독특하고 웃긴 사건으로, 영국에서 모델이 자신의 가슴을 위해 크리스마스 파티를 열었다는 내용이 명확히 나와 있어 흥미롭고 남에게 이야기하기 좋음.",
-        "result": "예비"
+        "event": "deep-sea-exploration-2024",
+        "reason": "깊은 바다 탐험 중 기이한 생물을 발견한 탐험가의 이야기로, 신기하고 흥미로운 실제 사건이다. 누가, 어디서, 무엇을 했는지 분명하다.",
+        "result": "선정"
       },
       {
         "source": "Vice",
-        "title": "Hardcore Punk Band Reunites With Original Frontman After 15 Years Apart",
-        "url": "https://www.vice.com/en/article/hardcore-punk-band-reunites-with-original-frontman-after-15-years-apart/",
-        "kind": "연예·운세",
-        "event": "music-band-reunion-uk",
-        "reason": "영국의 하드코어 펑크 밴드가 15년 만에 원래 보컬리스트와 재결합한다는 소식은 국내 20~30대 직장인들이 점심시간에 가볍게 읽기 좋고, '진짜?'라는 반응을 이끌어낼 수 있으며, 누가 어디서 무엇을 했는지 명확하게 나와 있어 흥미롭다.",
+        "title": "Portland Strippers Raise $70,000 for Hospitalized Children in ‘Tatas for Toys’ Fundraiser",
+        "url": "https://www.vice.com/en/article/portland-strippers-raise-70000-for-hospitalized-children-in-tatas-for-toys-fundraiser/",
+        "kind": "사람·도전",
+        "event": "portland-strippers-charity-2024",
+        "reason": "포틀랜드 지역 스트리퍼들이 병원에 입원한 아이들을 위해 7만 달러를 모금했다는 사실이 신기하고 훈훈하다. 누가, 어디서, 무엇을 했는지가 명확하며, 직장인들이 점심시간에 읽기 좋은 따뜻한 이야기다.",
+        "result": "예비"
+      },
+      {
+        "source": "Good News Network",
+        "title": "Ancient Forests Swallowed by the Ocean Have Become ‘Peat Reefs’ Teeming with Marine Life",
+        "url": "https://www.goodnewsnetwork.org/ancient-forests-swallowed-by-the-ocean-have-become-peat-reefs-teeming-with-marine-life/",
+        "kind": "발견·장소",
+        "event": "mozambique-peat-reefs-2024",
+        "reason": "모잠비크 해안에 있던 고대 숲이 바다에 잠기면서 해양 생물로 가득 찬 '이탄 산호초'가 되었다는 자연의 신비로운 현상이다. 실제 발견된 사실로 신기하고 흥미로운 이야기다.",
+        "result": "예비"
+      },
+      {
+        "source": "Daily Star",
+        "title": "Ex-PM David Cameron accidentally spends the night at Mexican wrestling",
+        "url": "https://www.dailystar.co.uk/sport/other-sports/ex-pm-david-cameron-accidentally-38004226",
+        "kind": "사람·도전",
+        "event": "david-cameron-mexican-wrestling-2024",
+        "reason": "전 영국 총리 데이비드 캐머런이 멕시코에서 가족 나들이 중 우연히 레슬링장에 하룻밤을 보내는 해프닝이 웃기고 흥미롭다. 누가, 어디서, 무엇을 했는지가 분명하다.",
         "result": "예비"
       }
     ],
     "final_out": [
       {
+        "source": "Vice",
+        "title": "Man Sentenced After Attacking Workers at Two Stores With a Homemade Flamethrower",
+        "url": "https://www.vice.com/en/article/man-sentenced-after-attacking-workers-at-two-stores-with-a-homemade-flamethrower/",
+        "kind": "비극·범죄"
+      },
+      {
+        "source": "Vice",
+        "title": "Founding Bassist of Influential 80s Rock Band Beloved by Taylor Swift and The 1975 Dies at 74",
+        "url": "https://www.vice.com/en/article/founding-bassist-of-influential-80s-rock-band-beloved-by-taylor-swift-and-the-1975-dies-at-74/",
+        "kind": "비극·범죄"
+      },
+      {
+        "source": "Vice",
+        "title": "Kanye West and Bianca Censori Sent Bloodied Fake Cow Head for Christmas by PETA",
+        "url": "https://www.vice.com/en/article/kanye-west-and-bianca-censori-sent-bloodied-fake-cow-head-for-christmas-by-peta/",
+        "kind": "연예·운세"
+      },
+      {
         "source": "Hindustan Times",
-        "title": "Flydubai pilot Smit Machchhar visits Abu Dhabi temple in first appearance after recovery",
-        "url": "https://www.hindustantimes.com/trending/flydubai-pilot-smit-machchhar-visits-abu-dhabi-temple-in-first-appearance-after-recovery-101797838333855.html",
-        "kind": "사람·도전"
-      },
-      {
-        "source": "Good News Network",
-        "title": "Singing Amazon Driver Receives More than $5,000 After Viral Video",
-        "url": "https://www.goodnewsnetwork.org/singing-amazon-driver-amos-jackson-5170-christmas-surprise/",
-        "kind": "사람·도전"
-      },
-      {
-        "source": "Good News Network",
-        "title": "Good News in History, December 21",
-        "url": "https://www.goodnewsnetwork.org/events061221/",
-        "kind": "기타"
-      },
-      {
-        "source": "Hindustan Times",
-        "title": "Bihar's Barabar and Nagarjuni caves added to UNESCO World Heritage Tentative List",
-        "url": "https://www.hindustantimes.com/trending/bihars-barabar-and-nagarjuni-caves-added-to-unesco-world-heritage-tentative-list-101797848470537.html",
+        "title": "Scientists identify new dinosaur species with short arms and remarkably well-preserved ‘killing claw’ from Mongolia",
+        "url": "https://www.hindustantimes.com/trending/scientists-identify-new-dinosaur-species-with-short-arms-and-remarkably-well-preserved-killing-claw-from-mongolia-101797916378844.html",
         "kind": "발견·장소"
       },
       {
-        "source": "Daily Star",
-        "title": "Boy, 3, 'died' in surgery and came back knowing things it was 'impossible for him to know'",
-        "url": "https://www.dailystar.co.uk/news/weird-news/three-year-old-boy-died-37982963",
-        "kind": "사람·도전"
-      },
-      {
-        "source": "Hindustan Times",
-        "title": "Bengaluru woman quits Big 4 company within 30 days of joining",
-        "url": "https://www.hindustantimes.com/trending/bengaluru-woman-quits-kpmg-within-30-days-of-joining-says-i-dont-regret-it-101797821294160.html",
-        "kind": "사람·도전"
-      },
-      {
-        "source": "Hindustan Times",
-        "title": "Odisha’s Koraput Coffee enters Guinness World Records with a display made of 5.43 lakh coffee beans",
-        "url": "https://www.hindustantimes.com/trending/odishas-koraput-coffee-enters-guinness-world-records-with-a-display-made-of-5-43-lakh-coffee-beans-101797823394709.html",
-        "kind": "사람·도전"
+        "source": "서울신문",
+        "title": "20대 한국인 남성, 일본서 체포…“죽이겠다” 협박에 전화 600통 ‘전 여친 스토킹’",
+        "url": "https://www.seoul.co.kr/news/newsView.php?id=20261222500277",
+        "kind": "비극·범죄"
       }
     ]
   },
   "rejected": [],
   "published": [
     {
-      "source": "Good News Network",
-      "headline": "호주 자폐 청년, 100만 개 이상 재활용품 수거로 자선 기금 마련",
-      "url": "https://www.goodnewsnetwork.org/non-verbal-autist-recycles-1-million-cans-and-bottles-raising-32k-for-charity/",
-      "image": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/12/supplied-to-ABC-News-by-Ryan-Gilligan.jpg",
-      "kind": "사람·도전",
-      "topic": "사람",
-      "event": "australia-autistic-recycling-charity",
-      "reason": "호주의 자폐인이 100만 개 이상의 캔과 병을 재활용해 자선기금을 모은 감동적인 실화로, 긍정적이고 훈훈한 이야기라 독자층에 적합함.",
-      "why": "호주 수도 특별구의 용기 재활용 프로그램 덕분에 길리건이 체계적으로 재활용품을 수거하고 자선 활동을 할 수 있었습니다."
-    },
-    {
-      "source": "Good News Network",
-      "headline": "브라질 이발사, 맞춤형 가발로 화상 입은 아이들에게 자신감 선물",
-      "url": "https://www.goodnewsnetwork.org/barbers-custom-hairpieces-help-over-200-kids-reclaim-confidence-after-injuries/",
-      "image": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/12/supplied-by-Francisco-Oliveira.jpg",
-      "kind": "사람·도전",
-      "topic": "사람",
-      "event": "brazil-barber-custom-hairpieces",
-      "reason": "브라질 이발사가 부상당한 아이들에게 맞춤 가발을 만들어 자신감을 되찾게 해주는 훈훈한 이야기로, 직장인 독자들이 가볍게 읽기 좋음.",
-      "why": "올리베이라는 각 아이의 정확한 머리 치수에 맞춰 가발을 제작하며, 비용은 약 1,000달러에 달하지만 전액 본인이 부담해 아이들의 익명성을 보호하고 있습니다."
-    },
-    {
-      "source": "Hindustan Times",
-      "headline": "케냐에서 204kg 로티 만든 우간다인, 인도 기록 깨고 세계 신기록 달성",
-      "url": "https://www.hindustantimes.com/trending/african-man-makes-204-kg-roti-in-kenya-breaks-world-record-previously-held-by-an-indian-group-101797904167848.html",
-      "image": "https://www.hindustantimes.com/ht-img/img/2026/12/22/1600x900/logo/African_Man_Roti_Kenya_World_Record_India_1797904252773_3KOy_1797904253258_eN7F_4bcfcfd8-862e-4464-aa11-11d13a4b471e_P7T4.png",
-      "kind": "사람·도전",
-      "topic": "사람",
-      "event": "kenya-world-record-roti",
-      "reason": "케냐 남성이 세계 최대 로티를 만들어 세계 기록을 깬 신기한 실화로, '진짜?' 소리가 나올 만한 흥미로운 이야기임.",
-      "why": "기네스 세계 기록에 따르면 가장 큰 로티 기록은 무게로 측정하며, 개인 또는 무제한 인원 팀이 도전할 수 있습니다. 이 기록은 0.01kg 단위까지 정확히 측정되며, 로티는 인도 아대륙과 동아프리카 등 여러 지역에서 주식으로 여겨지는 무발효 평평한 빵입니다."
-    },
-    {
-      "source": "Hindustan Times",
-      "headline": "미국 오하이오서 산업용 사일로에 갇힌 남성, 9시간 만에 구조",
-      "url": "https://www.hindustantimes.com/trending/us-man-buried-up-to-his-chin-inside-industrial-silo-rescued-after-nine-hour-operation-101797834702507.html",
-      "image": "https://www.hindustantimes.com/ht-img/img/2026/12/21/1600x900/logo/brfbgcccdcscxxxccccffcccxxcc_1797835076572_ogUQ_1797835082530_eQbh_a3263801-a3fe-4c08-a329-572abe32995d_xh10.jpg",
-      "kind": "비극·범죄",
+      "source": "서울신문",
+      "headline": "호주 60대 서퍼, 상어 공격에 맨손으로 맞서 150m 헤엄쳐 해안 복귀",
+      "url": "https://www.seoul.co.kr/news/newsView.php?id=20261222500204",
+      "image": "https://img.seoul.co.kr//img/upload/2026/12/22/SSC_20261222155908_O2.jpg.webp",
+      "kind": "동물",
       "topic": "사건·사고",
-      "event": "us-man-trapped-silo-rescue",
-      "reason": "미국에서 남성이 산업용 사일로에 갇혀 9시간 만에 구조된 실제 사건으로, 긴박하면서도 신기한 이야기라 흥미를 끌기에 충분함.",
-      "why": "미국 산업안전보건국(OSHA)에 따르면 곡물 저장 사일로에서의 질식 사고가 치명적인 사고 원인 중 하나이며, 곡물이 빠르게 움직이며 사람을 퀵샌드처럼 묻을 수 있어 안전 장비와 교육이 필수적입니다."
+      "event": "australia-shark-attack-2024",
+      "reason": "호주에서 60대 서퍼가 상어 공격을 맨손으로 막아내고 무사히 해안으로 돌아온 실제 사건으로, 오싹하고 신기하며 남에게 이야기하기 좋은 기사이다. 누가, 어디서, 무엇을 했는지 분명하다.",
+      "why": "상어 공격이 잇따르자 현지 당국은 해역 안전을 위해 상어 경보를 발령하고 조사를 실시하고 있습니다."
+    },
+    {
+      "source": "서울신문",
+      "headline": "일본 청소업체, 25년 전 미개봉 포켓몬 카드 15상자 발견해 고가 경매 낙찰",
+      "url": "https://www.seoul.co.kr/news/newsView.php?id=20261222500159",
+      "image": "https://img.seoul.co.kr//img/upload/2026/12/22/SSC_20261222145339_O2.jpg.webp",
+      "kind": "음식·물건",
+      "topic": "사건·사고",
+      "event": "japan-pokemon-card-discovery-2024",
+      "reason": "일본 청소업체가 고인의 유품에서 미개봉 포켓몬 카드 15상자를 발견해 해외 경매에서 큰 금액에 팔린 실제 사건으로, 신기하고 흥미로운 이야기이다. 누가, 어디서, 무엇을 했는지 명확하다.",
+      "why": "포켓몬 카드가 출시 초기 폭발적인 인기를 끌어 대부분 개봉됐기 때문에 수십 년이 지난 지금까지 미개봉 상태로 남아 있는 제품은 희소성이 높아 높은 가치를 인정받았습니다."
+    },
+    {
+      "source": "Good News Network",
+      "headline": "유타주 초등학생 세 명, 교사 가족 위해 핫초코 판매로 4,500달러 이상 모금",
+      "url": "https://www.goodnewsnetwork.org/utah-fifth-graders-hot-chocolate-stand-teacher/",
+      "image": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/12/maxresdefault-21.jpg",
+      "kind": "사람·도전",
+      "topic": "사람",
+      "event": "utah-fifth-graders-fundraiser-2024",
+      "reason": "미국 유타의 5학년 학생들이 선생님의 가족을 위해 모금한 훈훈한 이야기로, 듣자마자 남에게 전하고 싶은 따뜻한 내용이다. 누가, 어디서, 무엇을 했는지 분명하다.",
+      "why": "학생들은 교사의 남편이 3등급 별아교세포종 진단을 받았다는 소식을 듣고 즉시 도움을 주고자 핫초코 판매 아이디어를 냈습니다."
+    },
+    {
+      "source": "Hindustan Times",
+      "headline": "인도계 창업자, 인플루언서들의 가짜 1성 리뷰로 가족 사업 훼손 주장",
+      "url": "https://www.hindustantimes.com/trending/us/indianamerican-founder-accuses-influencers-of-leaving-fake-1-star-reviews-to-destroy-his-business-101797945321450.html",
+      "image": "https://www.hindustantimes.com/ht-img/img/2026/12/22/1600x900/logo/Jay_daadi_snacks_1797945625833_r0ve_1797945638207_I5LH_140e9344-923d-4415-beb9-94468b3e133d_cSoz.png",
+      "kind": "비극·범죄",
+      "topic": "사람",
+      "event": "indian-american-business-fake-reviews-2024",
+      "reason": "인도계 미국인이 인플루언서들이 가짜 1성 리뷰를 남겨 사업을 망치려 한다고 고발한 실제 사건으로, 신기하고 흥미로운 이야기이다. 누가, 어디서, 무엇을 했는지 명확하다.",
+      "why": "다디 스낵스는 인플루언서들의 특권적 행동을 비판하는 독특한 마케팅 전략을 사용해왔으며, 이에 대한 보복으로 가짜 1성 리뷰가 남겨진 것으로 보입니다."
     },
     {
       "source": "Daily Star",
-      "headline": "16세 가상 팝스타 홀로그램과 결혼한 남성, 기부로 일본 훈장 수상",
-      "url": "https://www.dailystar.co.uk/news/world-news/man-who-married-hologram-fictional-37998555",
-      "image": "https://i2-prod.dailystar.co.uk/article37998742.ece/ALTERNATES/s1200d/0_JAPAN-CULTURE-ENTERTAINMENT-COMPUTERS-MUSIC-SOCIAL.jpg",
+      "headline": "지구 최심부 탐험가, 해저 1만m 아래서 기이한 생명체 발견",
+      "url": "https://www.dailystar.co.uk/news/weird-news/i-explored-deepest-place-earth-38004417",
+      "image": "https://i2-prod.dailystar.co.uk/article38004416.ece/ALTERNATES/s1200d/0_Robot-submarines-voyage-to-bottom-of-sea-reveals-unprecedented-volcanic-activity.jpg",
       "kind": "사람·도전",
-      "topic": "사람",
-      "event": "japan-hologram-marriage",
-      "reason": "일본에서 실제로 일어난 독특한 사건으로, 가상의 팝스타 홀로그램과 결혼한 남성이 훈훈하거나 신기한 이야기로 남에게 말해주기 좋음.",
-      "why": "기부금 5,000,039엔 중 39는 일본에서 미쿠를 상징하는 숫자여서 특별한 의미를 담았습니다."
+      "topic": "발견·장소",
+      "event": "deep-sea-exploration-2024",
+      "reason": "깊은 바다 탐험 중 기이한 생물을 발견한 탐험가의 이야기로, 신기하고 흥미로운 실제 사건이다. 누가, 어디서, 무엇을 했는지 분명하다.",
+      "why": "챌린저 딥은 수심 6,000m 이하로 빛이 전혀 도달하지 않아 극한 환경이며, 이곳 생명체들은 햇빛 대신 암석에서 나오는 메탄과 화학물질을 이용해 생존하는 화학합성 생태계를 형성합니다."
     }
   ]
 }

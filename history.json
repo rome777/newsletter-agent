@@ -1,40 +1,5 @@
 [
  {
-  "date": "2026-12-09",
-  "source": "Hindustan Times",
-  "title": "Man gets 34 years to life for starting Park Fire, largest arson blaze in California history",
-  "url": "https://www.hindustantimes.com/trending/man-gets-34-years-to-life-for-starting-park-fire-largest-arson-blaze-in-california-history-101796712069815.html",
-  "event": "california-park-fire-arson"
- },
- {
-  "date": "2026-12-09",
-  "source": "Hindustan Times",
-  "title": "Belgian woman convicted of killing ex-husband escapes prison after swapping clothes with teenage daughter",
-  "url": "https://www.hindustantimes.com/trending/belgian-woman-convicted-of-killing-ex-husband-escapes-prison-after-swapping-clothes-with-teenage-daughter-101796720094950.html",
-  "event": "belgium-prison-escape"
- },
- {
-  "date": "2026-12-09",
-  "source": "Daily Star",
-  "title": "Brit buys Boeing plane to build bunker with 'teleport lift' in his garden",
-  "url": "https://www.dailystar.co.uk/news/weird-news/brit-buys-boeing-plane-build-37953357",
-  "event": "uk-boeing-bunker"
- },
- {
-  "date": "2026-12-09",
-  "source": "Daily Star",
-  "title": "Premier League star with 'space travel clause' had bonkers contract thanks to James Bond",
-  "url": "https://www.dailystar.co.uk/sport/football/premier-league-star-space-travel-37956490",
-  "event": "uk-premier-league-space-clause"
- },
- {
-  "date": "2026-12-09",
-  "source": "Vice",
-  "title": "Scientists Discover 3 New Dinosaur Species After Reexamining Velociraptor Fossils",
-  "url": "https://www.vice.com/en/article/scientists-discover-3-new-dinosaur-species-after-reexamining-velociraptor-fossils/",
-  "event": "dinosaur-discovery-velociraptor"
- },
- {
   "date": "2026-12-10",
   "source": "Hindustan Times",
   "title": "Canadian ex-flight attendant who posed as pilot to take 245 free flights sentenced to 6 months in US prison",
@@ -460,5 +425,40 @@
   "title": "'I explored the deepest place on Earth and discovered something extraordinary'",
   "url": "https://www.dailystar.co.uk/news/weird-news/i-explored-deepest-place-earth-38004417",
   "event": "deep-sea-exploration-2024"
+ },
+ {
+  "date": "2026-12-24",
+  "source": "Vice",
+  "title": "Meet Roger, the First Chimp Known to Receive a Pacemaker",
+  "url": "https://www.vice.com/en/article/meet-roger-the-first-chimp-known-to-receive-a-pacemaker/",
+  "event": "chimp-pacemaker-implant"
+ },
+ {
+  "date": "2026-12-24",
+  "source": "Hindustan Times",
+  "title": "Idaho man stuffs 3 kg of mistletoe into his beard, earns Guinness World Record with latest peculiar feat",
+  "url": "https://www.hindustantimes.com/trending/idaho-man-stuffs-3-kg-of-mistletoe-into-his-beard-earns-guinness-world-record-with-latest-peculiar-feat-101798012262385.html",
+  "event": "mistletoe-beard-world-record"
+ },
+ {
+  "date": "2026-12-24",
+  "source": "Good News Network",
+  "title": "Man Spent 7 Years Picking up Plastic on Portugal’s Coastline–1.6 Tons and a Million Cigarettes",
+  "url": "https://www.goodnewsnetwork.org/man-spent-7-years-picking-up-plastic-on-portugals-coastline-1-6-tons-and-a-million-cigarettes/",
+  "event": "plastic-cleanup-portugal"
+ },
+ {
+  "date": "2026-12-24",
+  "source": "Hindustan Times",
+  "title": "Midair birth on French airline: Boy delivered over the Atlantic gifted annual free tickets until adulthood",
+  "url": "https://www.hindustantimes.com/trending/midair-birth-on-french-airline-boy-delivered-over-the-atlantic-gifted-annual-free-tickets-until-adulthood-101797994503928.html",
+  "event": "midair-birth-french-airline"
+ },
+ {
+  "date": "2026-12-24",
+  "source": "Good News Network",
+  "title": "102-Year-Old ‘Mimmie’ Has Hand-Stitched About 129 Christmas Ornaments for Her 9 Great-Grandchildren",
+  "url": "https://www.goodnewsnetwork.org/102-year-old-mimmie-129-christmas-ornaments-great-grandchildren/",
+  "event": "mimmie-christmas-ornaments"
  }
 ]

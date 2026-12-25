@@ -1,327 +1,358 @@
 {
-  "at": "2026-12-24T11:01:08",
+  "at": "2026-12-25T10:52:15",
   "sent": "sent",
   "log": [
-    "① 수집   24시간 time window · 55건 · 소스 7곳 · 응답 없음 ['Indian Express'] · 0건 ['Metro']",
-    "② 선별   55 → 홍보 제외 55 → 라벨 제외 35 → 예선 2조 16 → 5건 + 예비 3",
-    "   선정 [Vice] Meet Roger, the First Chimp Known to Receive a Pac — 35세 실험용 침팬지가 심장박동 이상으로 위험한 상태였으나 인공 심박조율기를 이식받아 안정된 상태로 살아가고 있다는 독특하고 놀라운 동물 의료 사례이다. 누가, 어디서, 무엇을 했는지가 분명히 나와 있어 흥미롭고 남에게 이야기하기 좋다.",
-    "   선정 [Hindustan Times] Idaho man stuffs 3 kg of mistletoe into his beard, — 미국 아이다호의 한 남성이 3kg 이상의 겨우살이를 수염에 넣어 기네스 세계 기록을 세운 독특하고 웃긴 사건이다. 누가, 어디서, 무엇을 했는지가 명확해 가볍게 읽기 좋다.",
-    "   선정 [Good News Network] Man Spent 7 Years Picking up Plastic on Portugal’s — 포르투갈 해안가에서 7년간 1.6톤의 플라스틱과 백만 개의 담배꽁초를 수거한 한 남성의 환경 보호 노력 이야기로 훈훈하고 신기하다. 누가, 어디서, 무엇을 했는지가 분명하다.",
-    "   선정 [Hindustan Times] Midair birth on French airline: Boy delivered over — 대서양 상공에서 비행기 안에서 태어난 아기가 평생 무료 항공권을 받는다는 특별한 이야기로, 누가, 어디서, 무엇을 했는지가 명확해 흥미롭다.",
-    "   선정 [Good News Network] 102-Year-Old ‘Mimmie’ Has Hand-Stitched About 129  — 102세 할머니가 9명의 증손주들을 위해 약 129개의 크리스마스 장식을 손수 바느질해 선물하는 훈훈한 이야기이다. 누가, 어디서, 무엇을 했는지가 분명해 독자들이 가볍게 읽고 남에게 이야기하기 좋다.",
-    "   예비 [Daily Star] Woman with terminal cancer 'died' but what she saw — 말기 암 환자가 임종 직전 경험한 사후세계 체험을 통해 다시 살아났다는 신기하고 감동적인 이야기이다. 누가, 어디서, 무엇을 했는지가 분명해 흥미롭다.",
-    "   예비 [서울신문] 수술 끝나고 눈 떠보니 ‘女 가슴’이…35세 男인플루언서, 원정 성형 ‘날벼락’ [월드픽] — 실제로 일어난 일인데 처음 들으면 '진짜?' 소리가 나오는 사건이며, 웃기고 신기해서 남에게 말해주고 싶은 이야기입니다. 누가(브라질 출신 남성 인플루언서), 어디서(튀르키예), 무엇을(원정 성형수술 중 여성용 가슴 보형물이 들어감) 했는지가 분명히 나옵니다.",
-    "   예비 [서울신문] ‘지독한 발냄새’에 영화관 아수라장…中 ‘민폐 관객’ 찾느라 상영 중단 [월드픽] — 실제로 일어난 일인데 처음 들으면 '진짜?' 소리가 나오는 사건이며, 웃기고 신기해서 남에게 말해주고 싶은 이야기입니다. 누가(중국 영화관 관객), 어디서(중국 랴오닝성 영화관), 무엇을(발 냄새로 인해 영화 상영 중단) 했는지가 분명히 나옵니다.",
+    "① 수집   24시간 time window · 57건 · 소스 7곳 · 응답 없음 ['Indian Express']",
+    "② 선별   57 → 홍보 제외 57 → 라벨 제외 30 → 예선 2조 14 → 5건 + 예비 3",
+    "   선정 [Good News Network] Twins Born at 23 Weeks Spend First Christmas Toget — 실제로 일어난 감동적인 이야기로, 극적으로 조산한 쌍둥이가 509일간의 NICU 치료 후 첫 크리스마스를 함께 보내는 모습이 훈훈하고 남에게 이야기해주고 싶은 내용입니다. 미국 텍사스에서 일어난 일이며, 누가, 어디서, 무엇을 했는지가 분명합니다.",
+    "   선정 [Good News Network] Three Inmates Rush Into Burning Home to Rescue 2 C — 미국에서 실제로 일어난 용감한 행동 이야기로, 아침 출근길에 연기를 발견한 수감자들이 불타는 집에 뛰어들어 아이들과 할머니를 구한 훈훈한 사건입니다. 누가, 어디서, 무엇을 했는지가 명확하며, 직장인들이 점심시간에 읽기 좋은 이야기입니다.",
+    "   선정 [Vice] A Deaf Cat Named Donut Just Set the Guinness Recor — 청각장애가 있는 고양이가 세계에서 가장 큰 울음소리로 기네스 기록을 세웠다는 신기하고 웃긴 이야기입니다. 누가, 어디서, 무엇을 했는지가 분명하며, 가볍게 읽기 좋고 남에게 이야기해주기 좋은 내용입니다.",
+    "   선정 [Vice] 90s Rock Singer Reunited With Stolen Guitar 10 Yea — 10년 전에 도난당한 기타를 90년대 록 가수가 다시 찾은 희귀하고 신기한 사건입니다. 누가, 어디서, 무엇을 했는지가 분명하며, 음악 팬이나 일반 독자 모두 흥미롭게 읽을 수 있습니다.",
+    "   선정 [Hindustan Times] Irish Olympic cyclist Alice Sharpe left heartbroke — 영국에서 아일랜드 올림픽 사이클 선수가 노력한 메달과 가방을 도난당한 실제 사건으로, 감정이입이 되고 남에게 이야기해주고 싶은 내용입니다. 누가, 어디서, 무엇을 했는지가 분명합니다.",
+    "   예비 [Hindustan Times] Ancient demon head worth  ₹1 crore found in passen — 런던 히드로 공항에서 고대 악마 머리 조각이 발견된 신기한 사건으로, 실제로 일어난 일이며 누가, 어디서, 무엇을 했는지가 분명합니다. 역사적 가치가 있는 발견이라 흥미롭습니다.",
+    "   예비 [서울신문] “보기만 해도 소름”…부엌 벽면 뒤덮은 ‘거대 말벌집’에 中 ‘술렁’ [월드픽] — 중국 가정집 부엌 벽에 거대한 말벌집이 생긴 실제 사건으로, 처음 들으면 '진짜?'라는 반응이 나올 만큼 신기하고 소름 끼치는 이야기입니다. 누가 어디서 무엇을 했는지가 명확히 나와 있고, 벌들이 겨울철이라 얌전하다는 점도 흥미롭습니다. 직장인들이 점심시간에 가볍게 읽기 좋고, 주변에 이야기해주기 좋은 소재입니다.",
+    "   예비 [서울신문] ‘안성탕면+죽순’ 조리법 대만서 난리…입소문 타고 진열대 ‘텅텅’ [월드픽] — 대만에서 한국 라면인 안성탕면에 죽순을 넣어 끓이는 조리법이 SNS를 통해 인기를 끌며 매장 진열대가 텅 빌 정도로 화제가 된 실제 사건이다. 국내 20~30대 직장인들이 점심시간에 가볍게 읽기 좋고, '진짜?'라는 반응을 유발할 만한 신기한 음식 조리법 이야기이며, 누가 어디서 무엇을 했는지가 분명히 나온다.",
     "④ 검수   8 → 5건",
     "⑤ 발행   5건 · sent"
   ],
   "selection": {
-    "candidates": 55,
+    "candidates": 57,
     "already_sent": [],
     "promo": [],
     "labels": {
-      "사람·도전": 10,
-      "발견·장소": 4,
+      "사람·도전": 11,
+      "연예·운세": 8,
       "일반 뉴스": 20,
-      "비극·범죄": 8,
-      "음식·물건": 2,
-      "동물": 3,
-      "연예·운세": 7,
+      "비극·범죄": 11,
+      "발견·장소": 3,
+      "동물": 2,
+      "음식·물건": 1,
       "법·행정": 1
     },
     "label_dropped": [
       {
         "source": "Hindustan Times",
-        "title": "Grok Bot arrives on iMessage, lets users chat privately or in groups",
-        "url": "https://www.hindustantimes.com/trending/grok-bot-arrives-on-imessage-lets-users-chat-privately-or-in-groups-101798043427756.html",
+        "title": "Video: Pelita Air flight returns to Indonesian airport 18 minutes after takeoff due to cabin fire",
+        "url": "https://www.hindustantimes.com/trending/video-pelita-air-flight-returns-to-indonesian-airport-18-minutes-after-takeoff-due-to-cabin-fire-101798128554633.html",
         "kind": "일반 뉴스",
         "result": "버림(일반 뉴스)"
       },
       {
         "source": "Hindustan Times",
-        "title": "'No one is indispensable': Anthropic CEO Dario Amodei on powerful tech bosses",
-        "url": "https://www.hindustantimes.com/trending/no-one-is-indispensable-anthropic-ceo-dario-amodei-on-powerful-tech-bosses-101798033658196.html",
+        "title": "GoDaddy CEO Aman Bhutani shares 3 red flags he looks for when interviewing job candidates",
+        "url": "https://www.hindustantimes.com/trending/godaddy-ceo-aman-bhutani-shares-3-red-flags-he-looks-for-when-interviewing-job-candidates-101798116598386.html",
         "kind": "일반 뉴스",
         "result": "버림(일반 뉴스)"
       },
       {
         "source": "Hindustan Times",
-        "title": "LinkedIn CEO reveals 55-hour workweek, says he leaves office at 5 pm for dinner",
-        "url": "https://www.hindustantimes.com/trending/linkedin-ceo-reveals-55-hour-workweek-says-he-leaves-office-at-5-pm-for-dinner-101798029290786.html",
+        "title": "Shoffr CEO Vikas Bardia says failed expansion, cash crunch led to cab firm’s shutdown, calls it ‘heartbreaking’",
+        "url": "https://www.hindustantimes.com/trending/shoffr-ceo-says-failed-expansion-cash-crunch-led-to-cab-firm-s-shutdown-calls-it-heartbreaking-101798108289373.html",
         "kind": "일반 뉴스",
         "result": "버림(일반 뉴스)"
       },
       {
         "source": "Hindustan Times",
-        "title": "'SpaceX began with a Mariachi Band party': Elon Musk recalls company's early days",
-        "url": "https://www.hindustantimes.com/trending/spacex-began-with-a-mariachi-band-party-elon-musk-recalls-companys-early-days-101798022993000.html",
+        "title": "Japanese firm tells employees they can do only 3 things at work, asks them to use AI for the rest",
+        "url": "https://www.hindustantimes.com/trending/japanese-firm-tells-employees-they-can-do-only-3-things-at-work-asks-them-to-use-ai-for-the-rest-101798103763657.html",
         "kind": "일반 뉴스",
         "result": "버림(일반 뉴스)"
       },
       {
         "source": "Hindustan Times",
-        "title": "‘Simpler times’: Blinkit CEO Albinder Dhindsa recalls first Grofers order 12 years ago",
-        "url": "https://www.hindustantimes.com/trending/simpler-times-blinkit-ceo-albinder-dhindsa-recalls-first-grofers-order-12-years-ago-101798016758623.html",
+        "title": "Noida customer ordered 21 phones through Zepto this year, spending  ₹3.46 lakh in one go",
+        "url": "https://www.hindustantimes.com/trending/noida-customer-ordered-21-phones-through-zepto-this-year-spending-3-46-lakh-in-one-go-101798100936893.html",
         "kind": "일반 뉴스",
         "result": "버림(일반 뉴스)"
       },
       {
         "source": "Hindustan Times",
-        "title": "Fear of AI taking your job has a new name in Japan: ‘Gyurareru’",
-        "url": "https://www.hindustantimes.com/trending/fear-of-ai-taking-your-job-has-a-new-name-in-japan-gyurareru-101798014386199.html",
+        "title": "McKinsey urges consultants to stop ‘mindless’ AI use as bills soar: report",
+        "url": "https://www.hindustantimes.com/trending/mckinsey-urges-consultants-to-stop-mindless-ai-use-as-bills-soar-report-101798079785994.html",
         "kind": "일반 뉴스",
         "result": "버림(일반 뉴스)"
       },
       {
-        "source": "Hindustan Times",
-        "title": "Instagram head Adam Mosseri explains why AI label sometimes shows up on non-AI posts",
-        "url": "https://www.hindustantimes.com/trending/instagram-head-adam-mosseri-explains-why-ai-label-sometimes-shows-up-on-non-ai-posts-101798007938477.html",
-        "kind": "일반 뉴스",
-        "result": "버림(일반 뉴스)"
-      },
-      {
-        "source": "Hindustan Times",
-        "title": "A spy gadget disguised as a dragonfly: CIA revisits 1970s experiment that never went operational",
-        "url": "https://www.hindustantimes.com/trending/a-spy-gadget-disguised-as-a-dragonfly-cia-revisits-1970s-experiment-that-never-went-operational-101798006916531.html",
+        "source": "Vice",
+        "title": "Music Festivals Are Losing a Mental Health Lifeline That Started at Glastonbury More Than 50 Years Ago",
+        "url": "https://www.vice.com/en/article/music-festivals-are-losing-a-mental-health-lifeline-that-started-at-glastonbury-more-than-50-years-ago/",
         "kind": "일반 뉴스",
         "result": "버림(일반 뉴스)"
       },
       {
         "source": "Good News Network",
-        "title": "Largest Wind Farm in the World Starts Powering 1 Million UK Homes",
-        "url": "https://www.goodnewsnetwork.org/largest-wind-farm-in-the-world-starts-powering-1-million-uk-homes/",
+        "title": "Seoul Sees Return of Eurasian Otters After 30 Years of Absence in the Han River",
+        "url": "https://www.goodnewsnetwork.org/seoul-sees-return-of-eurasian-otters-after-30-years-of-absence-in-the-han-river/",
+        "kind": "발견·장소",
+        "result": "버림(국내)"
+      },
+      {
+        "source": "서울신문",
+        "title": "닛산은 도요타, 벤츠는 中지리차와… ‘적과의 동침’",
+        "url": "https://www.seoul.co.kr/news/newsView.php?id=20261225012008",
         "kind": "일반 뉴스",
         "result": "버림(일반 뉴스)"
       },
       {
         "source": "서울신문",
-        "title": "“웬만한 의사보다 더 번다”…연봉 1억 우습게 넘는 ‘이 직업’ 美서 화제 [월드픽]",
-        "url": "https://www.seoul.co.kr/news/newsView.php?id=20261224500054",
+        "title": "대만, 설날에 전 국민 40만원 ‘AI 배당금’",
+        "url": "https://www.seoul.co.kr/news/newsView.php?id=20261225012007",
         "kind": "일반 뉴스",
         "result": "버림(일반 뉴스)"
       },
       {
         "source": "서울신문",
-        "title": "젠슨 황이 꺼낸 中 유출 대책… “AI 칩 판매 대신 임대”",
-        "url": "https://www.seoul.co.kr/news/newsView.php?id=20261224014007",
+        "title": "미중 무역 휴전… 6개월 임시 연장[뉴스 프리즘]",
+        "url": "https://www.seoul.co.kr/news/newsView.php?id=20261225001008",
         "kind": "일반 뉴스",
         "result": "버림(일반 뉴스)"
       },
       {
         "source": "서울신문",
-        "title": "제멋대로 일감 찾는 AI들… 진화의 새 문턱 넘어섰다",
-        "url": "https://www.seoul.co.kr/news/newsView.php?id=20261224010008",
+        "title": "미국 기술이 미국 겨눴다…이란 드론서 ‘엔비디아 칩’ 발견 [배틀라인]",
+        "url": "https://www.seoul.co.kr/news/newsView.php?id=20261224500349",
         "kind": "일반 뉴스",
         "result": "버림(일반 뉴스)"
       },
       {
         "source": "서울신문",
-        "title": "“북러 혈맹 영원히” 푸틴의 땅에 ‘북한군 동상’…쿠르스크 피의 대가 [배틀라인]",
-        "url": "https://www.seoul.co.kr/news/newsView.php?id=20261223500271",
+        "title": "이수지 입었던 ‘대치맘 패딩’ 브랜드…이젠 지구 반대편서도 안 팔려, 왜",
+        "url": "https://www.seoul.co.kr/news/newsView.php?id=20261224500291",
         "kind": "일반 뉴스",
         "result": "버림(일반 뉴스)"
       },
       {
         "source": "서울신문",
-        "title": "농협금융지주 차기 회장에 이세훈 금감원 수석부원장",
-        "url": "https://www.seoul.co.kr/news/newsView.php?id=20261224031007",
+        "title": "“고향에 기부했을 뿐인데…” 답례품으로 ‘순금·다이아’ 뿌리는 이곳",
+        "url": "https://www.seoul.co.kr/news/newsView.php?id=20261224500271",
         "kind": "일반 뉴스",
         "result": "버림(일반 뉴스)"
       },
       {
         "source": "서울신문",
-        "title": "100만원 벌면 이자로만 61만원… 빚 폭탄에 짓눌린 자영업자",
-        "url": "https://www.seoul.co.kr/news/newsView.php?id=20261224031006",
+        "title": "“러시아 드론의 4분의 1” 스페이스X, 우크라 드론 속도 제한 인정",
+        "url": "https://www.seoul.co.kr/news/newsView.php?id=20261224500246",
         "kind": "일반 뉴스",
         "result": "버림(일반 뉴스)"
       },
       {
         "source": "서울신문",
-        "title": "아틀라스가 문 닫아주고 배웅하는 로보택시… 현대차, 영상 공개",
-        "url": "https://www.seoul.co.kr/news/newsView.php?id=20261224031005",
+        "title": "진도군, 송가인과 연말 특별공연 개최",
+        "url": "https://www.seoul.co.kr/news/newsView.php?id=20261225500028",
+        "kind": "사람·도전",
+        "result": "버림(국내)"
+      },
+      {
+        "source": "서울신문",
+        "title": "교권침해 피해교사 10명 중 8명… “보호절차 이용 안했다”",
+        "url": "https://www.seoul.co.kr/news/newsView.php?id=20261225500026",
         "kind": "일반 뉴스",
         "result": "버림(일반 뉴스)"
       },
       {
         "source": "서울신문",
-        "title": "‘전고체 배터리’ 한중일 경쟁 격화",
-        "url": "https://www.seoul.co.kr/news/newsView.php?id=20261224030003",
+        "title": "새해에도 ‘저출생과 전쟁’…경북도 4134억원 투입",
+        "url": "https://www.seoul.co.kr/news/newsView.php?id=20261225500024",
         "kind": "일반 뉴스",
         "result": "버림(일반 뉴스)"
       },
       {
         "source": "서울신문",
-        "title": "롯데, 명동·잠실에서 새해맞이 불꽃쇼 펼친다",
-        "url": "https://www.seoul.co.kr/news/newsView.php?id=20261224030002",
+        "title": "[인사] 농협중앙회·NH농협은행 전남광주본부",
+        "url": "https://www.seoul.co.kr/news/newsView.php?id=20261225500022",
         "kind": "일반 뉴스",
         "result": "버림(일반 뉴스)"
       },
       {
         "source": "서울신문",
-        "title": "K뷰티, 유럽 5개국에서 ‘아마존 1위’ 올랐다",
-        "url": "https://www.seoul.co.kr/news/newsView.php?id=20261224030001",
+        "title": "천안·당진서 불 잇따라…인명피해는 없어",
+        "url": "https://www.seoul.co.kr/news/newsView.php?id=20261225500018",
+        "kind": "비극·범죄",
+        "result": "버림(국내)"
+      },
+      {
+        "source": "서울신문",
+        "title": "“100번 이상 찔렸는데 손바닥만 깨끗” 약혼남 살해한 30대女 잔혹 수법…부모는 시신 확인 포기했다",
+        "url": "https://www.seoul.co.kr/news/newsView.php?id=20261225500016",
+        "kind": "비극·범죄",
+        "result": "버림(국내)"
+      },
+      {
+        "source": "서울신문",
+        "title": "‘1년 비워둔 내 집에 중국인들이’…누군가 월세까지 받아",
+        "url": "https://www.seoul.co.kr/news/newsView.php?id=20261225500014",
+        "kind": "비극·범죄",
+        "result": "버림(국내)"
+      },
+      {
+        "source": "서울신문",
+        "title": "“화면 뚫고 들어갈 듯”…‘산타복 카리나’ 사진 확대한 남편에 아내 분노 폭발 [이슈픽]",
+        "url": "https://www.seoul.co.kr/news/newsView.php?id=20261225500013",
+        "kind": "연예·운세",
+        "result": "버림(국내)"
+      },
+      {
+        "source": "서울신문",
+        "title": "“역사의 주객 바뀌고 있다” 한국사 강사 최태성, 전남대 ‘조희대 탄핵 규탄’에 올린 사진",
+        "url": "https://www.seoul.co.kr/news/newsView.php?id=20261225500012",
         "kind": "일반 뉴스",
         "result": "버림(일반 뉴스)"
       },
       {
         "source": "서울신문",
-        "title": "LG이노텍, 12g 초경량 ‘우주 눈’으로 지구 찍었다",
-        "url": "https://www.seoul.co.kr/news/newsView.php?id=20261224029004",
+        "title": "‘일타강사’ 이지영 “이투스 인강 어렵게 됐다”…수강료 ‘월2만원 vs 연 46만원’ 무슨 일?",
+        "url": "https://www.seoul.co.kr/news/newsView.php?id=20261225500009",
         "kind": "일반 뉴스",
         "result": "버림(일반 뉴스)"
+      },
+      {
+        "source": "서울신문",
+        "title": "김민석 친형 김민웅, 대학생에 “반지성 극치…파시즘 등장 예고” 美 공작 의심도",
+        "url": "https://www.seoul.co.kr/news/newsView.php?id=20261225500001",
+        "kind": "일반 뉴스",
+        "result": "버림(일반 뉴스)"
+      },
+      {
+        "source": "서울신문",
+        "title": "최태원, 판결 직후 9440억 지급… 막 내린 ‘세기의 재산분할’",
+        "url": "https://www.seoul.co.kr/news/newsView.php?id=20261225010010",
+        "kind": "법·행정",
+        "result": "버림(국내)"
       }
     ],
     "heats": [
       {
-        "size": 18,
+        "size": 15,
         "picks": [
           {
             "source": "Good News Network",
-            "title": "His Grandfather Represented MLK. Now This Judge Is Going Viral for Freeing a Wrongfully Convicted Man",
-            "url": "https://www.goodnewsnetwork.org/his-grandfather-represented-mlk-now-this-judge-is-going-viral-for-freeing-a-wrongfully-convicted-man/",
-            "kind": "비극·범죄",
-            "event": "memphis-judge-frees-wrongfully-convicted-man",
-            "reason": "미국 멤피스의 판사 하비에르 베일리 2세가 20년간 억울하게 복역한 남성을 석방하며 감동적인 연설로 화제가 된 실제 사건이다. 누가, 어디서, 무엇을 했는지가 명확하고, 진짜? 소리가 나올 만한 훈훈한 이야기라 직장인 점심시간 읽기에 적합하다.",
-            "result": "통과"
-          },
-          {
-            "source": "Daily Star",
-            "title": "Woman 'died' from heroin overdose and says she 'sobbed at gates of hell'",
-            "url": "https://www.dailystar.co.uk/news/weird-news/woman-died-heroin-overdose-says-38008149",
+            "title": "Twins Born at 23 Weeks Spend First Christmas Together After 509 Days in the NICU",
+            "url": "https://www.goodnewsnetwork.org/nicu-twins-first-christmas/",
             "kind": "사람·도전",
-            "event": "woman-near-death-experience-heroin-overdose",
-            "reason": "미국 미주리주에서 헤로인 과다복용으로 죽음에 가까운 경험을 한 여성이 지옥 문에서 울었다고 주장하는 신기하고 오싹한 실제 경험담이다. 누가, 어디서, 무엇을 했는지가 분명하다.",
+            "event": "twins-nicu-christmas-texas",
+            "reason": "조산으로 23주에 태어난 쌍둥이가 509일간 신생아 집중 치료실에서 지낸 후 첫 크리스마스를 함께 보내는 감동적인 이야기로, 국내 20~30대 직장인들이 점심시간에 읽기 좋은 훈훈한 내용이다.",
             "result": "통과"
           },
           {
             "source": "Good News Network",
-            "title": "Santa Still Reaches the Most Remote Places on Earth Thanks to the Longest-Running Humanitarian Mission",
-            "url": "https://www.goodnewsnetwork.org/operation-christmas-drop-record-300-bundles-remote-pacific-islands/",
+            "title": "Three Inmates Rush Into Burning Home to Rescue 2 Children and Their Grandmother",
+            "url": "https://www.goodnewsnetwork.org/kentucky-inmates-rescue-children-grandmother-burning-home/",
             "kind": "사람·도전",
-            "event": "santa-humanitarian-mission",
-            "reason": "산타클로스가 가장 외진 곳까지 선물을 전달하는 인도주의적 사명을 이어가고 있다는 훈훈하고 신기한 이야기로, 출처가 명확하고 실제 일어난 일이다.",
-            "result": "통과"
-          },
-          {
-            "source": "Daily Star",
-            "title": "Woman with terminal cancer 'died' but what she saw on 'other side' brought her back",
-            "url": "https://www.dailystar.co.uk/news/world-news/woman-terminal-cancer-died-what-37987628",
-            "kind": "사람·도전",
-            "event": "woman-near-death-experience-cancer",
-            "reason": "말기 암 환자가 임종 직전 경험한 사후세계 체험담으로, 실제 인물과 사건이 명확하며 신기하고 감동적인 이야기다.",
+            "event": "inmates-fire-rescue",
+            "reason": "화재 현장에서 3명의 수감자가 어린이 2명과 할머니를 구하는 실제 사건으로, 놀랍고 훈훈한 이야기라 주변에 공유하고 싶을 만하다.",
             "result": "통과"
           },
           {
             "source": "Hindustan Times",
-            "title": "US tech university hails student Hemil Thakkar for his custom-built gift for his girlfriend",
-            "url": "https://www.hindustantimes.com/trending/us-tech-university-hails-student-hemil-thakkar-for-his-custom-built-gift-for-his-girlfriend-101798018159808.html",
-            "kind": "사람·도전",
-            "event": "student-custom-gift-for-girlfriend",
-            "reason": "미국 조지아 공대 학생이 여자친구를 위해 맞춤 제작한 선물로 칭송받은 실제 사례로, 누가, 어디서, 무엇을 했는지가 분명하며 훈훈한 이야기다.",
-            "result": "통과"
-          },
-          {
-            "source": "Hindustan Times",
-            "title": "‘The universe is putting on quite a light show’: NASA shares incredible pic of Christmas Tree Cluster",
-            "url": "https://www.hindustantimes.com/trending/the-universe-is-putting-on-quite-a-light-show-nasa-shares-incredible-pic-of-christmas-tree-cluster-101797997663983.html",
+            "title": "Ancient demon head worth  ₹1 crore found in passenger's suitcase at Heathrow Airport",
+            "url": "https://www.hindustantimes.com/trending/ancient-demon-head-worth-1-crore-found-in-passengers-suitcase-at-heathrow-airport-101798089000939.html",
             "kind": "발견·장소",
-            "event": "nasa-christmas-tree-cluster-photo",
-            "reason": "NASA가 크리스마스 트리 성단의 멋진 사진을 공개한 신기한 천문학 소식으로, 실제 기관과 사건이 명확하다.",
+            "event": "ancient-demon-head-heathrow",
+            "reason": "영국 히드로 공항에서 고대 악마 머리 조각이 발견된 사건으로, 신기하고 흥미로운 해외 사건이다.",
             "result": "통과"
           },
           {
-            "source": "서울신문",
-            "title": "‘지독한 발냄새’에 영화관 아수라장…中 ‘민폐 관객’ 찾느라 상영 중단 [월드픽]",
-            "url": "https://www.seoul.co.kr/news/newsView.php?id=20261223500072",
-            "kind": "동물",
-            "event": "china-movie-theater-smelly-feet",
-            "reason": "중국 랴오닝성 영화관에서 한 관객의 지독한 발냄새 때문에 상영이 중단되고 관객을 찾는 소동이 벌어진 실제 사건으로, 웃기고 신기한 이야기다.",
-            "result": "통과"
-          },
-          {
-            "source": "서울신문",
-            "title": "수술 끝나고 눈 떠보니 ‘女 가슴’이…35세 男인플루언서, 원정 성형 ‘날벼락’ [월드픽]",
-            "url": "https://www.seoul.co.kr/news/newsView.php?id=20261223500126",
+            "source": "Hindustan Times",
+            "title": "Austrian driver fined  ₹14,000 after his alarm clock kept waking neighbours",
+            "url": "https://www.hindustantimes.com/trending/austrian-driver-fined-14-000-after-his-alarm-clock-kept-waking-neighbours-101798092101944.html",
             "kind": "비극·범죄",
-            "event": "brazilian-influencer-wrong-breast-implant",
-            "reason": "브라질 출신 남성 인플루언서가 튀르키예 원정 성형 후 여성용 가슴 보형물이 들어간 충격적인 실제 사건으로, 누가, 어디서, 무엇을 했는지가 분명하며 진짜? 소리가 나올 만한 이야기다.",
+            "event": "austrian-driver-alarm-clock-fine",
+            "reason": "이웃을 깨우는 알람 시계 때문에 벌금을 물게 된 오스트리아 운전자의 황당한 사건으로, 웃기고 신기한 이야기다.",
+            "result": "통과"
+          },
+          {
+            "source": "서울신문",
+            "title": "‘안성탕면+죽순’ 조리법 대만서 난리…입소문 타고 진열대 ‘텅텅’ [월드픽]",
+            "url": "https://www.seoul.co.kr/news/newsView.php?id=20261224500196",
+            "kind": "음식·물건",
+            "event": "ansungtangmyun-bamboo-shoot-taiwan",
+            "reason": "대만에서 한국 라면에 죽순을 넣어 끓이는 조리법이 인기를 끌며 매장 진열대가 텅 비는 현상으로, 신기하고 재미있는 해외 식문화 이야기다.",
+            "result": "통과"
+          },
+          {
+            "source": "서울신문",
+            "title": "“보기만 해도 소름”…부엌 벽면 뒤덮은 ‘거대 말벌집’에 中 ‘술렁’ [월드픽]",
+            "url": "https://www.seoul.co.kr/news/newsView.php?id=20261224500108",
+            "kind": "동물",
+            "event": "giant-wasp-nest-china",
+            "reason": "중국 가정집 부엌 벽에 거대한 말벌집이 생겨 화제가 된 사건으로, 오싹하고 신기한 해외 이야기다.",
+            "result": "통과"
+          },
+          {
+            "source": "Vice",
+            "title": "90s Rock Singer Reunited With Stolen Guitar 10 Years After It Disappeared",
+            "url": "https://www.vice.com/en/article/90s-rock-singer-reunited-with-stolen-guitar-10-years-after-it-disappeared/",
+            "kind": "사람·도전",
+            "event": "rock-singer-guitar-reunion",
+            "reason": "90년대 록 가수가 10년 만에 도난당한 기타를 되찾은 감동적인 이야기로, 흥미롭고 훈훈한 해외 사건이다.",
             "result": "통과"
           }
         ]
       },
       {
-        "size": 17,
+        "size": 15,
         "picks": [
           {
             "source": "Hindustan Times",
-            "title": "Idaho man stuffs 3 kg of mistletoe into his beard, earns Guinness World Record with latest peculiar feat",
-            "url": "https://www.hindustantimes.com/trending/idaho-man-stuffs-3-kg-of-mistletoe-into-his-beard-earns-guinness-world-record-with-latest-peculiar-feat-101798012262385.html",
+            "title": "Zerodha customer invites entire team to wedding reception, Nithin Kamath shares email: 'Investment pakka hai, rishta bhi'",
+            "url": "https://www.hindustantimes.com/trending/zerodha-customer-invites-entire-team-to-wedding-reception-nithin-kamath-shares-email-investment-pakka-hai-rishta-bhi-101798122928292.html",
             "kind": "사람·도전",
-            "event": "idaho-mistletoe-beard-record",
-            "reason": "미국 아이다호에서 한 남성이 수염에 겨우살이 3kg을 넣어 기네스 세계 기록을 세운 독특한 사건으로, 처음 들으면 '진짜?'라는 반응이 나오고 웃기고 신기해서 직장인들이 점심시간에 가볍게 읽기 좋다.",
+            "event": "india-wedding-invitation-zerodha",
+            "reason": "인도에서 한 고객이 투자회사 팀 전체를 결혼 피로연에 초대한 실제 사건으로, 투자와 인연을 연결하는 훈훈하고 신기한 이야기라 직장인들이 점심시간에 가볍게 읽기 좋음.",
             "result": "통과"
           },
           {
             "source": "Hindustan Times",
-            "title": "Midair birth on French airline: Boy delivered over the Atlantic gifted annual free tickets until adulthood",
-            "url": "https://www.hindustantimes.com/trending/midair-birth-on-french-airline-boy-delivered-over-the-atlantic-gifted-annual-free-tickets-until-adulthood-101797994503928.html",
+            "title": "US police department scraps plan to auction off K9 dog after public outrage",
+            "url": "https://www.hindustantimes.com/trending/us/us-police-department-scraps-plan-to-auction-off-k9-dog-after-public-outrage-101798084445292.html",
+            "kind": "비극·범죄",
+            "event": "us-k9-auction-cancelled",
+            "reason": "미국 네브래스카의 경찰이 K9 경비견 경매 계획을 취소한 사건으로, 대중의 반발로 인해 계획이 철회된 점이 흥미롭고 훈훈한 이야기임.",
+            "result": "통과"
+          },
+          {
+            "source": "Hindustan Times",
+            "title": "From financial analyst to cake artist: Pune baker Prachi Dhabal Deb turns cake icing into Indian heritage art",
+            "url": "https://www.hindustantimes.com/trending/from-financial-analyst-to-cake-artist-pune-baker-prachi-dhabal-deb-turns-cake-icing-into-indian-heritage-art-101798114487585.html",
             "kind": "사람·도전",
-            "event": "france-airline-midair-birth",
-            "reason": "대서양 상공에서 비행기 안에서 태어난 아기에게 평생 무료 항공권을 선물한 훈훈한 이야기로, 누가 어디서 무엇을 했는지가 분명하며 남에게 이야기해주기 좋은 따뜻한 뉴스다.",
+            "event": "india-cake-artist-prachi",
+            "reason": "인도 푸네의 금융 분석가 출신 제빵사가 케이크 아이싱을 인도 전통 예술로 승화시킨 독특하고 훈훈한 이야기로, 직장인들에게 영감을 줄 수 있음.",
+            "result": "통과"
+          },
+          {
+            "source": "Good News Network",
+            "title": "Green-Thumbed Coder Builds App for Locating Nearby Ancient Trees That Are ‘Worth a Detour’",
+            "url": "https://www.goodnewsnetwork.org/green-thumbed-coder-builds-app-for-locating-nearby-ancient-trees-that-are-worth-a-detour/",
+            "kind": "사람·도전",
+            "event": "ancient-trees-app",
+            "reason": "고대 나무를 찾아주는 앱을 만든 개발자의 이야기로, 신기하고 긍정적인 소식이라 점심시간에 읽기 적합함.",
+            "result": "통과"
+          },
+          {
+            "source": "Daily Star",
+            "title": "Woman swaps turkey dinner for Tenerife and bikinis and 'won't spend Christmas in UK again'",
+            "url": "https://www.dailystar.co.uk/real-life/i-swapped-turkey-dinner-tenerife-38010181",
+            "kind": "사람·도전",
+            "event": "uk-christmas-tenerife",
+            "reason": "영국 여성이 크리스마스를 터키 대신 테네리페에서 보내기로 한 실제 경험담으로, 재미있고 신기한 해외 생활 이야기임.",
+            "result": "통과"
+          },
+          {
+            "source": "Hindustan Times",
+            "title": "Irish Olympic cyclist Alice Sharpe left heartbroken as medals and bag are stolen in UK: ‘I worked incredibly hard to achieve these medals’",
+            "url": "https://www.hindustantimes.com/trending/irish-olympic-cyclist-alice-sharpe-left-heartbroken-as-medals-and-bag-are-stolen-in-uk-i-worked-incredibly-hard-to-achieve-these-medals-101798100194263.html",
+            "kind": "비극·범죄",
+            "event": "uk-olympic-medals-theft",
+            "reason": "영국에서 아일랜드 올림픽 사이클 선수의 메달과 가방이 도난당한 사건으로, 안타깝고 흥미로운 해외 사건임.",
             "result": "통과"
           },
           {
             "source": "Vice",
-            "title": "Meet Roger, the First Chimp Known to Receive a Pacemaker",
-            "url": "https://www.vice.com/en/article/meet-roger-the-first-chimp-known-to-receive-a-pacemaker/",
+            "title": "A Deaf Cat Named Donut Just Set the Guinness Record for Loudest Meow",
+            "url": "https://www.vice.com/en/article/a-deaf-cat-named-donut-just-set-the-guinness-record-for-loudest-meow/",
             "kind": "동물",
-            "event": "chimp-pacemaker-roger",
-            "reason": "실제로 일어난 최초의 침팬지가 심장박동 조절기를 받은 사례로 신기하고 오싹하면서도 훈훈한 이야기라 흥미롭다.",
-            "result": "통과"
-          },
-          {
-            "source": "Hindustan Times",
-            "title": "12-year-old’s UK beach find turns out to be 700,000-year-old mammoth tooth she nearly ‘threw in the sea’",
-            "url": "https://www.hindustantimes.com/trending/12yearolds-uk-beach-find-turns-out-to-be-700-000-year-old-mammoth-tooth-she-nearly-threw-in-the-sea-101798075783405.html",
-            "kind": "발견·장소",
-            "event": "uk-mammoth-tooth-beach-find",
-            "reason": "12세 어린이가 영국 해변에서 거의 버릴 뻔한 70만 년 된 매머드 이빨 화석을 발견한 놀라운 사건으로, 누가 어디서 무엇을 했는지가 명확하고 신기해서 공유할 만하다.",
-            "result": "통과"
-          },
-          {
-            "source": "Good News Network",
-            "title": "Man Spent 7 Years Picking up Plastic on Portugal’s Coastline–1.6 Tons and a Million Cigarettes",
-            "url": "https://www.goodnewsnetwork.org/man-spent-7-years-picking-up-plastic-on-portugals-coastline-1-6-tons-and-a-million-cigarettes/",
-            "kind": "사람·도전",
-            "event": "portugal-plastic-cleanup",
-            "reason": "포르투갈 해안에서 7년간 1.6톤의 플라스틱과 백만 개의 담배꽁초를 수거한 환경 보호 활동가의 훈훈하고 감동적인 이야기로, 국내외 직장인들이 점심시간에 읽기 좋다.",
-            "result": "통과"
-          },
-          {
-            "source": "Good News Network",
-            "title": "102-Year-Old ‘Mimmie’ Has Hand-Stitched About 129 Christmas Ornaments for Her 9 Great-Grandchildren",
-            "url": "https://www.goodnewsnetwork.org/102-year-old-mimmie-129-christmas-ornaments-great-grandchildren/",
-            "kind": "사람·도전",
-            "event": "mimmie-christmas-ornaments",
-            "reason": "102세 할머니가 손수 만든 크리스마스 장식 129개를 증손주들에게 선물하는 따뜻하고 훈훈한 이야기로, 남에게 소개하기 좋은 감동적인 뉴스다.",
-            "result": "통과"
-          },
-          {
-            "source": "Hindustan Times",
-            "title": "California to Florida on a skateboard in 38 days: American man bags world record",
-            "url": "https://www.hindustantimes.com/trending/california-to-florida-on-a-skateboard-in-38-days-american-man-bags-world-record-101798014700804.html",
-            "kind": "사람·도전",
-            "event": "skateboard-cross-country-record",
-            "reason": "미국 남성이 스케이트보드로 캘리포니아에서 플로리다까지 38일 만에 횡단해 세계 기록을 세운 신기하고 흥미로운 사건이다.",
-            "result": "통과"
-          },
-          {
-            "source": "Hindustan Times",
-            "title": "Egypt deports Italian content creator for climbing the Great Pyramid of Giza",
-            "url": "https://www.hindustantimes.com/trending/egypt-deports-italian-content-creator-for-climbing-the-great-pyramid-of-giza-101797994974943.html",
-            "kind": "비극·범죄",
-            "event": "egypt-pyramid-content-creator-deportation",
-            "reason": "이집트에서 이탈리아 콘텐츠 크리에이터가 기자 피라미드를 올라 체포 및 추방된 사건으로, 누가 어디서 무엇을 했는지가 분명하며 신기하고 흥미로운 해외 사건이다.",
+            "event": "guinness-record-deaf-cat",
+            "reason": "청각 장애가 있는 고양이가 세계에서 가장 큰 울음소리 기네스 기록을 세운 신기하고 웃긴 동물 이야기로, 직장인들이 점심시간에 즐겁게 읽을 수 있음.",
             "result": "통과"
           }
         ]
@@ -329,131 +360,119 @@
     ],
     "final": [
       {
+        "source": "Good News Network",
+        "title": "Twins Born at 23 Weeks Spend First Christmas Together After 509 Days in the NICU",
+        "url": "https://www.goodnewsnetwork.org/nicu-twins-first-christmas/",
+        "kind": "사람·도전",
+        "event": "twins-nicu-christmas-texas",
+        "reason": "실제로 일어난 감동적인 이야기로, 극적으로 조산한 쌍둥이가 509일간의 NICU 치료 후 첫 크리스마스를 함께 보내는 모습이 훈훈하고 남에게 이야기해주고 싶은 내용입니다. 미국 텍사스에서 일어난 일이며, 누가, 어디서, 무엇을 했는지가 분명합니다.",
+        "result": "선정"
+      },
+      {
+        "source": "Good News Network",
+        "title": "Three Inmates Rush Into Burning Home to Rescue 2 Children and Their Grandmother",
+        "url": "https://www.goodnewsnetwork.org/kentucky-inmates-rescue-children-grandmother-burning-home/",
+        "kind": "사람·도전",
+        "event": "inmates-fire-rescue",
+        "reason": "미국에서 실제로 일어난 용감한 행동 이야기로, 아침 출근길에 연기를 발견한 수감자들이 불타는 집에 뛰어들어 아이들과 할머니를 구한 훈훈한 사건입니다. 누가, 어디서, 무엇을 했는지가 명확하며, 직장인들이 점심시간에 읽기 좋은 이야기입니다.",
+        "result": "선정"
+      },
+      {
         "source": "Vice",
-        "title": "Meet Roger, the First Chimp Known to Receive a Pacemaker",
-        "url": "https://www.vice.com/en/article/meet-roger-the-first-chimp-known-to-receive-a-pacemaker/",
+        "title": "A Deaf Cat Named Donut Just Set the Guinness Record for Loudest Meow",
+        "url": "https://www.vice.com/en/article/a-deaf-cat-named-donut-just-set-the-guinness-record-for-loudest-meow/",
         "kind": "동물",
-        "event": "chimp-pacemaker-implant",
-        "reason": "35세 실험용 침팬지가 심장박동 이상으로 위험한 상태였으나 인공 심박조율기를 이식받아 안정된 상태로 살아가고 있다는 독특하고 놀라운 동물 의료 사례이다. 누가, 어디서, 무엇을 했는지가 분명히 나와 있어 흥미롭고 남에게 이야기하기 좋다.",
+        "event": "deaf-cat-guinness-record",
+        "reason": "청각장애가 있는 고양이가 세계에서 가장 큰 울음소리로 기네스 기록을 세웠다는 신기하고 웃긴 이야기입니다. 누가, 어디서, 무엇을 했는지가 분명하며, 가볍게 읽기 좋고 남에게 이야기해주기 좋은 내용입니다.",
+        "result": "선정"
+      },
+      {
+        "source": "Vice",
+        "title": "90s Rock Singer Reunited With Stolen Guitar 10 Years After It Disappeared",
+        "url": "https://www.vice.com/en/article/90s-rock-singer-reunited-with-stolen-guitar-10-years-after-it-disappeared/",
+        "kind": "사람·도전",
+        "event": "rock-guitar-reunion",
+        "reason": "10년 전에 도난당한 기타를 90년대 록 가수가 다시 찾은 희귀하고 신기한 사건입니다. 누가, 어디서, 무엇을 했는지가 분명하며, 음악 팬이나 일반 독자 모두 흥미롭게 읽을 수 있습니다.",
         "result": "선정"
       },
       {
         "source": "Hindustan Times",
-        "title": "Idaho man stuffs 3 kg of mistletoe into his beard, earns Guinness World Record with latest peculiar feat",
-        "url": "https://www.hindustantimes.com/trending/idaho-man-stuffs-3-kg-of-mistletoe-into-his-beard-earns-guinness-world-record-with-latest-peculiar-feat-101798012262385.html",
-        "kind": "사람·도전",
-        "event": "mistletoe-beard-world-record",
-        "reason": "미국 아이다호의 한 남성이 3kg 이상의 겨우살이를 수염에 넣어 기네스 세계 기록을 세운 독특하고 웃긴 사건이다. 누가, 어디서, 무엇을 했는지가 명확해 가볍게 읽기 좋다.",
-        "result": "선정"
-      },
-      {
-        "source": "Good News Network",
-        "title": "Man Spent 7 Years Picking up Plastic on Portugal’s Coastline–1.6 Tons and a Million Cigarettes",
-        "url": "https://www.goodnewsnetwork.org/man-spent-7-years-picking-up-plastic-on-portugals-coastline-1-6-tons-and-a-million-cigarettes/",
-        "kind": "사람·도전",
-        "event": "plastic-cleanup-portugal",
-        "reason": "포르투갈 해안가에서 7년간 1.6톤의 플라스틱과 백만 개의 담배꽁초를 수거한 한 남성의 환경 보호 노력 이야기로 훈훈하고 신기하다. 누가, 어디서, 무엇을 했는지가 분명하다.",
-        "result": "선정"
-      },
-      {
-        "source": "Hindustan Times",
-        "title": "Midair birth on French airline: Boy delivered over the Atlantic gifted annual free tickets until adulthood",
-        "url": "https://www.hindustantimes.com/trending/midair-birth-on-french-airline-boy-delivered-over-the-atlantic-gifted-annual-free-tickets-until-adulthood-101797994503928.html",
-        "kind": "사람·도전",
-        "event": "midair-birth-french-airline",
-        "reason": "대서양 상공에서 비행기 안에서 태어난 아기가 평생 무료 항공권을 받는다는 특별한 이야기로, 누가, 어디서, 무엇을 했는지가 명확해 흥미롭다.",
-        "result": "선정"
-      },
-      {
-        "source": "Hindustan Times",
-        "title": "Egypt deports Italian content creator for climbing the Great Pyramid of Giza",
-        "url": "https://www.hindustantimes.com/trending/egypt-deports-italian-content-creator-for-climbing-the-great-pyramid-of-giza-101797994974943.html",
+        "title": "Irish Olympic cyclist Alice Sharpe left heartbroken as medals and bag are stolen in UK: ‘I worked incredibly hard to achieve these medals’",
+        "url": "https://www.hindustantimes.com/trending/irish-olympic-cyclist-alice-sharpe-left-heartbroken-as-medals-and-bag-are-stolen-in-uk-i-worked-incredibly-hard-to-achieve-these-medals-101798100194263.html",
         "kind": "비극·범죄",
-        "event": "egypt-pyramid-deportation",
-        "reason": "이집트에서 이탈리아 유튜버가 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 기자재를 들고 ",
-        "result": "매체 상한"
-      },
-      {
-        "source": "Good News Network",
-        "title": "102-Year-Old ‘Mimmie’ Has Hand-Stitched About 129 Christmas Ornaments for Her 9 Great-Grandchildren",
-        "url": "https://www.goodnewsnetwork.org/102-year-old-mimmie-129-christmas-ornaments-great-grandchildren/",
-        "kind": "사람·도전",
-        "event": "mimmie-christmas-ornaments",
-        "reason": "102세 할머니가 9명의 증손주들을 위해 약 129개의 크리스마스 장식을 손수 바느질해 선물하는 훈훈한 이야기이다. 누가, 어디서, 무엇을 했는지가 분명해 독자들이 가볍게 읽고 남에게 이야기하기 좋다.",
+        "event": "olympic-cyclist-medal-theft-uk",
+        "reason": "영국에서 아일랜드 올림픽 사이클 선수가 노력한 메달과 가방을 도난당한 실제 사건으로, 감정이입이 되고 남에게 이야기해주고 싶은 내용입니다. 누가, 어디서, 무엇을 했는지가 분명합니다.",
         "result": "선정"
       },
       {
-        "source": "Daily Star",
-        "title": "Woman with terminal cancer 'died' but what she saw on 'other side' brought her back",
-        "url": "https://www.dailystar.co.uk/news/world-news/woman-terminal-cancer-died-what-37987628",
-        "kind": "사람·도전",
-        "event": "cancer-near-death-experience",
-        "reason": "말기 암 환자가 임종 직전 경험한 사후세계 체험을 통해 다시 살아났다는 신기하고 감동적인 이야기이다. 누가, 어디서, 무엇을 했는지가 분명해 흥미롭다.",
-        "result": "예비"
-      },
-      {
         "source": "Hindustan Times",
-        "title": "12-year-old’s UK beach find turns out to be 700,000-year-old mammoth tooth she nearly ‘threw in the sea’",
-        "url": "https://www.hindustantimes.com/trending/12yearolds-uk-beach-find-turns-out-to-be-700-000-year-old-mammoth-tooth-she-nearly-threw-in-the-sea-101798075783405.html",
+        "title": "Ancient demon head worth  ₹1 crore found in passenger's suitcase at Heathrow Airport",
+        "url": "https://www.hindustantimes.com/trending/ancient-demon-head-worth-1-crore-found-in-passengers-suitcase-at-heathrow-airport-101798089000939.html",
         "kind": "발견·장소",
-        "event": "mammoth-tooth-uk-beach",
-        "reason": "영국 해변에서 12세 소녀가 거의 바다에 버릴 뻔한 70만 년 된 매머드 이빨 화석을 발견한 놀랍고 신기한 사건이다. 누가, 어디서, 무엇을 했는지가 명확해 독자들이 흥미롭게 읽을 수 있다.",
+        "event": "ancient-demon-head-heathrow",
+        "reason": "런던 히드로 공항에서 고대 악마 머리 조각이 발견된 신기한 사건으로, 실제로 일어난 일이며 누가, 어디서, 무엇을 했는지가 분명합니다. 역사적 가치가 있는 발견이라 흥미롭습니다.",
+        "result": "예비"
+      },
+      {
+        "source": "Good News Network",
+        "title": "Green-Thumbed Coder Builds App for Locating Nearby Ancient Trees That Are ‘Worth a Detour’",
+        "url": "https://www.goodnewsnetwork.org/green-thumbed-coder-builds-app-for-locating-nearby-ancient-trees-that-are-worth-a-detour/",
+        "kind": "사람·도전",
+        "event": "ancient-trees-app",
+        "reason": "고대 나무를 찾아주는 앱을 만든 개발자의 이야기로, 신기하고 훈훈한 내용입니다. 누가, 어디서, 무엇을 했는지가 분명하며, 자연과 기술의 조화가 흥미롭습니다.",
+        "result": "매체 상한"
+      },
+      {
+        "source": "Hindustan Times",
+        "title": "Austrian driver fined  ₹14,000 after his alarm clock kept waking neighbours",
+        "url": "https://www.hindustantimes.com/trending/austrian-driver-fined-14-000-after-his-alarm-clock-kept-waking-neighbours-101798092101944.html",
+        "kind": "비극·범죄",
+        "event": "alarm-clock-fine-austria",
+        "reason": "오스트리아에서 알람 시계 때문에 이웃들이 경찰에 신고해 운전자가 벌금을 물게 된 웃긴 실제 사건입니다. 누가, 어디서, 무엇을 했는지가 분명하며, 가볍게 읽기 좋은 이야기입니다.",
         "result": "매체 상한"
       },
       {
         "source": "서울신문",
-        "title": "수술 끝나고 눈 떠보니 ‘女 가슴’이…35세 男인플루언서, 원정 성형 ‘날벼락’ [월드픽]",
-        "url": "https://www.seoul.co.kr/news/newsView.php?id=20261223500126",
-        "kind": "비극·범죄",
-        "event": "turkey-plastic-surgery-mistake",
-        "reason": "실제로 일어난 일인데 처음 들으면 '진짜?' 소리가 나오는 사건이며, 웃기고 신기해서 남에게 말해주고 싶은 이야기입니다. 누가(브라질 출신 남성 인플루언서), 어디서(튀르키예), 무엇을(원정 성형수술 중 여성용 가슴 보형물이 들어감) 했는지가 분명히 나옵니다.",
+        "title": "“보기만 해도 소름”…부엌 벽면 뒤덮은 ‘거대 말벌집’에 中 ‘술렁’ [월드픽]",
+        "url": "https://www.seoul.co.kr/news/newsView.php?id=20261224500108",
+        "kind": "동물",
+        "event": "china-hornet-nest-kitchen",
+        "reason": "중국 가정집 부엌 벽에 거대한 말벌집이 생긴 실제 사건으로, 처음 들으면 '진짜?'라는 반응이 나올 만큼 신기하고 소름 끼치는 이야기입니다. 누가 어디서 무엇을 했는지가 명확히 나와 있고, 벌들이 겨울철이라 얌전하다는 점도 흥미롭습니다. 직장인들이 점심시간에 가볍게 읽기 좋고, 주변에 이야기해주기 좋은 소재입니다.",
         "result": "예비"
       },
       {
         "source": "서울신문",
-        "title": "‘지독한 발냄새’에 영화관 아수라장…中 ‘민폐 관객’ 찾느라 상영 중단 [월드픽]",
-        "url": "https://www.seoul.co.kr/news/newsView.php?id=20261223500072",
-        "kind": "동물",
-        "event": "china-movie-theater-smell",
-        "reason": "실제로 일어난 일인데 처음 들으면 '진짜?' 소리가 나오는 사건이며, 웃기고 신기해서 남에게 말해주고 싶은 이야기입니다. 누가(중국 영화관 관객), 어디서(중국 랴오닝성 영화관), 무엇을(발 냄새로 인해 영화 상영 중단) 했는지가 분명히 나옵니다.",
+        "title": "‘안성탕면+죽순’ 조리법 대만서 난리…입소문 타고 진열대 ‘텅텅’ [월드픽]",
+        "url": "https://www.seoul.co.kr/news/newsView.php?id=20261224500196",
+        "kind": "음식·물건",
+        "event": "taiwan-ramen-bamboo-shoot",
+        "reason": "대만에서 한국 라면인 안성탕면에 죽순을 넣어 끓이는 조리법이 SNS를 통해 인기를 끌며 매장 진열대가 텅 빌 정도로 화제가 된 실제 사건이다. 국내 20~30대 직장인들이 점심시간에 가볍게 읽기 좋고, '진짜?'라는 반응을 유발할 만한 신기한 음식 조리법 이야기이며, 누가 어디서 무엇을 했는지가 분명히 나온다.",
         "result": "예비"
       }
     ],
     "final_out": [
       {
-        "source": "Daily Star",
-        "title": "Woman 'died' from heroin overdose and says she 'sobbed at gates of hell'",
-        "url": "https://www.dailystar.co.uk/news/weird-news/woman-died-heroin-overdose-says-38008149",
-        "kind": "사람·도전"
-      },
-      {
-        "source": "Good News Network",
-        "title": "Santa Still Reaches the Most Remote Places on Earth Thanks to the Longest-Running Humanitarian Mission",
-        "url": "https://www.goodnewsnetwork.org/operation-christmas-drop-record-300-bundles-remote-pacific-islands/",
+        "source": "Hindustan Times",
+        "title": "Zerodha customer invites entire team to wedding reception, Nithin Kamath shares email: 'Investment pakka hai, rishta bhi'",
+        "url": "https://www.hindustantimes.com/trending/zerodha-customer-invites-entire-team-to-wedding-reception-nithin-kamath-shares-email-investment-pakka-hai-rishta-bhi-101798122928292.html",
         "kind": "사람·도전"
       },
       {
         "source": "Hindustan Times",
-        "title": "‘The universe is putting on quite a light show’: NASA shares incredible pic of Christmas Tree Cluster",
-        "url": "https://www.hindustantimes.com/trending/the-universe-is-putting-on-quite-a-light-show-nasa-shares-incredible-pic-of-christmas-tree-cluster-101797997663983.html",
-        "kind": "발견·장소"
-      },
-      {
-        "source": "Good News Network",
-        "title": "His Grandfather Represented MLK. Now This Judge Is Going Viral for Freeing a Wrongfully Convicted Man",
-        "url": "https://www.goodnewsnetwork.org/his-grandfather-represented-mlk-now-this-judge-is-going-viral-for-freeing-a-wrongfully-convicted-man/",
+        "title": "US police department scraps plan to auction off K9 dog after public outrage",
+        "url": "https://www.hindustantimes.com/trending/us/us-police-department-scraps-plan-to-auction-off-k9-dog-after-public-outrage-101798084445292.html",
         "kind": "비극·범죄"
       },
       {
-        "source": "Hindustan Times",
-        "title": "US tech university hails student Hemil Thakkar for his custom-built gift for his girlfriend",
-        "url": "https://www.hindustantimes.com/trending/us-tech-university-hails-student-hemil-thakkar-for-his-custom-built-gift-for-his-girlfriend-101798018159808.html",
+        "source": "Daily Star",
+        "title": "Woman swaps turkey dinner for Tenerife and bikinis and 'won't spend Christmas in UK again'",
+        "url": "https://www.dailystar.co.uk/real-life/i-swapped-turkey-dinner-tenerife-38010181",
         "kind": "사람·도전"
       },
       {
         "source": "Hindustan Times",
-        "title": "California to Florida on a skateboard in 38 days: American man bags world record",
-        "url": "https://www.hindustantimes.com/trending/california-to-florida-on-a-skateboard-in-38-days-american-man-bags-world-record-101798014700804.html",
+        "title": "From financial analyst to cake artist: Pune baker Prachi Dhabal Deb turns cake icing into Indian heritage art",
+        "url": "https://www.hindustantimes.com/trending/from-financial-analyst-to-cake-artist-pune-baker-prachi-dhabal-deb-turns-cake-icing-into-indian-heritage-art-101798114487585.html",
         "kind": "사람·도전"
       }
     ]
@@ -461,59 +480,59 @@
   "rejected": [],
   "published": [
     {
-      "source": "Vice",
-      "headline": "실험실 침팬지 로저, 최초로 심장 박동기 이식 수술 성공",
-      "url": "https://www.vice.com/en/article/meet-roger-the-first-chimp-known-to-receive-a-pacemaker/",
-      "image": "https://www.vice.com/wp-content/uploads/sites/2/2026/12/Meet-Roger-the-First-Chimp-Known-to-Receive-a-Pacemaker.jpg?w=1280",
-      "kind": "동물",
-      "topic": "동물",
-      "event": "chimp-pacemaker-implant",
-      "reason": "35세 실험용 침팬지가 심장박동 이상으로 위험한 상태였으나 인공 심박조율기를 이식받아 안정된 상태로 살아가고 있다는 독특하고 놀라운 동물 의료 사례이다. 누가, 어디서, 무엇을 했는지가 분명히 나와 있어 흥미롭고 남에게 이야기하기 좋다.",
-      "why": "로저는 수술 후 상처를 건드려 박동기를 제거할 위험이 있어, 무선 크기의 박동기를 혈관을 통해 직접 심장에 삽입하는 방식을 선택했습니다."
-    },
-    {
-      "source": "Hindustan Times",
-      "headline": "아이다호 남성, 수염에 겨우살이 3.16kg 넣어 기네스 세계기록 달성",
-      "url": "https://www.hindustantimes.com/trending/idaho-man-stuffs-3-kg-of-mistletoe-into-his-beard-earns-guinness-world-record-with-latest-peculiar-feat-101798012262385.html",
-      "image": "https://www.hindustantimes.com/ht-img/img/2026/12/23/1600x900/logo/Untitled_Design_1798012947231_Y5h0_1798012950239_YWjB_a1bc7717-bfe7-46df-951d-24c0099b9fbc_VMKJ.png",
+      "source": "Good News Network",
+      "headline": "조산아 쌍둥이, 509일 병원 생활 끝에 첫 크리스마스 가족과 함께 보내",
+      "url": "https://www.goodnewsnetwork.org/nicu-twins-first-christmas/",
+      "image": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/12/Brown-family-at-home-courtesy-of-Jason-Brown.jpg",
       "kind": "사람·도전",
       "topic": "사람",
-      "event": "mistletoe-beard-world-record",
-      "reason": "미국 아이다호의 한 남성이 3kg 이상의 겨우살이를 수염에 넣어 기네스 세계 기록을 세운 독특하고 웃긴 사건이다. 누가, 어디서, 무엇을 했는지가 명확해 가볍게 읽기 좋다.",
-      "why": "이번 기록 도전은 연말 자선 행사 'Light the World'에서 진행되었으며, 겨우살이를 수염에 넣는 독특한 방식으로 축제 분위기를 더하기 위해 시도되었습니다."
+      "event": "twins-nicu-christmas-texas",
+      "reason": "실제로 일어난 감동적인 이야기로, 극적으로 조산한 쌍둥이가 509일간의 NICU 치료 후 첫 크리스마스를 함께 보내는 모습이 훈훈하고 남에게 이야기해주고 싶은 내용입니다. 미국 텍사스에서 일어난 일이며, 누가, 어디서, 무엇을 했는지가 분명합니다.",
+      "why": "23주에 태어난 아기의 생존율은 약 절반이며, 쿠퍼는 중증 복부 감염과 심장 폐 압박 등 위기를 겪었으나 의료진의 헌신적인 치료 덕분에 회복할 수 있었습니다."
     },
     {
       "source": "Good News Network",
-      "headline": "독일 출신 노마드, 7년간 포르투갈 해안과 섬에서 1.6톤 플라스틱 쓰레기 수거 완료",
-      "url": "https://www.goodnewsnetwork.org/man-spent-7-years-picking-up-plastic-on-portugals-coastline-1-6-tons-and-a-million-cigarettes/",
-      "image": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/12/credit-The-Trash-Traveller.jpg",
-      "kind": "사람·도전",
-      "topic": "사람",
-      "event": "plastic-cleanup-portugal",
-      "reason": "포르투갈 해안가에서 7년간 1.6톤의 플라스틱과 백만 개의 담배꽁초를 수거한 한 남성의 환경 보호 노력 이야기로 훈훈하고 신기하다. 누가, 어디서, 무엇을 했는지가 분명하다.",
-      "why": "이 프로젝트는 플라스틱 문제와 개인의 책임을 알리기 위해 시작됐으며, 해양 쓰레기가 얼마나 멀리 이동하는지 보여주기 위해 포르투갈의 여러 섬과 해안을 포함해 광범위하게 진행됐습니다."
-    },
-    {
-      "source": "Hindustan Times",
-      "headline": "프랑스 항공기에서 비행 중 출산한 아기, 성년까지 매년 무료 항공권 선물받아",
-      "url": "https://www.hindustantimes.com/trending/midair-birth-on-french-airline-boy-delivered-over-the-atlantic-gifted-annual-free-tickets-until-adulthood-101797994503928.html",
-      "image": "https://www.hindustantimes.com/ht-img/img/2026/12/23/1600x900/logo/Air_Carabes_Viral_Baby_Born_Aboard_1797994647683_NlVX_1797994647924_IaYg_74ddc3c7-530d-41ce-bb4a-146d35101588_j8zX.png",
+      "headline": "켄터키 교도소 수감자 3명, 화재 현장에서 어린이와 할머니 구출",
+      "url": "https://www.goodnewsnetwork.org/kentucky-inmates-rescue-children-grandmother-burning-home/",
+      "image": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/12/maxresdefault-27.jpg",
       "kind": "사람·도전",
       "topic": "사건·사고",
-      "event": "midair-birth-french-airline",
-      "reason": "대서양 상공에서 비행기 안에서 태어난 아기가 평생 무료 항공권을 받는다는 특별한 이야기로, 누가, 어디서, 무엇을 했는지가 명확해 흥미롭다.",
-      "why": "항공사는 출산 당시 승무원과 의사의 신속한 대응과 팀워크를 높이 평가하며, 아기의 특별한 탄생을 기념하기 위해 무료 항공권을 선물하기로 결정했습니다."
+      "event": "inmates-fire-rescue",
+      "reason": "미국에서 실제로 일어난 용감한 행동 이야기로, 아침 출근길에 연기를 발견한 수감자들이 불타는 집에 뛰어들어 아이들과 할머니를 구한 훈훈한 사건입니다. 누가, 어디서, 무엇을 했는지가 명확하며, 직장인들이 점심시간에 읽기 좋은 이야기입니다.",
+      "why": "이들은 교도소 내 경범죄 수감자로서 지역 재활용 프로그램에 참여 중이었으며, 출근길에 화재를 목격해 즉각적인 행동에 나섰습니다."
     },
     {
-      "source": "Good News Network",
-      "headline": "102세 할머니, 22년간 손수 만든 크리스마스 장식품을 증손주들에게 선물",
-      "url": "https://www.goodnewsnetwork.org/102-year-old-mimmie-129-christmas-ornaments-great-grandchildren/",
-      "image": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/12/christmas-bell-featured-16x9-1.jpg",
+      "source": "Vice",
+      "headline": "세계에서 가장 큰 소리로 야옹하는 고양이 '도넛', 기네스 기록 달성",
+      "url": "https://www.vice.com/en/article/a-deaf-cat-named-donut-just-set-the-guinness-record-for-loudest-meow/",
+      "image": "https://www.vice.com/wp-content/uploads/sites/2/2026/12/Donut-the-cat-hitting-guiness-world-record-for-loudest-meow-122126-c82b06dce45b4f24b76de91d63963c61-e1798128615913.jpg?w=1200",
+      "kind": "동물",
+      "topic": "동물",
+      "event": "deaf-cat-guinness-record",
+      "reason": "청각장애가 있는 고양이가 세계에서 가장 큰 울음소리로 기네스 기록을 세웠다는 신기하고 웃긴 이야기입니다. 누가, 어디서, 무엇을 했는지가 분명하며, 가볍게 읽기 좋고 남에게 이야기해주기 좋은 내용입니다.",
+      "why": "도넛이 크게 울부짖는 이유는 청각 장애로 인해 자신의 소리를 듣지 못하고 가슴 깊은 곳의 진동을 느끼며 최대한 크게 소리를 내기 때문입니다."
+    },
+    {
+      "source": "Vice",
+      "headline": "리처드 애쉬크로스, 2002년 도난당한 기타 10년 만에 되찾아",
+      "url": "https://www.vice.com/en/article/90s-rock-singer-reunited-with-stolen-guitar-10-years-after-it-disappeared/",
+      "image": "https://www.vice.com/wp-content/uploads/sites/2/2026/12/Web_Photo_Editor-2026-12-24T155002.438.jpg?w=1200",
       "kind": "사람·도전",
       "topic": "사람",
-      "event": "mimmie-christmas-ornaments",
-      "reason": "102세 할머니가 9명의 증손주들을 위해 약 129개의 크리스마스 장식을 손수 바느질해 선물하는 훈훈한 이야기이다. 누가, 어디서, 무엇을 했는지가 분명해 독자들이 가볍게 읽고 남에게 이야기하기 좋다.",
-      "why": "토니 할머니는 70년 전 금연을 결심하며 바느질을 시작했고, 현재는 부상으로 인해 의자에 앉아 지내면서 바느질이 좋은 치료와 시간 보내기 수단이 되기 때문입니다."
+      "event": "rock-guitar-reunion",
+      "reason": "10년 전에 도난당한 기타를 90년대 록 가수가 다시 찾은 희귀하고 신기한 사건입니다. 누가, 어디서, 무엇을 했는지가 분명하며, 음악 팬이나 일반 독자 모두 흥미롭게 읽을 수 있습니다.",
+      "why": "기타 회사인 깁슨이 경찰과 협력해 도난 기타를 추적하는 시스템을 운영하고 있기 때문입니다."
+    },
+    {
+      "source": "Hindustan Times",
+      "headline": "아일랜드 올림픽 사이클 선수 앨리스 샤프, 영국서 메달과 가방 도난당해",
+      "url": "https://www.hindustantimes.com/trending/irish-olympic-cyclist-alice-sharpe-left-heartbroken-as-medals-and-bag-are-stolen-in-uk-i-worked-incredibly-hard-to-achieve-these-medals-101798100194263.html",
+      "image": "https://www.hindustantimes.com/ht-img/img/2026/12/24/1600x900/logo/Alice_Sharpe_Olympic_Medal_Bag_Stolen_UK_Irish__1798100598435_a306_1798100598928_5V8h_ade8beec-38de-4d5a-b2d5-c2250abd06c6_mRuv.jpg",
+      "kind": "비극·범죄",
+      "topic": "사건·사고",
+      "event": "olympic-cyclist-medal-theft-uk",
+      "reason": "영국에서 아일랜드 올림픽 사이클 선수가 노력한 메달과 가방을 도난당한 실제 사건으로, 감정이입이 되고 남에게 이야기해주고 싶은 내용입니다. 누가, 어디서, 무엇을 했는지가 분명합니다.",
+      "why": "샤프가 도난당한 메달은 진짜 금이나 은이 아니지만, 그녀가 초등학교에서 아이들을 격려하기 위해 사용해온 소중한 상징물입니다."
     }
   ]
 }

@@ -1,12 +1,5 @@
 [
  {
-  "date": "2026-12-10",
-  "source": "Hindustan Times",
-  "title": "Canadian ex-flight attendant who posed as pilot to take 245 free flights sentenced to 6 months in US prison",
-  "url": "https://www.hindustantimes.com/trending/us/canadian-ex-flight-attendant-who-posed-as-pilot-to-take-245-free-flights-sentenced-to-6-months-in-us-prison-101796809772805.html",
-  "event": "canadian-flight-attendant-fraud"
- },
- {
   "date": "2026-12-11",
   "source": "Hindustan Times",
   "title": "Punch, monkey who won hearts worldwide with his stuffed orangutan toy, dies in Japan",
@@ -460,5 +453,40 @@
   "title": "102-Year-Old ‘Mimmie’ Has Hand-Stitched About 129 Christmas Ornaments for Her 9 Great-Grandchildren",
   "url": "https://www.goodnewsnetwork.org/102-year-old-mimmie-129-christmas-ornaments-great-grandchildren/",
   "event": "mimmie-christmas-ornaments"
+ },
+ {
+  "date": "2026-12-25",
+  "source": "Good News Network",
+  "title": "Twins Born at 23 Weeks Spend First Christmas Together After 509 Days in the NICU",
+  "url": "https://www.goodnewsnetwork.org/nicu-twins-first-christmas/",
+  "event": "twins-nicu-christmas-texas"
+ },
+ {
+  "date": "2026-12-25",
+  "source": "Good News Network",
+  "title": "Three Inmates Rush Into Burning Home to Rescue 2 Children and Their Grandmother",
+  "url": "https://www.goodnewsnetwork.org/kentucky-inmates-rescue-children-grandmother-burning-home/",
+  "event": "inmates-fire-rescue"
+ },
+ {
+  "date": "2026-12-25",
+  "source": "Vice",
+  "title": "A Deaf Cat Named Donut Just Set the Guinness Record for Loudest Meow",
+  "url": "https://www.vice.com/en/article/a-deaf-cat-named-donut-just-set-the-guinness-record-for-loudest-meow/",
+  "event": "deaf-cat-guinness-record"
+ },
+ {
+  "date": "2026-12-25",
+  "source": "Vice",
+  "title": "90s Rock Singer Reunited With Stolen Guitar 10 Years After It Disappeared",
+  "url": "https://www.vice.com/en/article/90s-rock-singer-reunited-with-stolen-guitar-10-years-after-it-disappeared/",
+  "event": "rock-guitar-reunion"
+ },
+ {
+  "date": "2026-12-25",
+  "source": "Hindustan Times",
+  "title": "Irish Olympic cyclist Alice Sharpe left heartbroken as medals and bag are stolen in UK: ‘I worked incredibly hard to achieve these medals’",
+  "url": "https://www.hindustantimes.com/trending/irish-olympic-cyclist-alice-sharpe-left-heartbroken-as-medals-and-bag-are-stolen-in-uk-i-worked-incredibly-hard-to-achieve-these-medals-101798100194263.html",
+  "event": "olympic-cyclist-medal-theft-uk"
  }
 ]

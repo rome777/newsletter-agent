@@ -1,40 +1,5 @@
 [
  {
-  "date": "2026-12-11",
-  "source": "Hindustan Times",
-  "title": "Punch, monkey who won hearts worldwide with his stuffed orangutan toy, dies in Japan",
-  "url": "https://www.hindustantimes.com/trending/punch-the-monkey-who-won-hearts-worldwide-with-his-stuffed-orangutan-toy-dies-aged-1-in-japan-101796979513351.html",
-  "event": "japan-monkey-toy-death"
- },
- {
-  "date": "2026-12-11",
-  "source": "Hindustan Times",
-  "title": "Danish comedian unknowingly filmed for 4 months in real-life Truman Show, says experience left him angry",
-  "url": "https://www.hindustantimes.com/trending/danish-comedian-unknowingly-filmed-for-4-months-in-real-life-truman-show-says-experience-left-him-angry-101796910774393.html",
-  "event": "denmark-truman-show"
- },
- {
-  "date": "2026-12-11",
-  "source": "Daily Star",
-  "title": "Man gets compliment at cinema and is floored when he realises who it's from",
-  "url": "https://www.dailystar.co.uk/showbiz/man-gets-compliment-cinema-floored-37964519",
-  "event": "cinema-compliment"
- },
- {
-  "date": "2026-12-11",
-  "source": "Daily Star",
-  "title": "Man who 'died three times' says Jesus sent him back with a truly chilling message",
-  "url": "https://www.dailystar.co.uk/news/weird-news/man-who-died-three-times-37964974",
-  "event": "near-death-experience"
- },
- {
-  "date": "2026-12-11",
-  "source": "서울신문",
-  "title": "베트남 미인대회 최초 한국혼혈女대생, 연예계 진출 전면 거부한 사연…“서울교대 가고파”",
-  "url": "https://www.seoul.co.kr/news/newsView.php?id=20261210500321",
-  "event": "vietnam-beauty-contest-korean-mixed-student"
- },
- {
   "date": "2026-12-12",
   "source": "Hindustan Times",
   "title": "US girl, 11, walks past mountain lion without noticing it as she was thinking about Pokémon cards",
@@ -488,5 +453,40 @@
   "title": "Irish Olympic cyclist Alice Sharpe left heartbroken as medals and bag are stolen in UK: ‘I worked incredibly hard to achieve these medals’",
   "url": "https://www.hindustantimes.com/trending/irish-olympic-cyclist-alice-sharpe-left-heartbroken-as-medals-and-bag-are-stolen-in-uk-i-worked-incredibly-hard-to-achieve-these-medals-101798100194263.html",
   "event": "olympic-cyclist-medal-theft-uk"
+ },
+ {
+  "date": "2026-12-26",
+  "source": "Good News Network",
+  "title": "17-Year-Old ‘Sock Kid’ Collects and Donates More than 20,000 Winter Items Over 10 Years",
+  "url": "https://www.goodnewsnetwork.org/sock-kid-aiden-silverton-20836-winter-items/",
+  "event": "sock-kid-charity-donation-usa"
+ },
+ {
+  "date": "2026-12-26",
+  "source": "Hindustan Times",
+  "title": "United Airlines co-pilot becomes 'incapacitated' mid-air, flight attendant steps in to assist with landing in Denver",
+  "url": "https://www.hindustantimes.com/trending/us/united-airlines-co-pilot-becomes-incapacitated-mid-air-flight-attendant-steps-in-to-assist-with-landing-in-denver-101798212592669.html",
+  "event": "united-flight-attendant-landing-usa"
+ },
+ {
+  "date": "2026-12-26",
+  "source": "Hindustan Times",
+  "title": "British woman’s secret hand signal for help gets abusive boyfriend 11 years in jail",
+  "url": "https://www.hindustantimes.com/trending/british-woman-s-secret-hand-signal-for-help-gets-abusive-boyfriend-11-years-in-jail-101798170718269.html",
+  "event": "uk-hand-signal-abuse-case"
+ },
+ {
+  "date": "2026-12-26",
+  "source": "Daily Star",
+  "title": "Man who wanted pec implants and woke up with boobs forced to wear bra and avoid family",
+  "url": "https://www.dailystar.co.uk/news/latest-news/man-who-wanted-pec-implants-38012170",
+  "event": "turkey-pec-implant-surgery-fail"
+ },
+ {
+  "date": "2026-12-26",
+  "source": "Daily Star",
+  "title": "Massive rat scurries out from under Christmas tree in front of horrified family",
+  "url": "https://www.dailystar.co.uk/news/latest-news/massive-rat-scurries-out-under-38006229",
+  "event": "uk-rat-christmas-tree"
  }
 ]

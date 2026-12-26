@@ -1,222 +1,143 @@
 {
-  "at": "2026-12-25T10:52:15",
+  "at": "2026-12-26T10:47:35",
   "sent": "sent",
   "log": [
-    "① 수집   24시간 time window · 57건 · 소스 7곳 · 응답 없음 ['Indian Express']",
-    "② 선별   57 → 홍보 제외 57 → 라벨 제외 30 → 예선 2조 14 → 5건 + 예비 3",
-    "   선정 [Good News Network] Twins Born at 23 Weeks Spend First Christmas Toget — 실제로 일어난 감동적인 이야기로, 극적으로 조산한 쌍둥이가 509일간의 NICU 치료 후 첫 크리스마스를 함께 보내는 모습이 훈훈하고 남에게 이야기해주고 싶은 내용입니다. 미국 텍사스에서 일어난 일이며, 누가, 어디서, 무엇을 했는지가 분명합니다.",
-    "   선정 [Good News Network] Three Inmates Rush Into Burning Home to Rescue 2 C — 미국에서 실제로 일어난 용감한 행동 이야기로, 아침 출근길에 연기를 발견한 수감자들이 불타는 집에 뛰어들어 아이들과 할머니를 구한 훈훈한 사건입니다. 누가, 어디서, 무엇을 했는지가 명확하며, 직장인들이 점심시간에 읽기 좋은 이야기입니다.",
-    "   선정 [Vice] A Deaf Cat Named Donut Just Set the Guinness Recor — 청각장애가 있는 고양이가 세계에서 가장 큰 울음소리로 기네스 기록을 세웠다는 신기하고 웃긴 이야기입니다. 누가, 어디서, 무엇을 했는지가 분명하며, 가볍게 읽기 좋고 남에게 이야기해주기 좋은 내용입니다.",
-    "   선정 [Vice] 90s Rock Singer Reunited With Stolen Guitar 10 Yea — 10년 전에 도난당한 기타를 90년대 록 가수가 다시 찾은 희귀하고 신기한 사건입니다. 누가, 어디서, 무엇을 했는지가 분명하며, 음악 팬이나 일반 독자 모두 흥미롭게 읽을 수 있습니다.",
-    "   선정 [Hindustan Times] Irish Olympic cyclist Alice Sharpe left heartbroke — 영국에서 아일랜드 올림픽 사이클 선수가 노력한 메달과 가방을 도난당한 실제 사건으로, 감정이입이 되고 남에게 이야기해주고 싶은 내용입니다. 누가, 어디서, 무엇을 했는지가 분명합니다.",
-    "   예비 [Hindustan Times] Ancient demon head worth  ₹1 crore found in passen — 런던 히드로 공항에서 고대 악마 머리 조각이 발견된 신기한 사건으로, 실제로 일어난 일이며 누가, 어디서, 무엇을 했는지가 분명합니다. 역사적 가치가 있는 발견이라 흥미롭습니다.",
-    "   예비 [서울신문] “보기만 해도 소름”…부엌 벽면 뒤덮은 ‘거대 말벌집’에 中 ‘술렁’ [월드픽] — 중국 가정집 부엌 벽에 거대한 말벌집이 생긴 실제 사건으로, 처음 들으면 '진짜?'라는 반응이 나올 만큼 신기하고 소름 끼치는 이야기입니다. 누가 어디서 무엇을 했는지가 명확히 나와 있고, 벌들이 겨울철이라 얌전하다는 점도 흥미롭습니다. 직장인들이 점심시간에 가볍게 읽기 좋고, 주변에 이야기해주기 좋은 소재입니다.",
-    "   예비 [서울신문] ‘안성탕면+죽순’ 조리법 대만서 난리…입소문 타고 진열대 ‘텅텅’ [월드픽] — 대만에서 한국 라면인 안성탕면에 죽순을 넣어 끓이는 조리법이 SNS를 통해 인기를 끌며 매장 진열대가 텅 빌 정도로 화제가 된 실제 사건이다. 국내 20~30대 직장인들이 점심시간에 가볍게 읽기 좋고, '진짜?'라는 반응을 유발할 만한 신기한 음식 조리법 이야기이며, 누가 어디서 무엇을 했는지가 분명히 나온다.",
-    "④ 검수   8 → 5건",
+    "① 수집   24시간 time window · 45건 · 소스 7곳 · 응답 없음 ['Indian Express'] · 0건 ['Metro']",
+    "② 선별   45 → 홍보 제외 45 → 라벨 제외 29 → 예선 2조 14 → 5건 + 예비 2",
+    "   선정 [Good News Network] 17-Year-Old ‘Sock Kid’ Collects and Donates More t — 7살 때부터 시작해 10년간 2만 개 이상의 겨울용품을 모아 기부한 17세 소년의 훈훈한 이야기로, 국내 20~30대 직장인들이 점심시간에 읽기 좋고 남에게도 소개하고 싶을 만한 감동적인 내용이다.",
+    "   선정 [Hindustan Times] United Airlines co-pilot becomes 'incapacitated' m — 미국에서 부조종사가 비행 중 갑자기 의식을 잃자 승무원이 착륙을 도운 실제 사건으로, 긴박하면서도 놀라운 이야기라 흥미롭다.",
+    "   선정 [Hindustan Times] British woman’s secret hand signal for help gets a — 영국에서 학대받던 여성이 비밀 손짓으로 도움을 요청해 가해자가 11년형을 선고받은 사건으로, 실제 사건이며 사회적으로도 의미 있는 이야기다.",
+    "   선정 [Daily Star] Man who wanted pec implants and woke up with boobs — 터키에서 가슴 근육 보형물을 원했으나 여성 가슴처럼 되어 가족에게 숨기느라 고생하는 남성의 황당하고 웃긴 실화로, 처음 들으면 '진짜?' 소리가 나올 만하다.",
+    "   선정 [Daily Star] Massive rat scurries out from under Christmas tree — 영국 가정에서 크리스마스 트리 밑에서 거대한 쥐가 튀어나와 가족들이 놀라는 사건으로, 신기하고 웃긴 이야기라 점심시간 읽기에 적합하다.",
+    "   예비 [Good News Network] Gearheads Roll into Community Toy Drive in a Sleig — 미국에서 구형 구급차를 산타 썰매로 개조해 장난감 기부 행사에 참여한 독특하고 재미있는 이야기로, 신기하고 훈훈하다.",
+    "   예비 [Vice] The Hip-Hop Group That Almost Refused to Record On — 힙합 그룹이 크리스마스 히트곡 녹음을 처음에 거부했다는 이야기는 신기하고 흥미로워서 직장인들이 점심시간에 가볍게 읽기 좋다. 누가, 무엇을 했는지 분명히 나오며, 국내가 아닌 해외 이야기라 적합하다.",
+    "④ 검수   7 → 5건",
     "⑤ 발행   5건 · sent"
   ],
   "selection": {
-    "candidates": 57,
+    "candidates": 45,
     "already_sent": [],
     "promo": [],
     "labels": {
-      "사람·도전": 11,
-      "연예·운세": 8,
-      "일반 뉴스": 20,
-      "비극·범죄": 11,
-      "발견·장소": 3,
-      "동물": 2,
-      "음식·물건": 1,
-      "법·행정": 1
+      "일반 뉴스": 13,
+      "비극·범죄": 10,
+      "사람·도전": 10,
+      "동물": 1,
+      "법·행정": 1,
+      "연예·운세": 9,
+      "기타": 1
     },
     "label_dropped": [
       {
-        "source": "Hindustan Times",
-        "title": "Video: Pelita Air flight returns to Indonesian airport 18 minutes after takeoff due to cabin fire",
-        "url": "https://www.hindustantimes.com/trending/video-pelita-air-flight-returns-to-indonesian-airport-18-minutes-after-takeoff-due-to-cabin-fire-101798128554633.html",
+        "source": "Daily Star",
+        "title": "Full Christmas day menu for prisoners and what they eat behind bars",
+        "url": "https://www.dailystar.co.uk/news/uk-news/full-christmas-day-menu-prisoners-37862067",
+        "kind": "일반 뉴스",
+        "result": "버림(일반 뉴스)"
+      },
+      {
+        "source": "Daily Star",
+        "title": "Hottest Christmas on record as Xmas Day breaks minimum temperature record",
+        "url": "https://www.dailystar.co.uk/news/latest-news/breaking-hottest-christmas-records-xmas-38012427",
+        "kind": "일반 뉴스",
+        "result": "버림(일반 뉴스)"
+      },
+      {
+        "source": "Daily Star",
+        "title": "Binman shares warning over how to get rid of Christmas wrapping paper and cards",
+        "url": "https://www.dailystar.co.uk/news/latest-news/bin-mans-warning-before-throwing-36455631",
         "kind": "일반 뉴스",
         "result": "버림(일반 뉴스)"
       },
       {
         "source": "Hindustan Times",
-        "title": "GoDaddy CEO Aman Bhutani shares 3 red flags he looks for when interviewing job candidates",
-        "url": "https://www.hindustantimes.com/trending/godaddy-ceo-aman-bhutani-shares-3-red-flags-he-looks-for-when-interviewing-job-candidates-101798116598386.html",
+        "title": "Sundar Pichai says ‘Hope you’re enjoying some quiet time’ as he highlights the 2026 Christmas Doodle",
+        "url": "https://www.hindustantimes.com/trending/sundar-pichai-says-hope-you-re-enjoying-some-quiet-time-as-he-highlights-the-2026-christmas-doodle-101798245493212.html",
         "kind": "일반 뉴스",
         "result": "버림(일반 뉴스)"
       },
       {
         "source": "Hindustan Times",
-        "title": "Shoffr CEO Vikas Bardia says failed expansion, cash crunch led to cab firm’s shutdown, calls it ‘heartbreaking’",
-        "url": "https://www.hindustantimes.com/trending/shoffr-ceo-says-failed-expansion-cash-crunch-led-to-cab-firm-s-shutdown-calls-it-heartbreaking-101798108289373.html",
+        "title": "Karnataka man who won  ₹50 crore lottery in Abu Dhabi continues working as shop in-charge in Muscat: 'Still keeping things simple'",
+        "url": "https://www.hindustantimes.com/trending/karnataka-man-who-won-rs-50-crore-lottery-in-abu-dhabi-continues-working-as-shop-in-charge-in-muscat-still-keeping-things-simple-101798205884579.html",
         "kind": "일반 뉴스",
         "result": "버림(일반 뉴스)"
       },
       {
         "source": "Hindustan Times",
-        "title": "Japanese firm tells employees they can do only 3 things at work, asks them to use AI for the rest",
-        "url": "https://www.hindustantimes.com/trending/japanese-firm-tells-employees-they-can-do-only-3-things-at-work-asks-them-to-use-ai-for-the-rest-101798103763657.html",
+        "title": "Robinhood CEO wants employees to be ‘24/7 employees’ with AI help: ‘You can do this while still sleeping’",
+        "url": "https://www.hindustantimes.com/trending/robinhood-ceo-wants-employees-to-be-24-7-employees-with-ai-help-you-can-do-this-while-still-sleeping-101798193513864.html",
         "kind": "일반 뉴스",
         "result": "버림(일반 뉴스)"
       },
       {
         "source": "Hindustan Times",
-        "title": "Noida customer ordered 21 phones through Zepto this year, spending  ₹3.46 lakh in one go",
-        "url": "https://www.hindustantimes.com/trending/noida-customer-ordered-21-phones-through-zepto-this-year-spending-3-46-lakh-in-one-go-101798100936893.html",
+        "title": "China exam authority faces backlash for asking students to trim their eyelashes",
+        "url": "https://www.hindustantimes.com/trending/china-exam-authority-faces-backlash-for-asking-students-to-trim-their-eyelashes-101798181089606.html",
         "kind": "일반 뉴스",
         "result": "버림(일반 뉴스)"
       },
       {
         "source": "Hindustan Times",
-        "title": "McKinsey urges consultants to stop ‘mindless’ AI use as bills soar: report",
-        "url": "https://www.hindustantimes.com/trending/mckinsey-urges-consultants-to-stop-mindless-ai-use-as-bills-soar-report-101798079785994.html",
+        "title": "Sridhar Vembu shares he has stopped writing code by hand, reveals using Gemini and Claude",
+        "url": "https://www.hindustantimes.com/trending/sridhar-vembu-shares-he-has-stopped-writing-code-by-hand-reveals-using-gemini-and-claude-101798179315475.html",
+        "kind": "일반 뉴스",
+        "result": "버림(일반 뉴스)"
+      },
+      {
+        "source": "Hindustan Times",
+        "title": "South Korean billionaire ordered to pay $706 million to ex-wife in ‘divorce of the century’",
+        "url": "https://www.hindustantimes.com/trending/south-korean-billionaire-ordered-to-pay-706-million-to-ex-wife-in-divorce-of-the-century-101798165857906.html",
+        "kind": "법·행정",
+        "result": "버림(국내)"
+      },
+      {
+        "source": "Hindustan Times",
+        "title": "Assam CM Himanta Biswa Sarma reacts to Harsh Goenka’s post on smartphone addiction, says he’ll cut his own screentime",
+        "url": "https://www.hindustantimes.com/trending/assam-cm-himanta-biswa-sarma-reacts-to-harsh-goenka-s-post-on-smartphone-addiction-says-he-ll-cut-his-own-screentime-101798164710855.html",
         "kind": "일반 뉴스",
         "result": "버림(일반 뉴스)"
       },
       {
         "source": "Vice",
-        "title": "Music Festivals Are Losing a Mental Health Lifeline That Started at Glastonbury More Than 50 Years Ago",
-        "url": "https://www.vice.com/en/article/music-festivals-are-losing-a-mental-health-lifeline-that-started-at-glastonbury-more-than-50-years-ago/",
+        "title": "New Rockstar Trademark Hints at Major GTA 6 Online Features",
+        "url": "https://www.vice.com/en/article/gta-6-online-features-sixm-rockstar-trademark/",
         "kind": "일반 뉴스",
         "result": "버림(일반 뉴스)"
       },
       {
-        "source": "Good News Network",
-        "title": "Seoul Sees Return of Eurasian Otters After 30 Years of Absence in the Han River",
-        "url": "https://www.goodnewsnetwork.org/seoul-sees-return-of-eurasian-otters-after-30-years-of-absence-in-the-han-river/",
-        "kind": "발견·장소",
-        "result": "버림(국내)"
-      },
-      {
-        "source": "서울신문",
-        "title": "닛산은 도요타, 벤츠는 中지리차와… ‘적과의 동침’",
-        "url": "https://www.seoul.co.kr/news/newsView.php?id=20261225012008",
-        "kind": "일반 뉴스",
-        "result": "버림(일반 뉴스)"
-      },
-      {
-        "source": "서울신문",
-        "title": "대만, 설날에 전 국민 40만원 ‘AI 배당금’",
-        "url": "https://www.seoul.co.kr/news/newsView.php?id=20261225012007",
-        "kind": "일반 뉴스",
-        "result": "버림(일반 뉴스)"
-      },
-      {
-        "source": "서울신문",
-        "title": "미중 무역 휴전… 6개월 임시 연장[뉴스 프리즘]",
-        "url": "https://www.seoul.co.kr/news/newsView.php?id=20261225001008",
-        "kind": "일반 뉴스",
-        "result": "버림(일반 뉴스)"
-      },
-      {
-        "source": "서울신문",
-        "title": "미국 기술이 미국 겨눴다…이란 드론서 ‘엔비디아 칩’ 발견 [배틀라인]",
-        "url": "https://www.seoul.co.kr/news/newsView.php?id=20261224500349",
-        "kind": "일반 뉴스",
-        "result": "버림(일반 뉴스)"
-      },
-      {
-        "source": "서울신문",
-        "title": "이수지 입었던 ‘대치맘 패딩’ 브랜드…이젠 지구 반대편서도 안 팔려, 왜",
-        "url": "https://www.seoul.co.kr/news/newsView.php?id=20261224500291",
-        "kind": "일반 뉴스",
-        "result": "버림(일반 뉴스)"
-      },
-      {
-        "source": "서울신문",
-        "title": "“고향에 기부했을 뿐인데…” 답례품으로 ‘순금·다이아’ 뿌리는 이곳",
-        "url": "https://www.seoul.co.kr/news/newsView.php?id=20261224500271",
-        "kind": "일반 뉴스",
-        "result": "버림(일반 뉴스)"
-      },
-      {
-        "source": "서울신문",
-        "title": "“러시아 드론의 4분의 1” 스페이스X, 우크라 드론 속도 제한 인정",
-        "url": "https://www.seoul.co.kr/news/newsView.php?id=20261224500246",
-        "kind": "일반 뉴스",
-        "result": "버림(일반 뉴스)"
-      },
-      {
-        "source": "서울신문",
-        "title": "진도군, 송가인과 연말 특별공연 개최",
-        "url": "https://www.seoul.co.kr/news/newsView.php?id=20261225500028",
-        "kind": "사람·도전",
-        "result": "버림(국내)"
-      },
-      {
-        "source": "서울신문",
-        "title": "교권침해 피해교사 10명 중 8명… “보호절차 이용 안했다”",
-        "url": "https://www.seoul.co.kr/news/newsView.php?id=20261225500026",
-        "kind": "일반 뉴스",
-        "result": "버림(일반 뉴스)"
-      },
-      {
-        "source": "서울신문",
-        "title": "새해에도 ‘저출생과 전쟁’…경북도 4134억원 투입",
-        "url": "https://www.seoul.co.kr/news/newsView.php?id=20261225500024",
-        "kind": "일반 뉴스",
-        "result": "버림(일반 뉴스)"
-      },
-      {
-        "source": "서울신문",
-        "title": "[인사] 농협중앙회·NH농협은행 전남광주본부",
-        "url": "https://www.seoul.co.kr/news/newsView.php?id=20261225500022",
-        "kind": "일반 뉴스",
-        "result": "버림(일반 뉴스)"
-      },
-      {
-        "source": "서울신문",
-        "title": "천안·당진서 불 잇따라…인명피해는 없어",
-        "url": "https://www.seoul.co.kr/news/newsView.php?id=20261225500018",
-        "kind": "비극·범죄",
-        "result": "버림(국내)"
-      },
-      {
-        "source": "서울신문",
-        "title": "“100번 이상 찔렸는데 손바닥만 깨끗” 약혼남 살해한 30대女 잔혹 수법…부모는 시신 확인 포기했다",
-        "url": "https://www.seoul.co.kr/news/newsView.php?id=20261225500016",
-        "kind": "비극·범죄",
-        "result": "버림(국내)"
-      },
-      {
-        "source": "서울신문",
-        "title": "‘1년 비워둔 내 집에 중국인들이’…누군가 월세까지 받아",
-        "url": "https://www.seoul.co.kr/news/newsView.php?id=20261225500014",
-        "kind": "비극·범죄",
-        "result": "버림(국내)"
-      },
-      {
-        "source": "서울신문",
-        "title": "“화면 뚫고 들어갈 듯”…‘산타복 카리나’ 사진 확대한 남편에 아내 분노 폭발 [이슈픽]",
-        "url": "https://www.seoul.co.kr/news/newsView.php?id=20261225500013",
+        "source": "Vice",
+        "title": "K-Pop Superstars aespa Put Their Own Spin on ‘Jingle Bell Rock’ at Disney’s Christmas Day Parade",
+        "url": "https://www.vice.com/en/article/k-pop-superstars-aespa-put-their-own-spin-on-jingle-bell-rock-at-disneys-christmas-day-parade/",
         "kind": "연예·운세",
         "result": "버림(국내)"
       },
       {
-        "source": "서울신문",
-        "title": "“역사의 주객 바뀌고 있다” 한국사 강사 최태성, 전남대 ‘조희대 탄핵 규탄’에 올린 사진",
-        "url": "https://www.seoul.co.kr/news/newsView.php?id=20261225500012",
+        "source": "Good News Network",
+        "title": "Buddhist Kingdom Becomes 48th Nation to Eradicate Malaria",
+        "url": "https://www.goodnewsnetwork.org/buddhist-kingdom-becomes-48th-nation-to-eradicate-malaria/",
         "kind": "일반 뉴스",
         "result": "버림(일반 뉴스)"
       },
       {
         "source": "서울신문",
-        "title": "‘일타강사’ 이지영 “이투스 인강 어렵게 됐다”…수강료 ‘월2만원 vs 연 46만원’ 무슨 일?",
-        "url": "https://www.seoul.co.kr/news/newsView.php?id=20261225500009",
+        "title": "미국 본토 아닌 바로 ‘우리 서해’였다…미군 레이더망에 잡힌 육각별 UAP",
+        "url": "https://www.seoul.co.kr/news/newsView.php?id=20261226500008",
         "kind": "일반 뉴스",
         "result": "버림(일반 뉴스)"
       },
       {
         "source": "서울신문",
-        "title": "김민석 친형 김민웅, 대학생에 “반지성 극치…파시즘 등장 예고” 美 공작 의심도",
-        "url": "https://www.seoul.co.kr/news/newsView.php?id=20261225500001",
+        "title": "산림 재난 대응 ‘선택과 집중’…울진 금강송 등 보호 ‘총력’",
+        "url": "https://www.seoul.co.kr/news/newsView.php?id=20261225500114",
         "kind": "일반 뉴스",
         "result": "버림(일반 뉴스)"
       },
       {
         "source": "서울신문",
-        "title": "최태원, 판결 직후 9440억 지급… 막 내린 ‘세기의 재산분할’",
-        "url": "https://www.seoul.co.kr/news/newsView.php?id=20261225010010",
-        "kind": "법·행정",
+        "title": "어머니에 이어 아들까지…울진서 대를 잇는 식품명인 탄생",
+        "url": "https://www.seoul.co.kr/news/newsView.php?id=20261225500111",
+        "kind": "사람·도전",
         "result": "버림(국내)"
       }
     ],
@@ -225,134 +146,134 @@
         "size": 15,
         "picks": [
           {
-            "source": "Good News Network",
-            "title": "Twins Born at 23 Weeks Spend First Christmas Together After 509 Days in the NICU",
-            "url": "https://www.goodnewsnetwork.org/nicu-twins-first-christmas/",
-            "kind": "사람·도전",
-            "event": "twins-nicu-christmas-texas",
-            "reason": "조산으로 23주에 태어난 쌍둥이가 509일간 신생아 집중 치료실에서 지낸 후 첫 크리스마스를 함께 보내는 감동적인 이야기로, 국내 20~30대 직장인들이 점심시간에 읽기 좋은 훈훈한 내용이다.",
-            "result": "통과"
-          },
-          {
-            "source": "Good News Network",
-            "title": "Three Inmates Rush Into Burning Home to Rescue 2 Children and Their Grandmother",
-            "url": "https://www.goodnewsnetwork.org/kentucky-inmates-rescue-children-grandmother-burning-home/",
-            "kind": "사람·도전",
-            "event": "inmates-fire-rescue",
-            "reason": "화재 현장에서 3명의 수감자가 어린이 2명과 할머니를 구하는 실제 사건으로, 놀랍고 훈훈한 이야기라 주변에 공유하고 싶을 만하다.",
-            "result": "통과"
-          },
-          {
             "source": "Hindustan Times",
-            "title": "Ancient demon head worth  ₹1 crore found in passenger's suitcase at Heathrow Airport",
-            "url": "https://www.hindustantimes.com/trending/ancient-demon-head-worth-1-crore-found-in-passengers-suitcase-at-heathrow-airport-101798089000939.html",
-            "kind": "발견·장소",
-            "event": "ancient-demon-head-heathrow",
-            "reason": "영국 히드로 공항에서 고대 악마 머리 조각이 발견된 사건으로, 신기하고 흥미로운 해외 사건이다.",
-            "result": "통과"
-          },
-          {
-            "source": "Hindustan Times",
-            "title": "Austrian driver fined  ₹14,000 after his alarm clock kept waking neighbours",
-            "url": "https://www.hindustantimes.com/trending/austrian-driver-fined-14-000-after-his-alarm-clock-kept-waking-neighbours-101798092101944.html",
+            "title": "United Airlines co-pilot becomes 'incapacitated' mid-air, flight attendant steps in to assist with landing in Denver",
+            "url": "https://www.hindustantimes.com/trending/us/united-airlines-co-pilot-becomes-incapacitated-mid-air-flight-attendant-steps-in-to-assist-with-landing-in-denver-101798212592669.html",
             "kind": "비극·범죄",
-            "event": "austrian-driver-alarm-clock-fine",
-            "reason": "이웃을 깨우는 알람 시계 때문에 벌금을 물게 된 오스트리아 운전자의 황당한 사건으로, 웃기고 신기한 이야기다.",
+            "event": "united-airlines-flight-attendant-landing-help-2023",
+            "reason": "비행 중 부조종사가 갑자기 무능력 상태가 되어 승무원이 착륙을 도운 사건은 실제로 일어난 일이며, 긴박하고 놀라운 상황이라 직장인들이 점심시간에 흥미롭게 읽을 수 있습니다. 누가, 어디서, 무엇을 했는지 명확히 나옵니다.",
             "result": "통과"
           },
           {
-            "source": "서울신문",
-            "title": "‘안성탕면+죽순’ 조리법 대만서 난리…입소문 타고 진열대 ‘텅텅’ [월드픽]",
-            "url": "https://www.seoul.co.kr/news/newsView.php?id=20261224500196",
-            "kind": "음식·물건",
-            "event": "ansungtangmyun-bamboo-shoot-taiwan",
-            "reason": "대만에서 한국 라면에 죽순을 넣어 끓이는 조리법이 인기를 끌며 매장 진열대가 텅 비는 현상으로, 신기하고 재미있는 해외 식문화 이야기다.",
-            "result": "통과"
-          },
-          {
-            "source": "서울신문",
-            "title": "“보기만 해도 소름”…부엌 벽면 뒤덮은 ‘거대 말벌집’에 中 ‘술렁’ [월드픽]",
-            "url": "https://www.seoul.co.kr/news/newsView.php?id=20261224500108",
-            "kind": "동물",
-            "event": "giant-wasp-nest-china",
-            "reason": "중국 가정집 부엌 벽에 거대한 말벌집이 생겨 화제가 된 사건으로, 오싹하고 신기한 해외 이야기다.",
-            "result": "통과"
-          },
-          {
-            "source": "Vice",
-            "title": "90s Rock Singer Reunited With Stolen Guitar 10 Years After It Disappeared",
-            "url": "https://www.vice.com/en/article/90s-rock-singer-reunited-with-stolen-guitar-10-years-after-it-disappeared/",
+            "source": "Hindustan Times",
+            "title": "Michigan man skips work and drives 80 km to find stranger's missing dog after its owner suffers a stroke",
+            "url": "https://www.hindustantimes.com/trending/michigan-man-skips-work-and-drives-80-km-to-find-strangers-missing-dog-after-its-owner-suffers-a-stroke-101798216219158.html",
             "kind": "사람·도전",
-            "event": "rock-singer-guitar-reunion",
-            "reason": "90년대 록 가수가 10년 만에 도난당한 기타를 되찾은 감동적인 이야기로, 흥미롭고 훈훈한 해외 사건이다.",
+            "event": "michigan-man-finds-strangers-dog-2023",
+            "reason": "미시간의 한 남성이 낯선 사람의 개를 찾기 위해 80km를 운전한 훈훈한 이야기로, 실제 사건이며 따뜻한 감동을 주어 공유하고 싶어질 만한 기사입니다.",
+            "result": "통과"
+          },
+          {
+            "source": "Hindustan Times",
+            "title": "British woman’s secret hand signal for help gets abusive boyfriend 11 years in jail",
+            "url": "https://www.hindustantimes.com/trending/british-woman-s-secret-hand-signal-for-help-gets-abusive-boyfriend-11-years-in-jail-101798170718269.html",
+            "kind": "비극·범죄",
+            "event": "british-woman-hand-signal-abuse-2023",
+            "reason": "학대받던 여성이 비밀 손 신호로 도움을 받아 가해자가 11년형을 선고받은 실제 사건으로, 충격적이면서도 희망적인 이야기라 흥미롭습니다.",
+            "result": "통과"
+          },
+          {
+            "source": "Hindustan Times",
+            "title": "Santa Claus makes it to naughty list: US police arrests man for allegedly driving under influence",
+            "url": "https://www.hindustantimes.com/trending/santa-claus-makes-it-to-naughty-list-us-police-arrests-man-for-allegedly-driving-under-influence-101798195991652.html",
+            "kind": "비극·범죄",
+            "event": "us-santa-arrested-dui-2023",
+            "reason": "산타 복장을 한 남성이 음주운전 혐의로 체포된 사건은 웃기고 신기한 이야기로, 실제 미국에서 일어난 일이며 누가, 어디서, 무엇을 했는지 분명합니다.",
+            "result": "통과"
+          },
+          {
+            "source": "Good News Network",
+            "title": "Gearheads Roll into Community Toy Drive in a Sleigh Built from Converted Ford Ambulance (WATCH)",
+            "url": "https://www.goodnewsnetwork.org/gearheads-roll-into-community-toy-drive-in-a-sleigh-built-from-converted-ford-ambulance-watch/",
+            "kind": "사람·도전",
+            "event": "ford-ambulance-sleigh-toy-drive-2023",
+            "reason": "구형 구급차를 산타 썰매로 개조해 장난감 기부 행사를 한 실제 이야기로, 신기하고 훈훈한 내용이라 점심시간에 읽기 좋습니다.",
+            "result": "통과"
+          },
+          {
+            "source": "Daily Star",
+            "title": "Massive rat scurries out from under Christmas tree in front of horrified family",
+            "url": "https://www.dailystar.co.uk/news/latest-news/massive-rat-scurries-out-under-38006229",
+            "kind": "사람·도전",
+            "event": "christmas-rat-family-2023",
+            "reason": "크고 무서운 쥐가 크리스마스 트리 밑에서 튀어나온 사건은 오싹하고 신기한 실제 사건으로, 가볍게 읽기 좋습니다.",
+            "result": "통과"
+          },
+          {
+            "source": "Daily Star",
+            "title": "Man who wanted pec implants and woke up with boobs forced to wear bra and avoid family",
+            "url": "https://www.dailystar.co.uk/news/latest-news/man-who-wanted-pec-implants-38012170",
+            "kind": "비극·범죄",
+            "event": "pec-implants-wrong-surgery-2023",
+            "reason": "가슴 근육 보형물을 원했으나 여성 가슴 보형물이 들어가 가족 앞에서 브래지어를 착용해야 했던 남성의 황당한 실제 경험담으로 웃기고 신기한 이야기입니다.",
             "result": "통과"
           }
         ]
       },
       {
-        "size": 15,
+        "size": 14,
         "picks": [
           {
-            "source": "Hindustan Times",
-            "title": "Zerodha customer invites entire team to wedding reception, Nithin Kamath shares email: 'Investment pakka hai, rishta bhi'",
-            "url": "https://www.hindustantimes.com/trending/zerodha-customer-invites-entire-team-to-wedding-reception-nithin-kamath-shares-email-investment-pakka-hai-rishta-bhi-101798122928292.html",
+            "source": "Good News Network",
+            "title": "17-Year-Old ‘Sock Kid’ Collects and Donates More than 20,000 Winter Items Over 10 Years",
+            "url": "https://www.goodnewsnetwork.org/sock-kid-aiden-silverton-20836-winter-items/",
             "kind": "사람·도전",
-            "event": "india-wedding-invitation-zerodha",
-            "reason": "인도에서 한 고객이 투자회사 팀 전체를 결혼 피로연에 초대한 실제 사건으로, 투자와 인연을 연결하는 훈훈하고 신기한 이야기라 직장인들이 점심시간에 가볍게 읽기 좋음.",
-            "result": "통과"
-          },
-          {
-            "source": "Hindustan Times",
-            "title": "US police department scraps plan to auction off K9 dog after public outrage",
-            "url": "https://www.hindustantimes.com/trending/us/us-police-department-scraps-plan-to-auction-off-k9-dog-after-public-outrage-101798084445292.html",
-            "kind": "비극·범죄",
-            "event": "us-k9-auction-cancelled",
-            "reason": "미국 네브래스카의 경찰이 K9 경비견 경매 계획을 취소한 사건으로, 대중의 반발로 인해 계획이 철회된 점이 흥미롭고 훈훈한 이야기임.",
-            "result": "통과"
-          },
-          {
-            "source": "Hindustan Times",
-            "title": "From financial analyst to cake artist: Pune baker Prachi Dhabal Deb turns cake icing into Indian heritage art",
-            "url": "https://www.hindustantimes.com/trending/from-financial-analyst-to-cake-artist-pune-baker-prachi-dhabal-deb-turns-cake-icing-into-indian-heritage-art-101798114487585.html",
-            "kind": "사람·도전",
-            "event": "india-cake-artist-prachi",
-            "reason": "인도 푸네의 금융 분석가 출신 제빵사가 케이크 아이싱을 인도 전통 예술로 승화시킨 독특하고 훈훈한 이야기로, 직장인들에게 영감을 줄 수 있음.",
+            "event": "charity-sock-kid-kentucky-usa",
+            "reason": "10년 동안 2만 개 이상의 겨울용품을 모아 기부한 17세 소년의 훈훈한 이야기로, 국내 20~30대 직장인들이 점심시간에 읽기 좋고 남에게도 소개하고 싶은 내용이다. 누가, 어디서, 무엇을 했는지가 명확하다.",
             "result": "통과"
           },
           {
             "source": "Good News Network",
-            "title": "Green-Thumbed Coder Builds App for Locating Nearby Ancient Trees That Are ‘Worth a Detour’",
-            "url": "https://www.goodnewsnetwork.org/green-thumbed-coder-builds-app-for-locating-nearby-ancient-trees-that-are-worth-a-detour/",
+            "title": "‘Christmas Miracle’ Arrives as Viral Video Helps 81-Year-Old Finally Retire",
+            "url": "https://www.goodnewsnetwork.org/christmas-miracle-81-year-old-retire/",
             "kind": "사람·도전",
-            "event": "ancient-trees-app",
-            "reason": "고대 나무를 찾아주는 앱을 만든 개발자의 이야기로, 신기하고 긍정적인 소식이라 점심시간에 읽기 적합함.",
-            "result": "통과"
-          },
-          {
-            "source": "Daily Star",
-            "title": "Woman swaps turkey dinner for Tenerife and bikinis and 'won't spend Christmas in UK again'",
-            "url": "https://www.dailystar.co.uk/real-life/i-swapped-turkey-dinner-tenerife-38010181",
-            "kind": "사람·도전",
-            "event": "uk-christmas-tenerife",
-            "reason": "영국 여성이 크리스마스를 터키 대신 테네리페에서 보내기로 한 실제 경험담으로, 재미있고 신기한 해외 생활 이야기임.",
+            "event": "retirement-christmas-miracle-usa",
+            "reason": "81세 노인이 크리스마스에 은퇴하게 된 감동적인 사연으로, 실제 사건이며 누가 어디서 무엇을 했는지가 분명하다. 훈훈하고 공유하고 싶은 이야기다.",
             "result": "통과"
           },
           {
             "source": "Hindustan Times",
-            "title": "Irish Olympic cyclist Alice Sharpe left heartbroken as medals and bag are stolen in UK: ‘I worked incredibly hard to achieve these medals’",
-            "url": "https://www.hindustantimes.com/trending/irish-olympic-cyclist-alice-sharpe-left-heartbroken-as-medals-and-bag-are-stolen-in-uk-i-worked-incredibly-hard-to-achieve-these-medals-101798100194263.html",
+            "title": "Poppy is a big sister: US zoo welcomes 13-pound male pygmy hippo calf before Christmas",
+            "url": "https://www.hindustantimes.com/trending/poppy-is-a-big-sister-us-zoo-welcomes-13-pound-male-pygmy-hippo-calf-before-christmas-101798184709225.html",
+            "kind": "동물",
+            "event": "pygmy-hippo-calf-us-zoo",
+            "reason": "미국 동물원에서 새끼 피그미 하마가 태어난 따뜻한 소식으로, 실제 사건이며 누가 어디서 무엇을 했는지가 명확하다. 신기하고 훈훈한 이야기다.",
+            "result": "통과"
+          },
+          {
+            "source": "Hindustan Times",
+            "title": "Full Moon meets Burj Khalifa: Dubai photographer’s impromptu shoot of 2026’s final supermoon",
+            "url": "https://www.hindustantimes.com/trending/full-moon-meets-burj-khalifa-dubai-photographer-s-impromptu-shoot-of-2026-s-final-supermoon-101798200674956.html",
+            "kind": "사람·도전",
+            "event": "supermoon-burj-khalifa-dubai",
+            "reason": "두바이에서 슈퍼문과 부르즈 칼리파를 찍은 사진작가의 즉흥 촬영 이야기로, 실제 사건이며 누가 어디서 무엇을 했는지가 분명하다. 신기하고 흥미로운 내용이다.",
+            "result": "통과"
+          },
+          {
+            "source": "Daily Star",
+            "title": "Woman who lifted up red dress to show 'what the good Lord gave her' back in trouble",
+            "url": "https://www.dailystar.co.uk/news/latest-news/woman-dress-lift-lord-show-38012363",
             "kind": "비극·범죄",
-            "event": "uk-olympic-medals-theft",
-            "reason": "영국에서 아일랜드 올림픽 사이클 선수의 메달과 가방이 도난당한 사건으로, 안타깝고 흥미로운 해외 사건임.",
+            "event": "indecent-exposure-woman-usa",
+            "reason": "미국에서 실제로 벌어진 독특하고 충격적인 사건으로, 누가 어디서 무엇을 했는지가 명확하다. '진짜?' 소리가 나올 만한 이야기다.",
             "result": "통과"
           },
           {
             "source": "Vice",
-            "title": "A Deaf Cat Named Donut Just Set the Guinness Record for Loudest Meow",
-            "url": "https://www.vice.com/en/article/a-deaf-cat-named-donut-just-set-the-guinness-record-for-loudest-meow/",
-            "kind": "동물",
-            "event": "guinness-record-deaf-cat",
-            "reason": "청각 장애가 있는 고양이가 세계에서 가장 큰 울음소리 기네스 기록을 세운 신기하고 웃긴 동물 이야기로, 직장인들이 점심시간에 즐겁게 읽을 수 있음.",
+            "title": "The Dark Story Behind One of America’s Most Beloved Christmas Rock Songs",
+            "url": "https://www.vice.com/en/article/the-dark-story-behind-one-of-americas-most-beloved-christmas-rock-songs/",
+            "kind": "연예·운세",
+            "event": "christmas-rock-song-dark-story-usa",
+            "reason": "미국의 유명 크리스마스 록송에 얽힌 어두운 이야기를 다룬 기사로, 실제 사건을 바탕으로 하며 누가 어디서 무엇을 했는지가 분명하다. 흥미롭고 공유할 만한 내용이다.",
+            "result": "통과"
+          },
+          {
+            "source": "Vice",
+            "title": "The Hip-Hop Group That Almost Refused to Record One of the Biggest Christmas Rap Songs Ever",
+            "url": "https://www.vice.com/en/article/the-hip-hop-group-that-almost-refused-to-record-one-of-the-biggest-christmas-rap-songs-ever/",
+            "kind": "연예·운세",
+            "event": "christmas-rap-song-hiphop-usa",
+            "reason": "미국 힙합 그룹이 크리스마스 랩송 녹음을 거의 거부했던 흥미로운 실제 이야기를 다룬 기사로, 누가 어디서 무엇을 했는지가 명확하다. 신기하고 재미있는 내용이다.",
             "result": "통과"
           }
         ]
@@ -361,119 +282,116 @@
     "final": [
       {
         "source": "Good News Network",
-        "title": "Twins Born at 23 Weeks Spend First Christmas Together After 509 Days in the NICU",
-        "url": "https://www.goodnewsnetwork.org/nicu-twins-first-christmas/",
+        "title": "17-Year-Old ‘Sock Kid’ Collects and Donates More than 20,000 Winter Items Over 10 Years",
+        "url": "https://www.goodnewsnetwork.org/sock-kid-aiden-silverton-20836-winter-items/",
         "kind": "사람·도전",
-        "event": "twins-nicu-christmas-texas",
-        "reason": "실제로 일어난 감동적인 이야기로, 극적으로 조산한 쌍둥이가 509일간의 NICU 치료 후 첫 크리스마스를 함께 보내는 모습이 훈훈하고 남에게 이야기해주고 싶은 내용입니다. 미국 텍사스에서 일어난 일이며, 누가, 어디서, 무엇을 했는지가 분명합니다.",
+        "event": "sock-kid-charity-donation-usa",
+        "reason": "7살 때부터 시작해 10년간 2만 개 이상의 겨울용품을 모아 기부한 17세 소년의 훈훈한 이야기로, 국내 20~30대 직장인들이 점심시간에 읽기 좋고 남에게도 소개하고 싶을 만한 감동적인 내용이다.",
+        "result": "선정"
+      },
+      {
+        "source": "Hindustan Times",
+        "title": "United Airlines co-pilot becomes 'incapacitated' mid-air, flight attendant steps in to assist with landing in Denver",
+        "url": "https://www.hindustantimes.com/trending/us/united-airlines-co-pilot-becomes-incapacitated-mid-air-flight-attendant-steps-in-to-assist-with-landing-in-denver-101798212592669.html",
+        "kind": "비극·범죄",
+        "event": "united-flight-attendant-landing-usa",
+        "reason": "미국에서 부조종사가 비행 중 갑자기 의식을 잃자 승무원이 착륙을 도운 실제 사건으로, 긴박하면서도 놀라운 이야기라 흥미롭다.",
+        "result": "선정"
+      },
+      {
+        "source": "Hindustan Times",
+        "title": "British woman’s secret hand signal for help gets abusive boyfriend 11 years in jail",
+        "url": "https://www.hindustantimes.com/trending/british-woman-s-secret-hand-signal-for-help-gets-abusive-boyfriend-11-years-in-jail-101798170718269.html",
+        "kind": "비극·범죄",
+        "event": "uk-hand-signal-abuse-case",
+        "reason": "영국에서 학대받던 여성이 비밀 손짓으로 도움을 요청해 가해자가 11년형을 선고받은 사건으로, 실제 사건이며 사회적으로도 의미 있는 이야기다.",
+        "result": "선정"
+      },
+      {
+        "source": "Daily Star",
+        "title": "Man who wanted pec implants and woke up with boobs forced to wear bra and avoid family",
+        "url": "https://www.dailystar.co.uk/news/latest-news/man-who-wanted-pec-implants-38012170",
+        "kind": "비극·범죄",
+        "event": "turkey-pec-implant-surgery-fail",
+        "reason": "터키에서 가슴 근육 보형물을 원했으나 여성 가슴처럼 되어 가족에게 숨기느라 고생하는 남성의 황당하고 웃긴 실화로, 처음 들으면 '진짜?' 소리가 나올 만하다.",
+        "result": "선정"
+      },
+      {
+        "source": "Daily Star",
+        "title": "Massive rat scurries out from under Christmas tree in front of horrified family",
+        "url": "https://www.dailystar.co.uk/news/latest-news/massive-rat-scurries-out-under-38006229",
+        "kind": "사람·도전",
+        "event": "uk-rat-christmas-tree",
+        "reason": "영국 가정에서 크리스마스 트리 밑에서 거대한 쥐가 튀어나와 가족들이 놀라는 사건으로, 신기하고 웃긴 이야기라 점심시간 읽기에 적합하다.",
         "result": "선정"
       },
       {
         "source": "Good News Network",
-        "title": "Three Inmates Rush Into Burning Home to Rescue 2 Children and Their Grandmother",
-        "url": "https://www.goodnewsnetwork.org/kentucky-inmates-rescue-children-grandmother-burning-home/",
+        "title": "‘Christmas Miracle’ Arrives as Viral Video Helps 81-Year-Old Finally Retire",
+        "url": "https://www.goodnewsnetwork.org/christmas-miracle-81-year-old-retire/",
         "kind": "사람·도전",
-        "event": "inmates-fire-rescue",
-        "reason": "미국에서 실제로 일어난 용감한 행동 이야기로, 아침 출근길에 연기를 발견한 수감자들이 불타는 집에 뛰어들어 아이들과 할머니를 구한 훈훈한 사건입니다. 누가, 어디서, 무엇을 했는지가 명확하며, 직장인들이 점심시간에 읽기 좋은 이야기입니다.",
-        "result": "선정"
-      },
-      {
-        "source": "Vice",
-        "title": "A Deaf Cat Named Donut Just Set the Guinness Record for Loudest Meow",
-        "url": "https://www.vice.com/en/article/a-deaf-cat-named-donut-just-set-the-guinness-record-for-loudest-meow/",
-        "kind": "동물",
-        "event": "deaf-cat-guinness-record",
-        "reason": "청각장애가 있는 고양이가 세계에서 가장 큰 울음소리로 기네스 기록을 세웠다는 신기하고 웃긴 이야기입니다. 누가, 어디서, 무엇을 했는지가 분명하며, 가볍게 읽기 좋고 남에게 이야기해주기 좋은 내용입니다.",
-        "result": "선정"
-      },
-      {
-        "source": "Vice",
-        "title": "90s Rock Singer Reunited With Stolen Guitar 10 Years After It Disappeared",
-        "url": "https://www.vice.com/en/article/90s-rock-singer-reunited-with-stolen-guitar-10-years-after-it-disappeared/",
-        "kind": "사람·도전",
-        "event": "rock-guitar-reunion",
-        "reason": "10년 전에 도난당한 기타를 90년대 록 가수가 다시 찾은 희귀하고 신기한 사건입니다. 누가, 어디서, 무엇을 했는지가 분명하며, 음악 팬이나 일반 독자 모두 흥미롭게 읽을 수 있습니다.",
-        "result": "선정"
-      },
-      {
-        "source": "Hindustan Times",
-        "title": "Irish Olympic cyclist Alice Sharpe left heartbroken as medals and bag are stolen in UK: ‘I worked incredibly hard to achieve these medals’",
-        "url": "https://www.hindustantimes.com/trending/irish-olympic-cyclist-alice-sharpe-left-heartbroken-as-medals-and-bag-are-stolen-in-uk-i-worked-incredibly-hard-to-achieve-these-medals-101798100194263.html",
-        "kind": "비극·범죄",
-        "event": "olympic-cyclist-medal-theft-uk",
-        "reason": "영국에서 아일랜드 올림픽 사이클 선수가 노력한 메달과 가방을 도난당한 실제 사건으로, 감정이입이 되고 남에게 이야기해주고 싶은 내용입니다. 누가, 어디서, 무엇을 했는지가 분명합니다.",
-        "result": "선정"
-      },
-      {
-        "source": "Hindustan Times",
-        "title": "Ancient demon head worth  ₹1 crore found in passenger's suitcase at Heathrow Airport",
-        "url": "https://www.hindustantimes.com/trending/ancient-demon-head-worth-1-crore-found-in-passengers-suitcase-at-heathrow-airport-101798089000939.html",
-        "kind": "발견·장소",
-        "event": "ancient-demon-head-heathrow",
-        "reason": "런던 히드로 공항에서 고대 악마 머리 조각이 발견된 신기한 사건으로, 실제로 일어난 일이며 누가, 어디서, 무엇을 했는지가 분명합니다. 역사적 가치가 있는 발견이라 흥미롭습니다.",
-        "result": "예비"
+        "event": "christmas-miracle-retirement-usa",
+        "reason": "81세 노인이 바이럴 영상 덕분에 드디어 은퇴하게 된 훈훈한 미국 이야기로, 감동적이고 남에게 소개하고 싶은 내용이다.",
+        "result": "나라 상한"
       },
       {
         "source": "Good News Network",
-        "title": "Green-Thumbed Coder Builds App for Locating Nearby Ancient Trees That Are ‘Worth a Detour’",
-        "url": "https://www.goodnewsnetwork.org/green-thumbed-coder-builds-app-for-locating-nearby-ancient-trees-that-are-worth-a-detour/",
+        "title": "Gearheads Roll into Community Toy Drive in a Sleigh Built from Converted Ford Ambulance (WATCH)",
+        "url": "https://www.goodnewsnetwork.org/gearheads-roll-into-community-toy-drive-in-a-sleigh-built-from-converted-ford-ambulance-watch/",
         "kind": "사람·도전",
-        "event": "ancient-trees-app",
-        "reason": "고대 나무를 찾아주는 앱을 만든 개발자의 이야기로, 신기하고 훈훈한 내용입니다. 누가, 어디서, 무엇을 했는지가 분명하며, 자연과 기술의 조화가 흥미롭습니다.",
-        "result": "매체 상한"
-      },
-      {
-        "source": "Hindustan Times",
-        "title": "Austrian driver fined  ₹14,000 after his alarm clock kept waking neighbours",
-        "url": "https://www.hindustantimes.com/trending/austrian-driver-fined-14-000-after-his-alarm-clock-kept-waking-neighbours-101798092101944.html",
-        "kind": "비극·범죄",
-        "event": "alarm-clock-fine-austria",
-        "reason": "오스트리아에서 알람 시계 때문에 이웃들이 경찰에 신고해 운전자가 벌금을 물게 된 웃긴 실제 사건입니다. 누가, 어디서, 무엇을 했는지가 분명하며, 가볍게 읽기 좋은 이야기입니다.",
-        "result": "매체 상한"
-      },
-      {
-        "source": "서울신문",
-        "title": "“보기만 해도 소름”…부엌 벽면 뒤덮은 ‘거대 말벌집’에 中 ‘술렁’ [월드픽]",
-        "url": "https://www.seoul.co.kr/news/newsView.php?id=20261224500108",
-        "kind": "동물",
-        "event": "china-hornet-nest-kitchen",
-        "reason": "중국 가정집 부엌 벽에 거대한 말벌집이 생긴 실제 사건으로, 처음 들으면 '진짜?'라는 반응이 나올 만큼 신기하고 소름 끼치는 이야기입니다. 누가 어디서 무엇을 했는지가 명확히 나와 있고, 벌들이 겨울철이라 얌전하다는 점도 흥미롭습니다. 직장인들이 점심시간에 가볍게 읽기 좋고, 주변에 이야기해주기 좋은 소재입니다.",
+        "event": "ford-ambulance-sleigh-toy-drive-usa",
+        "reason": "미국에서 구형 구급차를 산타 썰매로 개조해 장난감 기부 행사에 참여한 독특하고 재미있는 이야기로, 신기하고 훈훈하다.",
         "result": "예비"
       },
       {
-        "source": "서울신문",
-        "title": "‘안성탕면+죽순’ 조리법 대만서 난리…입소문 타고 진열대 ‘텅텅’ [월드픽]",
-        "url": "https://www.seoul.co.kr/news/newsView.php?id=20261224500196",
-        "kind": "음식·물건",
-        "event": "taiwan-ramen-bamboo-shoot",
-        "reason": "대만에서 한국 라면인 안성탕면에 죽순을 넣어 끓이는 조리법이 SNS를 통해 인기를 끌며 매장 진열대가 텅 빌 정도로 화제가 된 실제 사건이다. 국내 20~30대 직장인들이 점심시간에 가볍게 읽기 좋고, '진짜?'라는 반응을 유발할 만한 신기한 음식 조리법 이야기이며, 누가 어디서 무엇을 했는지가 분명히 나온다.",
+        "source": "Hindustan Times",
+        "title": "Michigan man skips work and drives 80 km to find stranger's missing dog after its owner suffers a stroke",
+        "url": "https://www.hindustantimes.com/trending/michigan-man-skips-work-and-drives-80-km-to-find-strangers-missing-dog-after-its-owner-suffers-a-stroke-101798216219158.html",
+        "kind": "사람·도전",
+        "event": "michigan-dog-rescue-usa",
+        "reason": "미시간에서 낯선 사람의 개가 주인이 뇌졸중으로 쓰러진 후 며칠간 방치된 것을 80km를 달려 찾아낸 감동적인 실화로, 따뜻한 이야기라 점심시간 읽기에 좋다.",
+        "result": "매체 상한"
+      },
+      {
+        "source": "Vice",
+        "title": "The Hip-Hop Group That Almost Refused to Record One of the Biggest Christmas Rap Songs Ever",
+        "url": "https://www.vice.com/en/article/the-hip-hop-group-that-almost-refused-to-record-one-of-the-biggest-christmas-rap-songs-ever/",
+        "kind": "연예·운세",
+        "event": "hiphop-christmas-song",
+        "reason": "힙합 그룹이 크리스마스 히트곡 녹음을 처음에 거부했다는 이야기는 신기하고 흥미로워서 직장인들이 점심시간에 가볍게 읽기 좋다. 누가, 무엇을 했는지 분명히 나오며, 국내가 아닌 해외 이야기라 적합하다.",
         "result": "예비"
       }
     ],
     "final_out": [
       {
-        "source": "Hindustan Times",
-        "title": "Zerodha customer invites entire team to wedding reception, Nithin Kamath shares email: 'Investment pakka hai, rishta bhi'",
-        "url": "https://www.hindustantimes.com/trending/zerodha-customer-invites-entire-team-to-wedding-reception-nithin-kamath-shares-email-investment-pakka-hai-rishta-bhi-101798122928292.html",
-        "kind": "사람·도전"
+        "source": "Vice",
+        "title": "The Dark Story Behind One of America’s Most Beloved Christmas Rock Songs",
+        "url": "https://www.vice.com/en/article/the-dark-story-behind-one-of-americas-most-beloved-christmas-rock-songs/",
+        "kind": "연예·운세"
       },
       {
         "source": "Hindustan Times",
-        "title": "US police department scraps plan to auction off K9 dog after public outrage",
-        "url": "https://www.hindustantimes.com/trending/us/us-police-department-scraps-plan-to-auction-off-k9-dog-after-public-outrage-101798084445292.html",
+        "title": "Santa Claus makes it to naughty list: US police arrests man for allegedly driving under influence",
+        "url": "https://www.hindustantimes.com/trending/santa-claus-makes-it-to-naughty-list-us-police-arrests-man-for-allegedly-driving-under-influence-101798195991652.html",
         "kind": "비극·범죄"
       },
       {
-        "source": "Daily Star",
-        "title": "Woman swaps turkey dinner for Tenerife and bikinis and 'won't spend Christmas in UK again'",
-        "url": "https://www.dailystar.co.uk/real-life/i-swapped-turkey-dinner-tenerife-38010181",
+        "source": "Hindustan Times",
+        "title": "Full Moon meets Burj Khalifa: Dubai photographer’s impromptu shoot of 2026’s final supermoon",
+        "url": "https://www.hindustantimes.com/trending/full-moon-meets-burj-khalifa-dubai-photographer-s-impromptu-shoot-of-2026-s-final-supermoon-101798200674956.html",
         "kind": "사람·도전"
       },
       {
+        "source": "Daily Star",
+        "title": "Woman who lifted up red dress to show 'what the good Lord gave her' back in trouble",
+        "url": "https://www.dailystar.co.uk/news/latest-news/woman-dress-lift-lord-show-38012363",
+        "kind": "비극·범죄"
+      },
+      {
         "source": "Hindustan Times",
-        "title": "From financial analyst to cake artist: Pune baker Prachi Dhabal Deb turns cake icing into Indian heritage art",
-        "url": "https://www.hindustantimes.com/trending/from-financial-analyst-to-cake-artist-pune-baker-prachi-dhabal-deb-turns-cake-icing-into-indian-heritage-art-101798114487585.html",
-        "kind": "사람·도전"
+        "title": "Poppy is a big sister: US zoo welcomes 13-pound male pygmy hippo calf before Christmas",
+        "url": "https://www.hindustantimes.com/trending/poppy-is-a-big-sister-us-zoo-welcomes-13-pound-male-pygmy-hippo-calf-before-christmas-101798184709225.html",
+        "kind": "동물"
       }
     ]
   },
@@ -481,58 +399,58 @@
   "published": [
     {
       "source": "Good News Network",
-      "headline": "조산아 쌍둥이, 509일 병원 생활 끝에 첫 크리스마스 가족과 함께 보내",
-      "url": "https://www.goodnewsnetwork.org/nicu-twins-first-christmas/",
-      "image": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/12/Brown-family-at-home-courtesy-of-Jason-Brown.jpg",
+      "headline": "켄터키 소년 '양말 키드', 10년간 2만여 겨울용품 기부 마무리",
+      "url": "https://www.goodnewsnetwork.org/sock-kid-aiden-silverton-20836-winter-items/",
+      "image": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/12/maxresdefault-26.jpg",
       "kind": "사람·도전",
       "topic": "사람",
-      "event": "twins-nicu-christmas-texas",
-      "reason": "실제로 일어난 감동적인 이야기로, 극적으로 조산한 쌍둥이가 509일간의 NICU 치료 후 첫 크리스마스를 함께 보내는 모습이 훈훈하고 남에게 이야기해주고 싶은 내용입니다. 미국 텍사스에서 일어난 일이며, 누가, 어디서, 무엇을 했는지가 분명합니다.",
-      "why": "23주에 태어난 아기의 생존율은 약 절반이며, 쿠퍼는 중증 복부 감염과 심장 폐 압박 등 위기를 겪었으나 의료진의 헌신적인 치료 덕분에 회복할 수 있었습니다."
-    },
-    {
-      "source": "Good News Network",
-      "headline": "켄터키 교도소 수감자 3명, 화재 현장에서 어린이와 할머니 구출",
-      "url": "https://www.goodnewsnetwork.org/kentucky-inmates-rescue-children-grandmother-burning-home/",
-      "image": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/12/maxresdefault-27.jpg",
-      "kind": "사람·도전",
-      "topic": "사건·사고",
-      "event": "inmates-fire-rescue",
-      "reason": "미국에서 실제로 일어난 용감한 행동 이야기로, 아침 출근길에 연기를 발견한 수감자들이 불타는 집에 뛰어들어 아이들과 할머니를 구한 훈훈한 사건입니다. 누가, 어디서, 무엇을 했는지가 명확하며, 직장인들이 점심시간에 읽기 좋은 이야기입니다.",
-      "why": "이들은 교도소 내 경범죄 수감자로서 지역 재활용 프로그램에 참여 중이었으며, 출근길에 화재를 목격해 즉각적인 행동에 나섰습니다."
-    },
-    {
-      "source": "Vice",
-      "headline": "세계에서 가장 큰 소리로 야옹하는 고양이 '도넛', 기네스 기록 달성",
-      "url": "https://www.vice.com/en/article/a-deaf-cat-named-donut-just-set-the-guinness-record-for-loudest-meow/",
-      "image": "https://www.vice.com/wp-content/uploads/sites/2/2026/12/Donut-the-cat-hitting-guiness-world-record-for-loudest-meow-122126-c82b06dce45b4f24b76de91d63963c61-e1798128615913.jpg?w=1200",
-      "kind": "동물",
-      "topic": "동물",
-      "event": "deaf-cat-guinness-record",
-      "reason": "청각장애가 있는 고양이가 세계에서 가장 큰 울음소리로 기네스 기록을 세웠다는 신기하고 웃긴 이야기입니다. 누가, 어디서, 무엇을 했는지가 분명하며, 가볍게 읽기 좋고 남에게 이야기해주기 좋은 내용입니다.",
-      "why": "도넛이 크게 울부짖는 이유는 청각 장애로 인해 자신의 소리를 듣지 못하고 가슴 깊은 곳의 진동을 느끼며 최대한 크게 소리를 내기 때문입니다."
-    },
-    {
-      "source": "Vice",
-      "headline": "리처드 애쉬크로스, 2002년 도난당한 기타 10년 만에 되찾아",
-      "url": "https://www.vice.com/en/article/90s-rock-singer-reunited-with-stolen-guitar-10-years-after-it-disappeared/",
-      "image": "https://www.vice.com/wp-content/uploads/sites/2/2026/12/Web_Photo_Editor-2026-12-24T155002.438.jpg?w=1200",
-      "kind": "사람·도전",
-      "topic": "사람",
-      "event": "rock-guitar-reunion",
-      "reason": "10년 전에 도난당한 기타를 90년대 록 가수가 다시 찾은 희귀하고 신기한 사건입니다. 누가, 어디서, 무엇을 했는지가 분명하며, 음악 팬이나 일반 독자 모두 흥미롭게 읽을 수 있습니다.",
-      "why": "기타 회사인 깁슨이 경찰과 협력해 도난 기타를 추적하는 시스템을 운영하고 있기 때문입니다."
+      "event": "sock-kid-charity-donation-usa",
+      "reason": "7살 때부터 시작해 10년간 2만 개 이상의 겨울용품을 모아 기부한 17세 소년의 훈훈한 이야기로, 국내 20~30대 직장인들이 점심시간에 읽기 좋고 남에게도 소개하고 싶을 만한 감동적인 내용이다.",
+      "why": "실버튼이 처음 기부를 시작한 계기는 노숙자의 추운 발을 보고 자신의 용돈 40달러를 모두 양말 구입에 쓴 것이며, 이후 가족과 지역사회의 도움으로 기부 활동이 확대됐기 때문입니다."
     },
     {
       "source": "Hindustan Times",
-      "headline": "아일랜드 올림픽 사이클 선수 앨리스 샤프, 영국서 메달과 가방 도난당해",
-      "url": "https://www.hindustantimes.com/trending/irish-olympic-cyclist-alice-sharpe-left-heartbroken-as-medals-and-bag-are-stolen-in-uk-i-worked-incredibly-hard-to-achieve-these-medals-101798100194263.html",
-      "image": "https://www.hindustantimes.com/ht-img/img/2026/12/24/1600x900/logo/Alice_Sharpe_Olympic_Medal_Bag_Stolen_UK_Irish__1798100598435_a306_1798100598928_5V8h_ade8beec-38de-4d5a-b2d5-c2250abd06c6_mRuv.jpg",
+      "headline": "유나이티드항공 부조종사 기내에서 의식 상실, 승무원이 착륙 지원",
+      "url": "https://www.hindustantimes.com/trending/us/united-airlines-co-pilot-becomes-incapacitated-mid-air-flight-attendant-steps-in-to-assist-with-landing-in-denver-101798212592669.html",
+      "image": "https://www.hindustantimes.com/ht-img/img/2026/12/25/1600x900/logo/us_shutdown_flights_1762653166550_1762653166747_1798212940962_pKIf_155f9f66-3f41-4530-afbe-05b1d2a64b90_AN3i.JPG",
       "kind": "비극·범죄",
       "topic": "사건·사고",
-      "event": "olympic-cyclist-medal-theft-uk",
-      "reason": "영국에서 아일랜드 올림픽 사이클 선수가 노력한 메달과 가방을 도난당한 실제 사건으로, 감정이입이 되고 남에게 이야기해주고 싶은 내용입니다. 누가, 어디서, 무엇을 했는지가 분명합니다.",
-      "why": "샤프가 도난당한 메달은 진짜 금이나 은이 아니지만, 그녀가 초등학교에서 아이들을 격려하기 위해 사용해온 소중한 상징물입니다."
+      "event": "united-flight-attendant-landing-usa",
+      "reason": "미국에서 부조종사가 비행 중 갑자기 의식을 잃자 승무원이 착륙을 도운 실제 사건으로, 긴박하면서도 놀라운 이야기라 흥미롭다.",
+      "why": "조종사 부족으로 기장 혼자 조종해야 했고, 비상 상황에서 승무원이 착륙 지원에 나섰다는 내용이 원문에 포함되어 있습니다."
+    },
+    {
+      "source": "Hindustan Times",
+      "headline": "영국 여성의 비밀 손짓, 학대 남자친구 11년형 선고 이끌어",
+      "url": "https://www.hindustantimes.com/trending/british-woman-s-secret-hand-signal-for-help-gets-abusive-boyfriend-11-years-in-jail-101798170718269.html",
+      "image": "https://www.hindustantimes.com/ht-img/img/2026/12/25/1600x900/logo/60_1798170871370_CCTk_1798170880663_xvc9_ba73a18f-6c35-4950-bebe-3f64b74c1f3d_nD3v.jpg",
+      "kind": "비극·범죄",
+      "topic": "사건·사고",
+      "event": "uk-hand-signal-abuse-case",
+      "reason": "영국에서 학대받던 여성이 비밀 손짓으로 도움을 요청해 가해자가 11년형을 선고받은 사건으로, 실제 사건이며 사회적으로도 의미 있는 이야기다.",
+      "why": "피해자가 사용한 손짓은 국제적으로 인정받는 '도움 요청 신호'로, 엄지손가락을 손바닥에 대고 나머지 손가락으로 감싸는 제스처입니다."
+    },
+    {
+      "source": "Daily Star",
+      "headline": "가슴 근육 이식 원했는데 여성 가슴 보형물로 수술받은 남성, 브래지어 착용하며 가족도 피해",
+      "url": "https://www.dailystar.co.uk/news/latest-news/man-who-wanted-pec-implants-38012170",
+      "image": "https://i2-prod.dailystar.co.uk/article38007252.ece/ALTERNATES/s1200d/2_Screenshot-2026-12-23-at-083827.jpg",
+      "kind": "비극·범죄",
+      "topic": "사건·사고",
+      "event": "turkey-pec-implant-surgery-fail",
+      "reason": "터키에서 가슴 근육 보형물을 원했으나 여성 가슴처럼 되어 가족에게 숨기느라 고생하는 남성의 황당하고 웃긴 실화로, 처음 들으면 '진짜?' 소리가 나올 만하다.",
+      "why": "수술 후 의료진은 부기 때문이라고 했으나 10일 만에 여성 가슴 보형물이 삽입된 사실을 알게 되었고, 클리닉은 하루에 여러 수술을 진행하는 컨베이어 벨트식 운영 방식을 보였습니다."
+    },
+    {
+      "source": "Daily Star",
+      "headline": "크리스마스 트리에서 쥐가 튀어나와 가족 공포에 빠뜨려",
+      "url": "https://www.dailystar.co.uk/news/latest-news/massive-rat-scurries-out-under-38006229",
+      "image": "https://i2-prod.dailystar.co.uk/article28640955.ece/ALTERNATES/s1200d/1_Horror-moment-huge-rat-scurries-from-under-Christmas-tree-in-front-of-shocked-family.jpg",
+      "kind": "사람·도전",
+      "topic": "사건·사고",
+      "event": "uk-rat-christmas-tree",
+      "reason": "영국 가정에서 크리스마스 트리 밑에서 거대한 쥐가 튀어나와 가족들이 놀라는 사건으로, 신기하고 웃긴 이야기라 점심시간 읽기에 적합하다.",
+      "why": "지난해 영국에서는 기록적인 무더위와 음식물 쓰레기 증가로 쥐가 급증해 겨울철 쥐 침입에 대비하라는 경고가 있었습니다."
     }
   ]
 }

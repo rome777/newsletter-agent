@@ -1,40 +1,5 @@
 [
  {
-  "date": "2026-12-12",
-  "source": "Hindustan Times",
-  "title": "US girl, 11, walks past mountain lion without noticing it as she was thinking about Pokémon cards",
-  "url": "https://www.hindustantimes.com/trending/us-girl-11-walks-past-mountain-lion-without-noticing-it-as-she-was-thinking-about-pok-mon-cards-101796999460073.html",
-  "event": "us-mountain-lion-pokemon"
- },
- {
-  "date": "2026-12-12",
-  "source": "Hindustan Times",
-  "title": "Mumbai man wins  ₹25 lakh in UAE lottery after picking ticket number using family members’ birthdays",
-  "url": "https://www.hindustantimes.com/trending/mumbai-man-wins-25-lakh-in-uae-lottery-after-picking-ticket-number-using-family-members-birthdays-101797068014795.html",
-  "event": "india-uae-lottery-win"
- },
- {
-  "date": "2026-12-12",
-  "source": "Daily Star",
-  "title": "Tom Daley turns heads with giant crochet taxi and surprise celebrity passenger",
-  "url": "https://www.dailystar.co.uk/showbiz/tom-daley-turns-heads-giant-37968168",
-  "event": "uk-tom-daley-crochet-taxi"
- },
- {
-  "date": "2026-12-12",
-  "source": "Daily Star",
-  "title": "Royals branded vampires and alien lizards in maddest ever conspiracy theories",
-  "url": "https://www.dailystar.co.uk/news/weird-news/royals-branded-vampires-alien-lizards-37968943",
-  "event": "uk-royal-family-conspiracy"
- },
- {
-  "date": "2026-12-12",
-  "source": "Metro",
-  "title": "Naughty elves caught weeing outside someone’s home after sneaking out of Santa parade",
-  "url": "https://metro.co.uk/2026/12/11/naughty-elves-caught-weeing-outside-someones-home-sneaking-santa-parade-29845656/",
-  "event": "uk-naughty-elves-santa-parade"
- },
- {
   "date": "2026-12-13",
   "source": "Hindustan Times",
   "title": "'A golden moment': Rare golden tiger spotted taking a dip at Assam's Kaziranga National Park. Watch",
@@ -488,5 +453,40 @@
   "title": "Massive rat scurries out from under Christmas tree in front of horrified family",
   "url": "https://www.dailystar.co.uk/news/latest-news/massive-rat-scurries-out-under-38006229",
   "event": "uk-rat-christmas-tree"
+ },
+ {
+  "date": "2026-12-27",
+  "source": "Hindustan Times",
+  "title": "UK man who won  ₹28 crore lottery bought a pool table, becomes world champion 16 years later",
+  "url": "https://www.hindustantimes.com/trending/uk-man-who-won-rs-28-crore-lottery-bought-a-pool-table-becomes-world-champion-16-years-later-101798286824877.html",
+  "event": "lottery-winner-pool-champion-uk"
+ },
+ {
+  "date": "2026-12-27",
+  "source": "Hindustan Times",
+  "title": "Retired cop stunned to learn her son’s new NYPD partner is the boy she rescued from a 1999 kidnapping: ‘I could hardly breathe’",
+  "url": "https://www.hindustantimes.com/trending/retired-cop-stunned-to-learn-her-son-s-new-nypd-partner-is-the-boy-she-rescued-from-a-1999-kidnapping-i-could-hardly-breathe-101798251291230.html",
+  "event": "cop-rescued-boy-nypd-partner"
+ },
+ {
+  "date": "2026-12-27",
+  "source": "서울신문",
+  "title": "“2억 5천만원 든 가방, 놓고 왔다” 비행기 안에서 ‘철렁’…반전 결말은? [월드픽]",
+  "url": "https://www.seoul.co.kr/news/newsView.php?id=20261226500022",
+  "event": "lost-bag-vietnam-airport"
+ },
+ {
+  "date": "2026-12-27",
+  "source": "서울신문",
+  "title": "‘애인 찾기’ 데이팅앱 켠 30대女, 의대생 만나더니…밝혀진 병명에 깜짝 [월드픽]",
+  "url": "https://www.seoul.co.kr/news/newsView.php?id=20261226500015",
+  "event": "dating-app-medical-help-brazil"
+ },
+ {
+  "date": "2026-12-27",
+  "source": "Vice",
+  "title": "OpenAI’s Agents Held a ‘Wedding,’ and the Screenshots Are as Weird as You’d Expect",
+  "url": "https://www.vice.com/en/article/openais-agents-held-a-wedding-and-the-screenshots-are-as-weird-as-youd-expect/",
+  "event": "openai-ai-agents-wedding"
  }
 ]

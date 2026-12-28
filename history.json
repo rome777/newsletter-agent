@@ -1,40 +1,5 @@
 [
  {
-  "date": "2026-12-13",
-  "source": "Hindustan Times",
-  "title": "'A golden moment': Rare golden tiger spotted taking a dip at Assam's Kaziranga National Park. Watch",
-  "url": "https://www.hindustantimes.com/trending/a-golden-moment-rare-golden-tiger-spotted-taking-a-dip-at-assams-kaziranga-national-park-watch-101797146701092.html",
-  "event": "india-golden-tiger-spotting"
- },
- {
-  "date": "2026-12-13",
-  "source": "Hindustan Times",
-  "title": "Indian-American YouTuber recreates Pixar’s ‘Up’ flying house with over 600 balloons, catches Dubai Crown Prince’s attention",
-  "url": "https://www.hindustantimes.com/trending/indianamerican-youtuber-recreates-pixar-s-up-flying-house-with-over-600-balloons-catches-dubai-crown-prince-s-attention-101797082198389.html",
-  "event": "us-up-balloon-recreation"
- },
- {
-  "date": "2026-12-13",
-  "source": "Vice",
-  "title": "Why Jack Nicholson Lost Out on an Iconic Role in ‘A Christmas Story’",
-  "url": "https://www.vice.com/en/article/why-jack-nicholson-lost-out-on-an-iconic-role-in-a-christmas-story/",
-  "event": "us-jack-nicholson-christmas-story"
- },
- {
-  "date": "2026-12-13",
-  "source": "서울신문",
-  "title": "파타야 콘도서 한국인 여성 숨진 채 발견… 시신과 2주간 머문 한국인 남성 도주했다 체포돼",
-  "url": "https://www.seoul.co.kr/news/newsView.php?id=20261212500026",
-  "event": "thailand-korean-condo-death"
- },
- {
-  "date": "2026-12-13",
-  "source": "서울신문",
-  "title": "“핵폭탄이 터진 듯” 러시아, 세르비아 군수공장 노렸나[영상]",
-  "url": "https://www.seoul.co.kr/news/newsView.php?id=20261213500059",
-  "event": "serbia-military-factory-explosion"
- },
- {
   "date": "2026-12-14",
   "source": "서울신문",
   "title": "남친과 통화하던 15살…엄마에게 들키자 휴대폰 ‘꿀꺽’ 통째로 삼켰다 [월드픽]",
@@ -488,5 +453,40 @@
   "title": "OpenAI’s Agents Held a ‘Wedding,’ and the Screenshots Are as Weird as You’d Expect",
   "url": "https://www.vice.com/en/article/openais-agents-held-a-wedding-and-the-screenshots-are-as-weird-as-youd-expect/",
   "event": "openai-ai-agents-wedding"
+ },
+ {
+  "date": "2026-12-28",
+  "source": "Hindustan Times",
+  "title": "MrBeast reveals YouTube earnings of $3.7 million after Squid Game video hits 1 billion views",
+  "url": "https://www.hindustantimes.com/trending/us/mrbeast-reveals-youtube-earnings-of-3-7-million-after-squid-game-video-hits-1-billion-views-101798365494006.html",
+  "event": "mrbeast-youtube-squidgame"
+ },
+ {
+  "date": "2026-12-28",
+  "source": "Hindustan Times",
+  "title": "Roger, a 35-year-old chimpanzee in Florida, becomes first of his species to get pacemaker",
+  "url": "https://www.hindustantimes.com/trending/roger-a-35-year-old-chimpanzee-in-florida-becomes-first-of-his-species-to-get-pacemaker-101798382238486.html",
+  "event": "florida-chimp-pacemaker"
+ },
+ {
+  "date": "2026-12-28",
+  "source": "Good News Network",
+  "title": "Real-life Scenes of Love Actually: Families Reunite in Airport, Coming Home for Christmas",
+  "url": "https://www.goodnewsnetwork.org/real-life-scenes-of-love-actually-as-families-reunite-in-airport-home-for-christmas/",
+  "event": "christmas-family-reunion"
+ },
+ {
+  "date": "2026-12-28",
+  "source": "Daily Star",
+  "title": "Surgeon 'drowns' on holiday and what she saw in the 'afterlife' changed her life forever",
+  "url": "https://www.dailystar.co.uk/news/weird-news/surgeon-drowns-holiday-what-saw-37990667",
+  "event": "surgeon-afterlife-experience"
+ },
+ {
+  "date": "2026-12-28",
+  "source": "Daily Star",
+  "title": "Cows have accents and AI bots want to marry – all the weirdest science facts",
+  "url": "https://www.dailystar.co.uk/news/weird-news/cows-accents-ai-bots-want-38003935",
+  "event": "weird-science-facts"
  }
 ]

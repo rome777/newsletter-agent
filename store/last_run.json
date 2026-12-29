@@ -1,297 +1,461 @@
 {
-  "at": "2026-12-28T10:44:04",
+  "at": "2026-12-29T13:02:13",
   "sent": "sent",
   "log": [
-    "① 수집   24시간 time window · 48건 · 소스 7곳 · 응답 없음 ['Indian Express']",
-    "② 선별   48 → 홍보 제외 48 → 라벨 제외 31 → 예선 2조 15 → 5건 + 예비 3",
-    "   선정 [Hindustan Times] MrBeast reveals YouTube earnings of $3.7 million a — 미국 유튜버 MrBeast가 '오징어 게임' 실사 영상으로 1억 뷰를 넘기고 370만 달러 수익을 공개한 사실은 흥미롭고 놀라워서 직장인들이 점심시간에 가볍게 읽기 좋다.",
-    "   선정 [Hindustan Times] Roger, a 35-year-old chimpanzee in Florida, become — 플로리다에 사는 35세 침팬지가 처음으로 심장박동기 시술을 받은 사례는 신기하고 독특한 이야기로, 국내에서 흔히 접하기 어려운 해외 동물 관련 뉴스이다.",
-    "   선정 [Good News Network] Real-life Scenes of Love Actually: Families Reunit — 영국 히드로 공항 등에서 가족들이 크리스마스에 재회하는 따뜻한 사진들은 훈훈하고 남에게 소개하고 싶은 내용이다.",
-    "   선정 [Daily Star] Surgeon 'drowns' on holiday and what she saw in th — 실제로 일어난 일이며, 의사가 휴가 중 폭포 아래에서 익사 위기를 겪으며 사후세계를 경험했다는 이야기는 매우 신기하고 놀라워서 점심시간에 읽기에 적합하다. 누가, 어디서, 무엇을 했는지도 분명히 나와 있다.",
-    "   선정 [Daily Star] Cows have accents and AI bots want to marry – all  — 과학 관련 신기하고 웃긴 사실들을 모은 기사로, 직장인들이 가볍게 읽고 주변에 이야기하기 좋은 내용이다. 다양한 흥미로운 사실들이 포함되어 있다.",
-    "   예비 [Vice] Horrific Stampede Before French Rapper’s Concert K — 비극적인 사건이지만 해외에서 일어난 실제 사건이며, 누가 어디서 무엇을 했는지가 명확하다. 다만 정치·전쟁·재난 뉴스는 제외 대상이지만, 이 사건은 공연 관련 사고로 분류할 수 있어 선택했다.",
-    "   예비 [서울신문] 교통사고 났는데…“공짜다!” 500명 몰려와 ‘싹쓸이’ 발칵, 무슨 일? [월드픽] — 아르헨티나에서 연어를 실은 트럭이 전복되자 주민 500명이 몰려와 연어를 약탈한 사건으로, 매우 특이하고 웃긴 상황이다. 해외에서 일어난 일이며, 누가 어디서 무엇을 했는지 분명하다.",
-    "   예비 [Good News Network] Greeks Uncover Ancient Mosaic Floor in Hall Where  — 고대 그리스에서 아리스토텔레스가 가르쳤던 장소에서 2,500년 된 모자이크 바닥이 발견된 사실은 신기하고 훈훈한 역사적 발견이다. 해외에서 일어난 실제 사건이며, 누가 어디서 무엇을 했는지 명확하다.",
-    "④ 검수   8 → 5건",
+    "① 수집   24시간 time window · 70건 · 소스 7곳 · 응답 없음 ['Indian Express'] · 0건 ['Metro']",
+    "② 선별   70 → 홍보 제외 70 → 라벨 제외 28 → 예선 2조 14 → 5건 · 최근 발행 1",
+    "   선정 [Good News Network] Lost Rivers Buried Beneath London Are Being Brough — 런던에서 오랫동안 땅속에 묻혀 있던 강들을 다시 지상으로 복원하는 계획이 발표되었다는 내용으로, 실제로 일어난 일이며 환경과 도시 재생에 관한 신기한 이야기라 직장인들이 점심시간에 가볍게 읽기 좋다.",
+    "   선정 [Good News Network] Woman and Her Dog Rescued by Neighbor After Gettin — 미국 워싱턴 주에서 여성이 코요테 떼에 습격당할 뻔한 상황에서 이웃이 구해준 실제 사건으로, 긴박하면서도 훈훈한 이야기라 흥미롭다.",
+    "   선정 [Hindustan Times] Mumbai man discovers Swiggy delivery rider is a BS — 인도 뭄바이에서 배달원이 학비 마련을 위해 배달 일을 하는 대학생이라는 사실이 알려져 훈훈한 감동을 주는 실제 이야기이다.",
+    "   선정 [Hindustan Times] Sri Lanka Navy rescues elephant from drowning in d — 스리랑카 해군이 코끼리를 익사 위기에서 구하는 극적인 구조작전을 벌인 실제 사건으로, 동물 구조와 인간애가 돋보여 점심시간에 읽기 좋다.",
+    "   선정 [Daily Star] 'I'm a grown woman but people think I look like th — 29세 여성이 영화 캐릭터와 닮았다는 이유로 SNS에서 화제가 된 재미있는 이야기로, 가볍게 읽고 친구에게 말해주기 좋다.",
+    "④ 검수   5 → 5건",
     "⑤ 발행   5건 · sent"
   ],
   "selection": {
-    "candidates": 48,
+    "candidates": 70,
     "already_sent": [],
     "promo": [],
     "labels": {
-      "동물": 4,
-      "사람·도전": 14,
-      "연예·운세": 4,
-      "비극·범죄": 6,
-      "일반 뉴스": 15,
+      "비극·범죄": 11,
+      "사람·도전": 11,
+      "일반 뉴스": 33,
+      "음식·물건": 4,
+      "기타": 1,
+      "동물": 2,
       "발견·장소": 3,
-      "음식·물건": 1,
+      "연예·운세": 4,
       "법·행정": 1
     },
     "label_dropped": [
       {
+        "source": "Daily Star",
+        "title": "'New Nostradamus' sees chilling Cuba prediction come true – and worse could come",
+        "url": "https://www.dailystar.co.uk/news/weird-news/new-nostradamus-sees-chilling-cuba-38017012",
+        "kind": "일반 뉴스",
+        "result": "버림(일반 뉴스)"
+      },
+      {
         "source": "Hindustan Times",
-        "title": "UK EuroMillions player wins £45 million jackpot on Christmas Day, 10 others win £1 million each",
-        "url": "https://www.hindustantimes.com/trending/uk-euromillions-player-wins-45-million-jackpot-on-christmas-day-10-others-win-1-million-each-101798369606925.html",
+        "title": "Nithin Kamath calls Phuket a chaotic tourist destination after Thailand visit: 'I don't think I'll visit again’",
+        "url": "https://www.hindustantimes.com/trending/nithin-kamath-calls-phuket-a-chaotic-tourist-destination-after-thailand-visit-i-dont-think-ill-visit-again-101798474890562.html",
+        "kind": "일반 뉴스",
+        "result": "버림(일반 뉴스)"
+      },
+      {
+        "source": "Hindustan Times",
+        "title": "Nikita Bier gets $39 tuition refund from University of Virginia after 19 years: 'It’s finally over boys'",
+        "url": "https://www.hindustantimes.com/trending/us/nikita-bier-gets-39-tuition-refund-from-university-of-virginia-after-19-years-it-s-finally-over-boys-101798468987811.html",
+        "kind": "일반 뉴스",
+        "result": "버림(일반 뉴스)"
+      },
+      {
+        "source": "Hindustan Times",
+        "title": "Kiran Mazumdar-Shaw remembers Ratan Tata on his 89th birth anniversary, reflects on late industrialist's business philosophy",
+        "url": "https://www.hindustantimes.com/trending/kiran-mazumdar-shaw-remembers-ratan-tata-on-his-89th-birth-anniversary-reflects-on-late-industrialists-business-philosophy-101798458008096.html",
+        "kind": "일반 뉴스",
+        "result": "버림(일반 뉴스)"
+      },
+      {
+        "source": "Hindustan Times",
+        "title": "‘She would buy gold, put money in FDs’: Ankur Warikoo says wife Ruchi's investments helped them through tough times",
+        "url": "https://www.hindustantimes.com/trending/she-would-buy-gold-put-money-in-fds-ankur-warikoo-says-wife-ruchis-investments-helped-them-through-tough-times-101798462832958.html",
+        "kind": "일반 뉴스",
+        "result": "버림(일반 뉴스)"
+      },
+      {
+        "source": "Hindustan Times",
+        "title": "'I'm working through the holidays': Chennai VC questions start-up founders going offline during holidays, sparks debate",
+        "url": "https://www.hindustantimes.com/trending/im-working-through-the-holidays-chennai-vc-questions-start-up-founders-going-offline-during-holidays-sparks-debate-101798452588798.html",
+        "kind": "일반 뉴스",
+        "result": "버림(일반 뉴스)"
+      },
+      {
+        "source": "Hindustan Times",
+        "title": "Kashmir tour operator shows Sonamarg hotel amid heavy snowfall: ‘All routes out are blocked’",
+        "url": "https://www.hindustantimes.com/trending/kashmir-tour-operator-shows-sonamarg-hotel-amid-heavy-snowfall-all-routes-out-are-blocked-101798450392006.html",
+        "kind": "일반 뉴스",
+        "result": "버림(일반 뉴스)"
+      },
+      {
+        "source": "Hindustan Times",
+        "title": "Two Indians among five residents honoured by Dubai Police for returning lost cash, gold jewellery",
+        "url": "https://www.hindustantimes.com/trending/two-indians-among-five-residents-honoured-by-dubai-police-for-returning-lost-cash-gold-jewellery-101798449745822.html",
+        "kind": "일반 뉴스",
+        "result": "버림(일반 뉴스)"
+      },
+      {
+        "source": "Hindustan Times",
+        "title": "NYC influencer starts eating eggs, seafood again after 10 years, PETA criticises veganism U-turn",
+        "url": "https://www.hindustantimes.com/trending/nyc-influencer-starts-eating-eggs-seafood-again-after-10-years-peta-criticises-veganism-uturn-101798449359769.html",
+        "kind": "일반 뉴스",
+        "result": "버림(일반 뉴스)"
+      },
+      {
+        "source": "Hindustan Times",
+        "title": "Former Amazon scientist reveals why AI images often get lighting, shadows and perspective wrong",
+        "url": "https://www.hindustantimes.com/trending/former-amazon-scientist-reveals-why-ai-images-often-get-lighting-shadows-and-perspective-wrong-101798443209338.html",
+        "kind": "일반 뉴스",
+        "result": "버림(일반 뉴스)"
+      },
+      {
+        "source": "Hindustan Times",
+        "title": "Mathematician Terence Tao warns overreliance on AI could lead to ‘cognitive obesity’",
+        "url": "https://www.hindustantimes.com/trending/mathematician-terence-tao-warns-overreliance-on-ai-could-lead-to-cognitive-obesity-101798443099524.html",
+        "kind": "일반 뉴스",
+        "result": "버림(일반 뉴스)"
+      },
+      {
+        "source": "Hindustan Times",
+        "title": "Nikhil Kamath predicts shoppers may ditch e-commerce giants for ‘independent brands with personality’",
+        "url": "https://www.hindustantimes.com/trending/nikhil-kamath-predicts-shoppers-may-ditch-e-commerce-giants-for-independent-brands-with-personality-101798442879297.html",
+        "kind": "일반 뉴스",
+        "result": "버림(일반 뉴스)"
+      },
+      {
+        "source": "Hindustan Times",
+        "title": "Delhi LG Taranjit Singh Sandhu enjoys Benne Dosa, praises city's food culture",
+        "url": "https://www.hindustantimes.com/trending/delhi-lg-taranjit-singh-sandhu-enjoys-benne-dosa-praises-citys-food-culture-101798440105066.html",
+        "kind": "일반 뉴스",
+        "result": "버림(일반 뉴스)"
+      },
+      {
+        "source": "Hindustan Times",
+        "title": "US professor took huge pay cut to move to Finland, says better work-life balance is worth it",
+        "url": "https://www.hindustantimes.com/trending/us-professor-took-huge-pay-cut-to-move-to-finland-says-better-work-life-balance-is-worth-it-101798437862575.html",
         "kind": "일반 뉴스",
         "result": "버림(일반 뉴스)"
       },
       {
         "source": "Vice",
-        "title": "Scientists Tested a ‘Sober Pill’ in Rats. Here’s What Happened.",
-        "url": "https://www.vice.com/en/article/scientists-tested-a-sober-pill-in-rats-heres-what-happened/",
+        "title": "Americans Are Cramming 32 Hours Into Every Day, and It’s Wearing Us Out",
+        "url": "https://www.vice.com/en/article/americans-are-cramming-32-hours-into-every-day-and-its-wearing-us-out/",
         "kind": "일반 뉴스",
         "result": "버림(일반 뉴스)"
       },
       {
         "source": "Vice",
-        "title": "5 Reasons Why You Should Limit Your First Dates to One Hour, According to a Therapist",
-        "url": "https://www.vice.com/en/article/5-reasons-why-you-should-limit-your-first-dates-to-one-hour-according-to-a-therapist/",
+        "title": "How Does Gen Z Really Feel About AI-Generated Content?",
+        "url": "https://www.vice.com/en/article/how-does-gen-z-really-feel-about-ai-generated-content/",
         "kind": "일반 뉴스",
         "result": "버림(일반 뉴스)"
       },
       {
         "source": "Vice",
-        "title": "Do You Really Need Your Wisdom Teeth Removed? Here’s What to Ask Your Dentist.",
-        "url": "https://www.vice.com/en/article/do-you-really-need-your-wisdom-teeth-removed-heres-what-to-ask-your-dentist/",
-        "kind": "일반 뉴스",
-        "result": "버림(일반 뉴스)"
-      },
-      {
-        "source": "Vice",
-        "title": "What Is ‘Sex Minimalism’ and Does It Actually Work?",
-        "url": "https://www.vice.com/en/article/what-is-sex-minimalism-and-does-it-actually-work/",
-        "kind": "일반 뉴스",
-        "result": "버림(일반 뉴스)"
-      },
-      {
-        "source": "Vice",
-        "title": "Why People ‘You-Turn’ in New Relationships, According to Dating Experts",
-        "url": "https://www.vice.com/en/article/why-people-you-turn-in-new-relationships-according-to-dating-experts/",
+        "title": "The Real Reason People With Kleptomania Steal, According to Science",
+        "url": "https://www.vice.com/en/article/the-real-reason-people-with-kleptomania-steal-according-to-science/",
         "kind": "일반 뉴스",
         "result": "버림(일반 뉴스)"
       },
       {
         "source": "Good News Network",
-        "title": "L.A. Collects 3.3Bil Gallons of Water During Recent Storms–Equal to 5,000 Olympic-sized Pools",
-        "url": "https://www.goodnewsnetwork.org/la-collects-3-bil-gallons-of-rainwater-during-storms/",
+        "title": "New Commercial CT Scanner Design Cuts Patient Radiation Exposure by 90%",
+        "url": "https://www.goodnewsnetwork.org/new-commercial-ct-scanner-design-cuts-patient-radiation-exposure-by-90/",
         "kind": "일반 뉴스",
         "result": "버림(일반 뉴스)"
       },
       {
         "source": "Good News Network",
-        "title": "Good News in History, December 27",
-        "url": "https://www.goodnewsnetwork.org/events061227/",
+        "title": "Volunteering in America Surges to Highest Rate on Record According to Two-Year Study",
+        "url": "https://www.goodnewsnetwork.org/2025-saw-more-americans-than-ever-recorded-formally-volunteer-1-in-3/",
         "kind": "일반 뉴스",
         "result": "버림(일반 뉴스)"
       },
       {
         "source": "서울신문",
-        "title": "이란전 몇 주 만에 ‘텅 빈’ 미군 무기고…중국과 싸우려면 최대 10년 걸린다 [밀리터리노트]",
-        "url": "https://www.seoul.co.kr/news/newsView.php?id=20261228500028",
+        "title": "“한국은 열고 일본은 닫았다”…中 관광객 쏠림이 바꾼 동아시아 관광 지도",
+        "url": "https://www.seoul.co.kr/news/newsView.php?id=20261229500076",
         "kind": "일반 뉴스",
         "result": "버림(일반 뉴스)"
       },
       {
         "source": "서울신문",
-        "title": "이래서 억만장자들 벙커 지었나…“내년 체르노빌급 재앙” 노벨상 수상자의 경고",
-        "url": "https://www.seoul.co.kr/news/newsView.php?id=20261228500002",
+        "title": "“한국 좋아” 39%  “한국 싫어” 36%… 일본인 호감도 첫 역전",
+        "url": "https://www.seoul.co.kr/news/newsView.php?id=20261229012007",
         "kind": "일반 뉴스",
         "result": "버림(일반 뉴스)"
       },
       {
         "source": "서울신문",
-        "title": "젤렌스키 “러, 휴전 끝나자마자 北미사일 사용”",
-        "url": "https://www.seoul.co.kr/news/newsView.php?id=20261228012004",
+        "title": "‘AI 둠스데이’ 대비하나…샘 올트먼의 ‘철의 요새’",
+        "url": "https://www.seoul.co.kr/news/newsView.php?id=20261229012006",
         "kind": "일반 뉴스",
         "result": "버림(일반 뉴스)"
       },
       {
         "source": "서울신문",
-        "title": "“美 반도체 통제법, 中과 AI 격차 2개월 더 벌릴 것”",
-        "url": "https://www.seoul.co.kr/news/newsView.php?id=20261228012003",
+        "title": "핵전쟁 직전까지 치달았던 67년 ‘앙숙’",
+        "url": "https://www.seoul.co.kr/news/newsView.php?id=20261229002003",
         "kind": "일반 뉴스",
         "result": "버림(일반 뉴스)"
       },
       {
         "source": "서울신문",
-        "title": "日, 나토와 방위장비 공동조달 협정 타진",
-        "url": "https://www.seoul.co.kr/news/newsView.php?id=20261228012002",
+        "title": "“주지스님 병원 갈 때 탄다”…사찰에 3억6000만원 마이바흐 포착 논란 [월드픽]",
+        "url": "https://www.seoul.co.kr/news/newsView.php?id=20261228500269",
         "kind": "일반 뉴스",
         "result": "버림(일반 뉴스)"
       },
       {
         "source": "서울신문",
-        "title": "2027년 쿠바전쟁 터지나…유람선, ‘떠다니는 해상기지’ 목격[영상]",
-        "url": "https://www.seoul.co.kr/news/newsView.php?id=20261227500096",
+        "title": "핵전쟁 직전까지 갔던 미국-쿠바 앙숙의 65년 역사[영상]",
+        "url": "https://www.seoul.co.kr/news/newsView.php?id=20261228500253",
         "kind": "일반 뉴스",
         "result": "버림(일반 뉴스)"
       },
       {
         "source": "서울신문",
-        "title": "성탄 휴전 끝나자마자… 러, 北미사일로 우크라 발전소 난타",
-        "url": "https://www.seoul.co.kr/news/newsView.php?id=20261227500083",
+        "title": "中 병력도 훈련도 베일 속…서해·발해만 군사 활동 연장에 커지는 안보 경계감 [밀리터리노트]",
+        "url": "https://www.seoul.co.kr/news/newsView.php?id=20261228500142",
         "kind": "일반 뉴스",
         "result": "버림(일반 뉴스)"
       },
       {
         "source": "서울신문",
-        "title": "대법 “가습기살균제에 독성물질 들었다면 분무 안 돼도 분담금 내야”",
-        "url": "https://www.seoul.co.kr/news/newsView.php?id=20261227500091",
+        "title": "韓·中에 내준 LNG선 시장…日정부 5조 투입해 자국산 부활 추진",
+        "url": "https://www.seoul.co.kr/news/newsView.php?id=20261228500104",
+        "kind": "일반 뉴스",
+        "result": "버림(일반 뉴스)"
+      },
+      {
+        "source": "서울신문",
+        "title": "천안·아산·보령·당진, 탄소습지 등 생명 공간 되살린다",
+        "url": "https://www.seoul.co.kr/news/newsView.php?id=20261229500046",
+        "kind": "일반 뉴스",
+        "result": "버림(일반 뉴스)"
+      },
+      {
+        "source": "서울신문",
+        "title": "노년은 성생활 안한다고? NO…초고령사회 한국, 노인 성병 증가세 고령화 앞질러",
+        "url": "https://www.seoul.co.kr/news/newsView.php?id=20261229500040",
+        "kind": "일반 뉴스",
+        "result": "버림(일반 뉴스)"
+      },
+      {
+        "source": "서울신문",
+        "title": "‘베스트셀러’ 주식강사, 94억대 주가조작 혐의로 재판행",
+        "url": "https://www.seoul.co.kr/news/newsView.php?id=20261229500038",
+        "kind": "비극·범죄",
+        "result": "버림(국내)"
+      },
+      {
+        "source": "서울신문",
+        "title": "국립창원대 미래 발전 방향 찾는다…내년 1월 숙의토론 돌입",
+        "url": "https://www.seoul.co.kr/news/newsView.php?id=20261229500037",
+        "kind": "일반 뉴스",
+        "result": "버림(일반 뉴스)"
+      },
+      {
+        "source": "서울신문",
+        "title": "신영재 홍천군수, 안전영웅대상 수상…“재난 대응체계 강화”",
+        "url": "https://www.seoul.co.kr/news/newsView.php?id=20261229500033",
+        "kind": "사람·도전",
+        "result": "버림(국내)"
+      },
+      {
+        "source": "서울신문",
+        "title": "‘AI 커닝 의혹’ 관세사 수석 남편도 부정행위 적발…“부부 공모 가능성도” 경찰 수사",
+        "url": "https://www.seoul.co.kr/news/newsView.php?id=20261229500032",
+        "kind": "비극·범죄",
+        "result": "버림(국내)"
+      },
+      {
+        "source": "서울신문",
+        "title": "한국표준협회, 국내 첫 국제표준 기반 ‘탄소중립 시범 검증’ 완료",
+        "url": "https://www.seoul.co.kr/news/newsView.php?id=20261229500031",
+        "kind": "일반 뉴스",
+        "result": "버림(일반 뉴스)"
+      },
+      {
+        "source": "서울신문",
+        "title": "잔을 들 때마다 떨리는 손…단순 노화 아닌 ‘본태성 떨림’일 수 있다",
+        "url": "https://www.seoul.co.kr/news/newsView.php?id=20261229500029",
+        "kind": "일반 뉴스",
+        "result": "버림(일반 뉴스)"
+      },
+      {
+        "source": "서울신문",
+        "title": "260g 예랑이가 쏘아 올린 희망, 255g 다온이의 기적으로 피어나다",
+        "url": "https://www.seoul.co.kr/news/newsView.php?id=20261229500027",
+        "kind": "사람·도전",
+        "result": "버림(국내)"
+      },
+      {
+        "source": "서울신문",
+        "title": "“대법원장 탄핵 규탄” 한국기술교육대 ‘가결’…대전·세종·충남 대학가 확산",
+        "url": "https://www.seoul.co.kr/news/newsView.php?id=20261229500016",
         "kind": "법·행정",
         "result": "버림(국내)"
       },
       {
         "source": "서울신문",
-        "title": "용인 아파트서 불…주민 심정지 이송, 소방관은 경상",
-        "url": "https://www.seoul.co.kr/news/newsView.php?id=20261227500089",
+        "title": "“조진웅 은퇴 안타깝다”더니… 카페 의자에 발 올렸다고 얼굴 다 나오게 도촬해 올린 변호사 ‘논란’",
+        "url": "https://www.seoul.co.kr/news/newsView.php?id=20261229500014",
         "kind": "비극·범죄",
+        "result": "버림(국내)"
+      },
+      {
+        "source": "서울신문",
+        "title": "경북 첫 ‘영재학교’ 들어선다… 경산과학고, 2029년 DGIST 부설 AI영재학교 전환",
+        "url": "https://www.seoul.co.kr/news/newsView.php?id=20261229500012",
+        "kind": "일반 뉴스",
+        "result": "버림(일반 뉴스)"
+      },
+      {
+        "source": "서울신문",
+        "title": "무빙행어·3벌식…겨울옷 걱정 뚝 ‘LG 스타일러’ [2026 하반기 히트상품]",
+        "url": "https://www.seoul.co.kr/news/newsView.php?id=20261229022006",
+        "kind": "음식·물건",
+        "result": "버림(국내)"
+      },
+      {
+        "source": "서울신문",
+        "title": "정관장 ‘이너제틱’, 홍삼에 콜라겐·식이섬유 더해 [2026 하반기 히트상품]",
+        "url": "https://www.seoul.co.kr/news/newsView.php?id=20261229022005",
+        "kind": "음식·물건",
+        "result": "버림(국내)"
+      },
+      {
+        "source": "서울신문",
+        "title": "눈부심 줄이고 색감 살린 ‘마이크로 RGB’ TV [2026 하반기 히트상품]",
+        "url": "https://www.seoul.co.kr/news/newsView.php?id=20261229022004",
+        "kind": "음식·물건",
         "result": "버림(국내)"
       }
     ],
     "heats": [
       {
-        "size": 16,
+        "size": 14,
         "picks": [
           {
             "source": "Hindustan Times",
-            "title": "Amazon engineer quits $250,000-a-year job for window-cleaning business: ‘My life is way better’",
-            "url": "https://www.hindustantimes.com/trending/amazon-engineer-quits-250-000-a-year-job-for-window-cleaning-business-my-life-is-way-better-101798334692405.html",
+            "title": "IIT Kharagpur student Archisman Nandy, who scored 100 percentile in JEE Main, wins first prize at global maths challenge",
+            "url": "https://www.hindustantimes.com/trending/iit-kharagpur-student-archisman-nandy-who-scored-100-percentile-in-jee-main-wins-first-prize-at-global-maths-challenge-101798428930008.html",
             "kind": "사람·도전",
-            "event": "amazon-engineer-window-cleaning-business",
-            "reason": "실제로 미국에서 연봉 25만 달러의 아마존 엔지니어가 창문 청소 사업으로 전향해 스트레스가 줄었다고 밝힌 이야기로, 직장인들이 공감하고 주변에 이야기하기 좋은 훈훈한 사례이다.",
+            "event": "india-student-math-challenge",
+            "reason": "인도 IIT Kharagpur 학생이 국제 수학 대회에서 1등을 차지한 실제 사건으로, 젊은 직장인들이 흥미로워할 만한 훈훈하고 자랑스러운 이야기입니다.",
             "result": "통과"
           },
           {
             "source": "Hindustan Times",
-            "title": "Roger, a 35-year-old chimpanzee in Florida, becomes first of his species to get pacemaker",
-            "url": "https://www.hindustantimes.com/trending/roger-a-35-year-old-chimpanzee-in-florida-becomes-first-of-his-species-to-get-pacemaker-101798382238486.html",
-            "kind": "동물",
-            "event": "chimpanzee-pacemaker-florida",
-            "reason": "플로리다에서 35세 침팬지가 처음으로 심박조율기를 이식받은 사건으로, 동물과 의료기술이 결합된 신기한 이야기라 흥미롭다.",
+            "title": "‘Extraordinary new generation’: Anand Mahindra hails Pranav Venkatesh after World Rapid Chess win",
+            "url": "https://www.hindustantimes.com/trending/extraordinary-new-generation-anand-mahindra-hails-pranav-venkatesh-after-world-rapid-chess-win-101798510406635.html",
+            "kind": "사람·도전",
+            "event": "india-chess-grandmaster-win",
+            "reason": "인도 체스 그랜드마스터가 세계 래피드 체스 챔피언십에서 우승한 실제 사건으로, 젊은 직장인들이 흥미롭게 읽을 수 있는 성공 스토리입니다.",
             "result": "통과"
           },
           {
             "source": "Hindustan Times",
-            "title": "Mexican dentist accepts Pokémon cards as payment for tooth extractions, fillings",
-            "url": "https://www.hindustantimes.com/trending/mexican-dentist-accepts-pok-mon-cards-as-payment-for-tooth-extractions-fillings-101798356437647.html",
+            "title": "Mumbai man discovers Swiggy delivery rider is a BSc student working to fund his exams",
+            "url": "https://www.hindustantimes.com/trending/mumbai-man-discovers-swiggy-delivery-rider-is-a-bsc-student-working-to-fund-his-exams-101798436306895.html",
             "kind": "사람·도전",
-            "event": "mexican-dentist-pokemon-payment",
-            "reason": "멕시코 치과의사가 포켓몬 카드를 치료비로 받는 독특한 사례로, 웃기고 신기해서 주변에 이야기하기 좋다.",
+            "event": "india-swiggy-rider-student",
+            "reason": "뭄바이에서 배달원이 학업을 위해 일하는 사실을 발견한 이야기로, 훈훈하고 공감 가는 실제 사건입니다.",
+            "result": "통과"
+          },
+          {
+            "source": "Hindustan Times",
+            "title": "Chinese runner wins 100km race in 11 hours, gets disqualified for not carrying charging cable",
+            "url": "https://www.hindustantimes.com/trending/chinese-runner-wins-100km-race-in-11-hours-gets-disqualified-for-not-carrying-charging-cable-101798514469106.html",
+            "kind": "비극·범죄",
+            "event": "china-runner-disqualified",
+            "reason": "중국에서 100km 경주 우승자가 충전 케이블 미지참으로 실격된 신기하고 웃긴 사건입니다.",
+            "result": "통과"
+          },
+          {
+            "source": "Hindustan Times",
+            "title": "Army personnel brave heavy snowfall to carry pregnant woman to health centre in J&K’s Kupwara: ‘Humanity above all’",
+            "url": "https://www.hindustantimes.com/trending/army-personnel-brave-heavy-snowfall-to-carry-pregnant-woman-to-health-centre-in-j-k-s-kupwara-humanity-above-all-101798452145383.html",
+            "kind": "사람·도전",
+            "event": "india-army-help-pregnant-woman",
+            "reason": "인도에서 군인이 눈보라 속에서 임산부를 병원으로 옮긴 훈훈한 실제 사건으로, 직장인들이 점심시간에 읽기 좋습니다.",
+            "result": "통과"
+          },
+          {
+            "source": "Daily Star",
+            "title": "Doctor died for 3 days, woke in morgue and terrified everyone with what he saw in afterlife",
+            "url": "https://www.dailystar.co.uk/news/weird-news/doctor-died-3-days-woke-37992338",
+            "kind": "사람·도전",
+            "event": "doctor-death-afterlife",
+            "reason": "3일간 사망했다가 부검 중 깨어난 의사의 신기하고 오싹한 이야기로, 흥미를 끌 만한 실제 사건입니다.",
             "result": "통과"
           },
           {
             "source": "Good News Network",
-            "title": "Greeks Uncover Ancient Mosaic Floor in Hall Where Aristotle Taught, Made of Thousands of Pebbles",
-            "url": "https://www.goodnewsnetwork.org/greeks-uncover-ancient-mosaic-floor-in-hall-where-aristotle-taught/",
-            "kind": "발견·장소",
-            "event": "ancient-mosaic-floor-greece",
-            "reason": "그리스에서 아리스토텔레스가 강의했던 곳에서 2500년 된 모자이크 바닥이 발굴된 고고학적 발견으로, 역사와 문화에 관심 있는 독자에게 흥미롭다.",
-            "result": "통과"
-          },
-          {
-            "source": "Hindustan Times",
-            "title": "Olive Ridley turtle travels over 7,000 km from Odisha to Sri Lankan waters and back",
-            "url": "https://www.hindustantimes.com/trending/olive-ridley-turtle-travels-over-7-000-km-from-odisha-to-sri-lanka-and-back-temjen-imna-along-reacts-101798342318663.html",
-            "kind": "동물",
-            "event": "olive-ridley-turtle-migration",
-            "reason": "인도 오디샤에서 태그된 올리브 리들리 바다거북이 7000km 이상을 이동한 기록으로, 자연과 동물에 관한 신기한 사실이다.",
-            "result": "통과"
-          },
-          {
-            "source": "Daily Star",
-            "title": "Surgeon 'drowns' on holiday and what she saw in the 'afterlife' changed her life forever",
-            "url": "https://www.dailystar.co.uk/news/weird-news/surgeon-drowns-holiday-what-saw-37990667",
-            "kind": "사람·도전",
-            "event": "surgeon-near-death-experience",
-            "reason": "휴가 중 익사 위기를 겪은 외과의가 사후 세계를 경험하고 인생이 바뀌었다는 이야기로, 오싹하고 신기한 체험담이다.",
-            "result": "통과"
-          },
-          {
-            "source": "Hindustan Times",
-            "title": "MrBeast reveals YouTube earnings of $3.7 million after Squid Game video hits 1 billion views",
-            "url": "https://www.hindustantimes.com/trending/us/mrbeast-reveals-youtube-earnings-of-3-7-million-after-squid-game-video-hits-1-billion-views-101798365494006.html",
-            "kind": "사람·도전",
-            "event": "mrbeast-squid-game-youtube-earnings",
-            "reason": "유튜브 크리에이터 MrBeast가 '오징어 게임' 실사 영상으로 370만 달러 수익을 공개한 이야기로, 디지털 미디어와 수익에 관심 있는 독자에게 흥미롭다.",
-            "result": "통과"
-          },
-          {
-            "source": "Daily Star",
-            "title": "Cows have accents and AI bots want to marry – all the weirdest science facts",
-            "url": "https://www.dailystar.co.uk/news/weird-news/cows-accents-ai-bots-want-38003935",
-            "kind": "동물",
-            "event": "weird-science-facts",
-            "reason": "소가 악센트를 가진다는 등 기이한 과학 사실들을 소개하는 기사로, 웃기고 신기한 과학 이야기라 점심시간 가볍게 읽기 좋다.",
+            "title": "Good News in History, December 28",
+            "url": "https://www.goodnewsnetwork.org/events061228/",
+            "kind": "연예·운세",
+            "event": "good-news-history",
+            "reason": "유명 배우 덴젤 워싱턴의 생일을 포함한 긍정적인 역사 소식으로, 가볍게 읽기 좋은 훈훈한 기사입니다.",
             "result": "통과"
           }
         ]
       },
       {
-        "size": 15,
+        "size": 14,
         "picks": [
           {
-            "source": "서울신문",
-            "title": "교통사고 났는데…“공짜다!” 500명 몰려와 ‘싹쓸이’ 발칵, 무슨 일? [월드픽]",
-            "url": "https://www.seoul.co.kr/news/newsView.php?id=20261228500003",
-            "kind": "비극·범죄",
-            "event": "argentina-salmon-truck-accident-looting",
-            "reason": "아르헨티나에서 연어를 실은 트럭이 전복되자 500명이 몰려와 연어를 약탈한 사건은 실제로 일어난 일이며, 처음 들으면 '진짜?' 소리가 나올 만큼 신기하고 웃긴 이야기입니다. 누가, 어디서, 무엇을 했는지가 분명히 나와 있어 독자들이 점심시간에 가볍게 읽기 좋습니다.",
+            "source": "Good News Network",
+            "title": "Woman and Her Dog Rescued by Neighbor After Getting Swarmed by Coyotes",
+            "url": "https://www.goodnewsnetwork.org/woman-and-her-dog-rescued-by-neighbor-after-getting-swarmed-by-coyotes/",
+            "kind": "동물",
+            "event": "us-coyote-rescue-2024",
+            "reason": "실제로 일어난 일이며, 미국 워싱턴 주에서 이웃이 여성과 그녀의 개를 코요테 공격에서 구한 이야기로, 처음 들으면 놀랍고 훈훈한 내용이다. 누가, 어디서, 무엇을 했는지가 분명하다.",
             "result": "통과"
           },
           {
-            "source": "서울신문",
-            "title": "“복권 당첨금, 이미 지급? 심장마비 온 줄”…충격받은 美 남성 응급실행, 결국",
-            "url": "https://www.seoul.co.kr/news/newsView.php?id=20261228500051",
-            "kind": "비극·범죄",
-            "event": "us-lottery-winner-shock",
-            "reason": "미국에서 복권 당첨자가 잘못된 안내로 인해 심장마비 직전까지 간 사연은 웃기면서도 훈훈한 이야기로, 누가 어디서 무슨 일이 있었는지 명확히 나와 있어 점심시간 읽을거리로 적합합니다.",
+            "source": "Good News Network",
+            "title": "99-Year-Old WWII Navy Veteran Becomes UCF’s Oldest Graduate",
+            "url": "https://www.goodnewsnetwork.org/99-year-old-wwii-veteran-ucf-oldest-graduate/",
+            "kind": "사람·도전",
+            "event": "us-oldest-graduate-2024",
+            "reason": "99세의 제2차 세계대전 참전 용사가 미국 플로리다 대학에서 최고령 졸업생이 된 이야기로, 감동적이고 훈훈한 뉴스이며 누가, 어디서, 무엇을 했는지가 명확하다.",
             "result": "통과"
           },
           {
             "source": "Hindustan Times",
-            "title": "Dog missing for 9 months reunited with family on Christmas Eve: 'Best Christmas gift ever!'",
-            "url": "https://www.hindustantimes.com/trending/dog-missing-for-9-months-reunited-with-family-on-christmas-eve-best-christmas-gift-ever-101798391333773.html",
+            "title": "Sri Lanka Navy rescues elephant from drowning in dramatic hour-long operation",
+            "url": "https://www.hindustantimes.com/trending/sri-lanka-navy-rescues-elephant-from-drowning-in-dramatic-hour-long-operation-101798432740118.html",
             "kind": "동물",
-            "event": "dog-reunion-christmas",
-            "reason": "9개월 동안 실종된 개가 크리스마스 이브에 가족과 재회한 감동적인 이야기는 훈훈하고 남에게 말해주고 싶은 내용이며, 누가 어디서 무슨 일이 있었는지 분명히 나와 있습니다.",
+            "event": "sri-lanka-elephant-rescue-2024",
+            "reason": "스리랑카 해군이 물에 빠진 코끼리를 한 시간 동안 구조한 실제 사건으로, 신기하고 훈훈한 이야기이며 누가, 어디서, 무엇을 했는지가 분명하다.",
+            "result": "통과"
+          },
+          {
+            "source": "Hindustan Times",
+            "title": "San Francisco bakery gives samosa a croissant-like makeover, internet reacts: 'They gentrified my samosa'",
+            "url": "https://www.hindustantimes.com/trending/san-francisco-bakery-gives-samosa-a-croissant-like-makeover-internet-reacts-they-gentrified-my-samosa-101798461487743.html",
+            "kind": "음식·물건",
+            "event": "sf-samosa-croissant-2024",
+            "reason": "샌프란시스코의 한 빵집이 사모사를 크루아상처럼 변형해 판매하는 독특한 사건으로, 신기하고 웃긴 이야기이며 누가, 어디서, 무엇을 했는지가 명확하다.",
+            "result": "통과"
+          },
+          {
+            "source": "Hindustan Times",
+            "title": "Half a can of spray, no shampoo: Minnesota man shares secret to his record-breaking 42.5-inch mohawk",
+            "url": "https://www.hindustantimes.com/trending/half-a-can-of-spray-no-shampoo-minnesota-man-shares-secret-to-his-record-breaking-42-5-inch-mohawk-101798515479819.html",
+            "kind": "사람·도전",
+            "event": "mn-mohawk-record-2024",
+            "reason": "미네소타 남성이 42.5인치 모호크 헤어스타일로 기네스 기록을 세운 이야기로, 신기하고 웃긴 내용이며 누가, 어디서, 무엇을 했는지가 분명하다.",
             "result": "통과"
           },
           {
             "source": "Good News Network",
-            "title": "Couple’s Back-Road Whim Leads Them to Save Motorists Crashed in a Frozen Lake",
-            "url": "https://www.goodnewsnetwork.org/couples-back-road-whim-leads-to-save-motorists-crashed-in-frozen-lake/",
+            "title": "Lost Rivers Buried Beneath London Are Being Brought into the Sunlight Once Again",
+            "url": "https://www.goodnewsnetwork.org/lost-rivers-buried-beneath-london-are-being-brought-into-the-sunlight-once-again/",
+            "kind": "발견·장소",
+            "event": "london-lost-rivers-2024",
+            "reason": "런던 지하에 묻힌 강들을 다시 복원하는 계획에 관한 이야기로, 신기하고 흥미로운 내용이며 누가, 어디서, 무엇을 했는지가 분명하다.",
+            "result": "통과"
+          },
+          {
+            "source": "Daily Star",
+            "title": "'I'm a grown woman but people think I look like the little girl from Polar Express'",
+            "url": "https://www.dailystar.co.uk/real-life/im-grown-woman-people-think-38017190",
             "kind": "사람·도전",
-            "event": "couple-saves-motorists-frozen-lake",
-            "reason": "미네소타에서 부부가 우연히 뒷길을 가다가 얼어붙은 호수에 빠진 운전자들을 구한 실제 사건은 신기하고 훈훈한 이야기로, 누가 어디서 무슨 일을 했는지 명확히 나와 있어 점심시간 읽을거리로 적합합니다.",
-            "result": "통과"
-          },
-          {
-            "source": "Good News Network",
-            "title": "Real-life Scenes of Love Actually: Families Reunite in Airport, Coming Home for Christmas",
-            "url": "https://www.goodnewsnetwork.org/real-life-scenes-of-love-actually-as-families-reunite-in-airport-home-for-christmas/",
-            "kind": "사람·도전",
-            "event": "christmas-family-reunion-airport",
-            "reason": "크리스마스에 가족들이 공항에서 재회하는 따뜻한 사진과 이야기는 훈훈하고 남에게 말해주고 싶은 내용이며, 누가 어디서 무슨 일이 있었는지 분명히 나와 있습니다.",
-            "result": "통과"
-          },
-          {
-            "source": "Vice",
-            "title": "Horrific Stampede Before French Rapper’s Concert Kills 21 People in Cameroon",
-            "url": "https://www.vice.com/en/article/horrific-stampede-before-french-rappers-concert-kills-21-people-in-cameroon/",
-            "kind": "비극·범죄",
-            "event": "cameroon-concert-stampede",
-            "reason": "카메룬에서 프랑스 래퍼 콘서트 전 발생한 압사 사고로 21명이 사망한 사건은 실제로 일어난 충격적인 사건으로, 누가 어디서 무슨 일이 있었는지 분명히 나와 있어 독자들의 관심을 끌 수 있습니다.",
-            "result": "통과"
-          },
-          {
-            "source": "서울신문",
-            "title": "“하느님이 주신 몸매 보여주겠다” 치마 ‘번쩍’ 들어 올린 女…난동 부리다 결국 [월드픽]",
-            "url": "https://www.seoul.co.kr/news/newsView.php?id=20261228500007",
-            "kind": "비극·범죄",
-            "event": "us-woman-skirt-lift-arrest",
-            "reason": "미국에서 치마를 들어 올려 신체를 노출하고 난동을 부리다 다시 구치소에 수감된 여성의 사건은 실제로 일어난 일이며, 처음 들으면 '진짜?' 소리가 나올 만큼 신기하고 웃긴 이야기입니다. 누가 어디서 무슨 일이 있었는지 분명히 나와 있어 독자들이 점심시간에 가볍게 읽기 좋습니다.",
+            "event": "instagram-polar-express-lookalike-2024",
+            "reason": "29세 여성이 인스타그램에서 영화 '폴라 익스프레스'의 어린 소녀와 닮았다는 반응으로 화제가 된 이야기로, 웃기고 신기하며 누가, 어디서, 무엇을 했는지가 명확하다.",
             "result": "통과"
           }
         ]
@@ -299,194 +463,173 @@
     ],
     "final": [
       {
-        "source": "Hindustan Times",
-        "title": "MrBeast reveals YouTube earnings of $3.7 million after Squid Game video hits 1 billion views",
-        "url": "https://www.hindustantimes.com/trending/us/mrbeast-reveals-youtube-earnings-of-3-7-million-after-squid-game-video-hits-1-billion-views-101798365494006.html",
-        "kind": "사람·도전",
-        "event": "mrbeast-youtube-squidgame",
-        "reason": "미국 유튜버 MrBeast가 '오징어 게임' 실사 영상으로 1억 뷰를 넘기고 370만 달러 수익을 공개한 사실은 흥미롭고 놀라워서 직장인들이 점심시간에 가볍게 읽기 좋다.",
-        "result": "선정"
-      },
-      {
-        "source": "Hindustan Times",
-        "title": "Roger, a 35-year-old chimpanzee in Florida, becomes first of his species to get pacemaker",
-        "url": "https://www.hindustantimes.com/trending/roger-a-35-year-old-chimpanzee-in-florida-becomes-first-of-his-species-to-get-pacemaker-101798382238486.html",
-        "kind": "동물",
-        "event": "florida-chimp-pacemaker",
-        "reason": "플로리다에 사는 35세 침팬지가 처음으로 심장박동기 시술을 받은 사례는 신기하고 독특한 이야기로, 국내에서 흔히 접하기 어려운 해외 동물 관련 뉴스이다.",
-        "result": "선정"
-      },
-      {
-        "source": "Hindustan Times",
-        "title": "Dog missing for 9 months reunited with family on Christmas Eve: 'Best Christmas gift ever!'",
-        "url": "https://www.hindustantimes.com/trending/dog-missing-for-9-months-reunited-with-family-on-christmas-eve-best-christmas-gift-ever-101798391333773.html",
-        "kind": "동물",
-        "event": "dog-reunion-christmas",
-        "reason": "9개월간 실종된 개가 크리스마스 이브에 가족과 재회한 감동적인 이야기는 훈훈하고 남에게도 소개하고 싶은 내용이다.",
-        "result": "매체 상한"
-      },
-      {
         "source": "Good News Network",
-        "title": "Couple’s Back-Road Whim Leads Them to Save Motorists Crashed in a Frozen Lake",
-        "url": "https://www.goodnewsnetwork.org/couples-back-road-whim-leads-to-save-motorists-crashed-in-frozen-lake/",
-        "kind": "사람·도전",
-        "event": "minnesota-couple-lake-rescue",
-        "reason": "미네소타 부부가 뒷길을 택해 얼어붙은 호수에서 사고 난 운전자들을 구한 실제 사건은 감동적이고 흥미로워 점심시간 읽기에 적합하다.",
-        "result": "나라 상한"
-      },
-      {
-        "source": "Hindustan Times",
-        "title": "Mexican dentist accepts Pokémon cards as payment for tooth extractions, fillings",
-        "url": "https://www.hindustantimes.com/trending/mexican-dentist-accepts-pok-mon-cards-as-payment-for-tooth-extractions-fillings-101798356437647.html",
-        "kind": "사람·도전",
-        "event": "mexican-dentist-pokemon",
-        "reason": "멕시코 치과의사가 포켓몬 카드로 치료비를 받는 독특한 사례는 신기하고 웃긴 이야기로 직장인들이 재미있게 읽을 수 있다.",
-        "result": "매체 상한"
-      },
-      {
-        "source": "Good News Network",
-        "title": "Real-life Scenes of Love Actually: Families Reunite in Airport, Coming Home for Christmas",
-        "url": "https://www.goodnewsnetwork.org/real-life-scenes-of-love-actually-as-families-reunite-in-airport-home-for-christmas/",
-        "kind": "사람·도전",
-        "event": "christmas-family-reunion",
-        "reason": "영국 히드로 공항 등에서 가족들이 크리스마스에 재회하는 따뜻한 사진들은 훈훈하고 남에게 소개하고 싶은 내용이다.",
-        "result": "선정"
-      },
-      {
-        "source": "Hindustan Times",
-        "title": "Amazon engineer quits $250,000-a-year job for window-cleaning business: ‘My life is way better’",
-        "url": "https://www.hindustantimes.com/trending/amazon-engineer-quits-250-000-a-year-job-for-window-cleaning-business-my-life-is-way-better-101798334692405.html",
-        "kind": "사람·도전",
-        "event": "amazon-engineer-quits",
-        "reason": "아마존 엔지니어가 고액 연봉을 포기하고 창문 청소 사업을 시작해 스트레스가 줄었다는 이야기는 직장인들에게 공감과 흥미를 줄 수 있다.",
-        "result": "매체 상한"
-      },
-      {
-        "source": "Hindustan Times",
-        "title": "Olive Ridley turtle travels over 7,000 km from Odisha to Sri Lankan waters and back",
-        "url": "https://www.hindustantimes.com/trending/olive-ridley-turtle-travels-over-7-000-km-from-odisha-to-sri-lanka-and-back-temjen-imna-along-reacts-101798342318663.html",
-        "kind": "동물",
-        "event": "olive-ridley-turtle",
-        "reason": "인도 오디샤에서 스리랑카까지 7,000km 이상 이동한 올리브 리들리 거북의 위성 추적 기록은 신기하고 자연 다큐 같은 이야기로 흥미롭다.",
-        "result": "매체 상한"
-      },
-      {
-        "source": "Daily Star",
-        "title": "Surgeon 'drowns' on holiday and what she saw in the 'afterlife' changed her life forever",
-        "url": "https://www.dailystar.co.uk/news/weird-news/surgeon-drowns-holiday-what-saw-37990667",
-        "kind": "사람·도전",
-        "event": "surgeon-afterlife-experience",
-        "reason": "실제로 일어난 일이며, 의사가 휴가 중 폭포 아래에서 익사 위기를 겪으며 사후세계를 경험했다는 이야기는 매우 신기하고 놀라워서 점심시간에 읽기에 적합하다. 누가, 어디서, 무엇을 했는지도 분명히 나와 있다.",
-        "result": "선정"
-      },
-      {
-        "source": "Daily Star",
-        "title": "Cows have accents and AI bots want to marry – all the weirdest science facts",
-        "url": "https://www.dailystar.co.uk/news/weird-news/cows-accents-ai-bots-want-38003935",
-        "kind": "동물",
-        "event": "weird-science-facts",
-        "reason": "과학 관련 신기하고 웃긴 사실들을 모은 기사로, 직장인들이 가볍게 읽고 주변에 이야기하기 좋은 내용이다. 다양한 흥미로운 사실들이 포함되어 있다.",
-        "result": "선정"
-      },
-      {
-        "source": "Vice",
-        "title": "Horrific Stampede Before French Rapper’s Concert Kills 21 People in Cameroon",
-        "url": "https://www.vice.com/en/article/horrific-stampede-before-french-rappers-concert-kills-21-people-in-cameroon/",
-        "kind": "비극·범죄",
-        "event": "cameroon-concert-stampede",
-        "reason": "비극적인 사건이지만 해외에서 일어난 실제 사건이며, 누가 어디서 무엇을 했는지가 명확하다. 다만 정치·전쟁·재난 뉴스는 제외 대상이지만, 이 사건은 공연 관련 사고로 분류할 수 있어 선택했다.",
-        "result": "예비"
-      },
-      {
-        "source": "서울신문",
-        "title": "교통사고 났는데…“공짜다!” 500명 몰려와 ‘싹쓸이’ 발칵, 무슨 일? [월드픽]",
-        "url": "https://www.seoul.co.kr/news/newsView.php?id=20261228500003",
-        "kind": "비극·범죄",
-        "event": "argentina-salmon-truck-accident",
-        "reason": "아르헨티나에서 연어를 실은 트럭이 전복되자 주민 500명이 몰려와 연어를 약탈한 사건으로, 매우 특이하고 웃긴 상황이다. 해외에서 일어난 일이며, 누가 어디서 무엇을 했는지 분명하다.",
-        "result": "예비"
-      },
-      {
-        "source": "Good News Network",
-        "title": "Greeks Uncover Ancient Mosaic Floor in Hall Where Aristotle Taught, Made of Thousands of Pebbles",
-        "url": "https://www.goodnewsnetwork.org/greeks-uncover-ancient-mosaic-floor-in-hall-where-aristotle-taught/",
+        "title": "Lost Rivers Buried Beneath London Are Being Brought into the Sunlight Once Again",
+        "url": "https://www.goodnewsnetwork.org/lost-rivers-buried-beneath-london-are-being-brought-into-the-sunlight-once-again/",
         "kind": "발견·장소",
-        "event": "greece-ancient-mosaic-discovery",
-        "reason": "고대 그리스에서 아리스토텔레스가 가르쳤던 장소에서 2,500년 된 모자이크 바닥이 발견된 사실은 신기하고 훈훈한 역사적 발견이다. 해외에서 일어난 실제 사건이며, 누가 어디서 무엇을 했는지 명확하다.",
-        "result": "예비"
+        "event": "london-lost-rivers-restoration",
+        "reason": "런던에서 오랫동안 땅속에 묻혀 있던 강들을 다시 지상으로 복원하는 계획이 발표되었다는 내용으로, 실제로 일어난 일이며 환경과 도시 재생에 관한 신기한 이야기라 직장인들이 점심시간에 가볍게 읽기 좋다.",
+        "result": "선정"
+      },
+      {
+        "source": "Good News Network",
+        "title": "Woman and Her Dog Rescued by Neighbor After Getting Swarmed by Coyotes",
+        "url": "https://www.goodnewsnetwork.org/woman-and-her-dog-rescued-by-neighbor-after-getting-swarmed-by-coyotes/",
+        "kind": "동물",
+        "event": "washington-coyote-rescue",
+        "reason": "미국 워싱턴 주에서 여성이 코요테 떼에 습격당할 뻔한 상황에서 이웃이 구해준 실제 사건으로, 긴박하면서도 훈훈한 이야기라 흥미롭다.",
+        "result": "선정"
+      },
+      {
+        "source": "Good News Network",
+        "title": "99-Year-Old WWII Navy Veteran Becomes UCF’s Oldest Graduate",
+        "url": "https://www.goodnewsnetwork.org/99-year-old-wwii-veteran-ucf-oldest-graduate/",
+        "kind": "사람·도전",
+        "event": "wwii-veteran-oldest-graduate",
+        "reason": "99세의 제2차 세계대전 참전 용사가 대학 최고령 졸업생이 된 감동적인 실화로, 나이와 상관없이 꿈을 이룰 수 있다는 희망적인 메시지를 담고 있어 공유할 만하다.",
+        "result": "매체 상한"
+      },
+      {
+        "source": "Hindustan Times",
+        "title": "Mumbai man discovers Swiggy delivery rider is a BSc student working to fund his exams",
+        "url": "https://www.hindustantimes.com/trending/mumbai-man-discovers-swiggy-delivery-rider-is-a-bsc-student-working-to-fund-his-exams-101798436306895.html",
+        "kind": "사람·도전",
+        "event": "mumbai-swiggy-student-delivery",
+        "reason": "인도 뭄바이에서 배달원이 학비 마련을 위해 배달 일을 하는 대학생이라는 사실이 알려져 훈훈한 감동을 주는 실제 이야기이다.",
+        "result": "선정"
+      },
+      {
+        "source": "Hindustan Times",
+        "title": "Sri Lanka Navy rescues elephant from drowning in dramatic hour-long operation",
+        "url": "https://www.hindustantimes.com/trending/sri-lanka-navy-rescues-elephant-from-drowning-in-dramatic-hour-long-operation-101798432740118.html",
+        "kind": "동물",
+        "event": "sri-lanka-elephant-rescue",
+        "reason": "스리랑카 해군이 코끼리를 익사 위기에서 구하는 극적인 구조작전을 벌인 실제 사건으로, 동물 구조와 인간애가 돋보여 점심시간에 읽기 좋다.",
+        "result": "선정"
+      },
+      {
+        "source": "Hindustan Times",
+        "title": "Chinese runner wins 100km race in 11 hours, gets disqualified for not carrying charging cable",
+        "url": "https://www.hindustantimes.com/trending/chinese-runner-wins-100km-race-in-11-hours-gets-disqualified-for-not-carrying-charging-cable-101798514469106.html",
+        "kind": "비극·범죄",
+        "event": "china-runner-disqualification",
+        "reason": "중국에서 100km 마라톤 우승자가 충전 케이블 미소지로 실격당한 황당한 사건으로, 웃기고 신기한 이야기라 공유할 만하다.",
+        "result": "매체 상한"
+      },
+      {
+        "source": "Daily Star",
+        "title": "'I'm a grown woman but people think I look like the little girl from Polar Express'",
+        "url": "https://www.dailystar.co.uk/real-life/im-grown-woman-people-think-38017190",
+        "kind": "사람·도전",
+        "event": "polar-express-lookalike",
+        "reason": "29세 여성이 영화 캐릭터와 닮았다는 이유로 SNS에서 화제가 된 재미있는 이야기로, 가볍게 읽고 친구에게 말해주기 좋다.",
+        "result": "선정"
+      },
+      {
+        "source": "Daily Star",
+        "title": "Doctor died for 3 days, woke in morgue and terrified everyone with what he saw in afterlife",
+        "url": "https://www.dailystar.co.uk/news/weird-news/doctor-died-3-days-woke-37992338",
+        "kind": "사람·도전",
+        "event": "doctor-morgue-afterlife-claim",
+        "reason": "3일간 사망했다가 부검 중 깨어난 의사의 초자연적 체험 주장으로, 오싹하고 신기한 이야기라 점심시간에 흥미롭게 읽을 수 있다.",
+        "result": "최근 발행"
       }
     ],
     "final_out": [
       {
-        "source": "서울신문",
-        "title": "“복권 당첨금, 이미 지급? 심장마비 온 줄”…충격받은 美 남성 응급실행, 결국",
-        "url": "https://www.seoul.co.kr/news/newsView.php?id=20261228500051",
-        "kind": "비극·범죄"
+        "source": "Hindustan Times",
+        "title": "IIT Kharagpur student Archisman Nandy, who scored 100 percentile in JEE Main, wins first prize at global maths challenge",
+        "url": "https://www.hindustantimes.com/trending/iit-kharagpur-student-archisman-nandy-who-scored-100-percentile-in-jee-main-wins-first-prize-at-global-maths-challenge-101798428930008.html",
+        "kind": "사람·도전"
       },
       {
-        "source": "서울신문",
-        "title": "“하느님이 주신 몸매 보여주겠다” 치마 ‘번쩍’ 들어 올린 女…난동 부리다 결국 [월드픽]",
-        "url": "https://www.seoul.co.kr/news/newsView.php?id=20261228500007",
-        "kind": "비극·범죄"
+        "source": "Good News Network",
+        "title": "Good News in History, December 28",
+        "url": "https://www.goodnewsnetwork.org/events061228/",
+        "kind": "연예·운세"
+      },
+      {
+        "source": "Hindustan Times",
+        "title": "Army personnel brave heavy snowfall to carry pregnant woman to health centre in J&K’s Kupwara: ‘Humanity above all’",
+        "url": "https://www.hindustantimes.com/trending/army-personnel-brave-heavy-snowfall-to-carry-pregnant-woman-to-health-centre-in-j-k-s-kupwara-humanity-above-all-101798452145383.html",
+        "kind": "사람·도전"
+      },
+      {
+        "source": "Hindustan Times",
+        "title": "San Francisco bakery gives samosa a croissant-like makeover, internet reacts: 'They gentrified my samosa'",
+        "url": "https://www.hindustantimes.com/trending/san-francisco-bakery-gives-samosa-a-croissant-like-makeover-internet-reacts-they-gentrified-my-samosa-101798461487743.html",
+        "kind": "음식·물건"
+      },
+      {
+        "source": "Hindustan Times",
+        "title": "Half a can of spray, no shampoo: Minnesota man shares secret to his record-breaking 42.5-inch mohawk",
+        "url": "https://www.hindustantimes.com/trending/half-a-can-of-spray-no-shampoo-minnesota-man-shares-secret-to-his-record-breaking-42-5-inch-mohawk-101798515479819.html",
+        "kind": "사람·도전"
+      },
+      {
+        "source": "Hindustan Times",
+        "title": "‘Extraordinary new generation’: Anand Mahindra hails Pranav Venkatesh after World Rapid Chess win",
+        "url": "https://www.hindustantimes.com/trending/extraordinary-new-generation-anand-mahindra-hails-pranav-venkatesh-after-world-rapid-chess-win-101798510406635.html",
+        "kind": "사람·도전"
       }
     ]
   },
   "rejected": [],
   "published": [
     {
-      "source": "Hindustan Times",
-      "headline": "미스터비스트, '오징어 게임' 영상 10억 뷰 돌파 후 유튜브 수익 370만 달러 공개",
-      "url": "https://www.hindustantimes.com/trending/us/mrbeast-reveals-youtube-earnings-of-3-7-million-after-squid-game-video-hits-1-billion-views-101798365494006.html",
-      "image": "https://www.hindustantimes.com/ht-img/img/2026/12/27/1600x900/logo/jimmy_1798365746131_VMIW_1798365758798_v15J_d595584e-7438-49b2-a1f2-dad2459eac54_qGL9.jpg",
-      "kind": "사람·도전",
-      "topic": "사람",
-      "event": "mrbeast-youtube-squidgame",
-      "reason": "미국 유튜버 MrBeast가 '오징어 게임' 실사 영상으로 1억 뷰를 넘기고 370만 달러 수익을 공개한 사실은 흥미롭고 놀라워서 직장인들이 점심시간에 가볍게 읽기 좋다.",
-      "why": "영상 제작비 중 약 200만 달러는 세트와 제작에, 150만 달러는 상금으로 사용되었으며, 영상은 모바일 게임 스폰서십도 받아 추가 수익이 있을 것으로 보입니다."
-    },
-    {
-      "source": "Hindustan Times",
-      "headline": "플로리다 침팬지 로저, 종 최초로 심장박동기 이식 성공",
-      "url": "https://www.hindustantimes.com/trending/roger-a-35-year-old-chimpanzee-in-florida-becomes-first-of-his-species-to-get-pacemaker-101798382238486.html",
-      "image": "https://www.hindustantimes.com/ht-img/img/2026/12/27/1600x900/logo/roger_1798382511193_ivD9_1798382520586_irag_088d2f41-b214-4b55-8c96-fb46230464bf_bnHe.jpg",
-      "kind": "동물",
-      "topic": "동물",
-      "event": "florida-chimp-pacemaker",
-      "reason": "플로리다에 사는 35세 침팬지가 처음으로 심장박동기 시술을 받은 사례는 신기하고 독특한 이야기로, 국내에서 흔히 접하기 어려운 해외 동물 관련 뉴스이다.",
-      "why": "로저는 거친 성격으로 전통적인 심장박동기 이식 시 와이어가 빠질 위험이 있어, 와이어 없는 최신형 심장박동기를 선택해 이식했습니다."
+      "source": "Good News Network",
+      "headline": "런던 시, 지하에 묻힌 하천 복원 계획 발표",
+      "url": "https://www.goodnewsnetwork.org/lost-rivers-buried-beneath-london-are-being-brought-into-the-sunlight-once-again/",
+      "image": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/12/Londons-River-Fleet-passing-under-Saffron-Hill-credit-Z22-CC-4.0.-BY-SA.jpg",
+      "kind": "발견·장소",
+      "topic": "발견·장소",
+      "event": "london-lost-rivers-restoration",
+      "reason": "런던에서 오랫동안 땅속에 묻혀 있던 강들을 다시 지상으로 복원하는 계획이 발표되었다는 내용으로, 실제로 일어난 일이며 환경과 도시 재생에 관한 신기한 이야기라 직장인들이 점심시간에 가볍게 읽기 좋다.",
+      "why": "런던에는 19세기 산업화와 오염으로 인해 240마일에 달하는 수로가 지하에 묻혔으며, 이들 중 일부는 빅토리아 시대 하수도망에 통합되어 있어 복원이 복잡한 과제입니다."
     },
     {
       "source": "Good News Network",
-      "headline": "런던 히드로 공항에서 가족과 친구들의 따뜻한 크리스마스 재회 포착",
-      "url": "https://www.goodnewsnetwork.org/real-life-scenes-of-love-actually-as-families-reunite-in-airport-home-for-christmas/",
-      "image": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/12/Emotional-scenes-at-Heathrow-airport-friends-family-SWNS.jpeg",
-      "kind": "사람·도전",
-      "topic": "사람",
-      "event": "christmas-family-reunion",
-      "reason": "영국 히드로 공항 등에서 가족들이 크리스마스에 재회하는 따뜻한 사진들은 훈훈하고 남에게 소개하고 싶은 내용이다.",
-      "why": "히드로 공항 대변인은 크리스마스 시즌에 전 세계 사람들이 가족과 재회하기 위해 공항을 찾는다고 밝혔습니다."
-    },
-    {
-      "source": "Daily Star",
-      "headline": "남미서 폭포에 빠진 정형외과 의사, 사후세계 체험 후 인생이 바뀌다",
-      "url": "https://www.dailystar.co.uk/news/weird-news/surgeon-drowns-holiday-what-saw-37990667",
-      "image": "https://i2-prod.dailystar.co.uk/article37990763.ece/ALTERNATES/s1200d/1_Surgeon-drowns-on-holiday-and-what-she-saw-in-the-afterlife-changed-her-life-forever.jpg",
-      "kind": "사람·도전",
-      "topic": "사람",
-      "event": "surgeon-afterlife-experience",
-      "reason": "실제로 일어난 일이며, 의사가 휴가 중 폭포 아래에서 익사 위기를 겪으며 사후세계를 경험했다는 이야기는 매우 신기하고 놀라워서 점심시간에 읽기에 적합하다. 누가, 어디서, 무엇을 했는지도 분명히 나와 있다.",
-      "why": "메리는 물속에서 신의 뜻을 받아들이고 위로받는 경험을 했으며, 천국에서 돌아와야 한다는 영적 사명을 느껴 생환했다고 원문에 나와 있습니다."
-    },
-    {
-      "source": "Daily Star",
-      "headline": "예수 탄생일 최초 기록 발견·AI의 결혼 계획·하와이 화산 활동 재개 등 세계 과학 소식",
-      "url": "https://www.dailystar.co.uk/news/weird-news/cows-accents-ai-bots-want-38003935",
-      "image": "https://i2-prod.dailystar.co.uk/article38003952.ece/ALTERNATES/s1200d/0_dramatic-scenes-1651920.jpg",
+      "headline": "워싱턴 교외에서 코요테 공격 위기 여성과 반려견 구한 이웃 운전자",
+      "url": "https://www.goodnewsnetwork.org/woman-and-her-dog-rescued-by-neighbor-after-getting-swarmed-by-coyotes/",
+      "image": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/12/maxresdefault-30.jpg",
       "kind": "동물",
-      "topic": "발견·장소",
-      "event": "weird-science-facts",
-      "reason": "과학 관련 신기하고 웃긴 사실들을 모은 기사로, 직장인들이 가볍게 읽고 주변에 이야기하기 좋은 내용이다. 다양한 흥미로운 사실들이 포함되어 있다.",
-      "why": "예수 탄생일 기록은 로마 황제 아우렐리아누스가 274년에 태양신 축제를 만든 이전 문서에서 발견되었으며, 계피 향은 뇌의 와사비 수용체를 자극해 따뜻한 느낌을 주기 때문입니다."
+      "topic": "사건·사고",
+      "event": "washington-coyote-rescue",
+      "reason": "미국 워싱턴 주에서 여성이 코요테 떼에 습격당할 뻔한 상황에서 이웃이 구해준 실제 사건으로, 긴박하면서도 훈훈한 이야기라 흥미롭다.",
+      "why": "워싱턴 주 야생동물 당국은 코요테가 교외 지역에서 반려동물을 사냥하는 경우가 많아 사람들은 위협을 느낄 때 자신을 크게 보이게 하고 도망가지 말아야 한다고 권고했습니다."
+    },
+    {
+      "source": "Hindustan Times",
+      "headline": "뭄바이 스위기 배달원이 물리학 학사 과정 학생으로 밝혀져",
+      "url": "https://www.hindustantimes.com/trending/mumbai-man-discovers-swiggy-delivery-rider-is-a-bsc-student-working-to-fund-his-exams-101798436306895.html",
+      "image": "https://www.hindustantimes.com/ht-img/img/2026/12/28/1600x900/logo/swiggy_1798436898512_eDl5_1798436902327_v9L9_a1fbe571-045b-4032-8a2b-1fe0d69a5b46_rnQ6.png",
+      "kind": "사람·도전",
+      "topic": "사람",
+      "event": "mumbai-swiggy-student-delivery",
+      "reason": "인도 뭄바이에서 배달원이 학비 마련을 위해 배달 일을 하는 대학생이라는 사실이 알려져 훈훈한 감동을 주는 실제 이야기이다.",
+      "why": "이 배달원은 다가오는 시험 비용을 벌기 위해 배달 일을 병행하며 학업을 이어가고 있다는 점이 영상에서 드러났습니다."
+    },
+    {
+      "source": "Hindustan Times",
+      "headline": "스리랑카 해군, 바다에 빠진 코끼리 구조 작전 성공",
+      "url": "https://www.hindustantimes.com/trending/sri-lanka-navy-rescues-elephant-from-drowning-in-dramatic-hour-long-operation-101798432740118.html",
+      "image": "https://www.hindustantimes.com/ht-img/img/2026/12/28/1600x900/logo/bsfbddvxdcccccccsc_1798433164651_MZXw_1798433169791_Yj4h_5b99462e-74cd-4862-9a3f-9982bb5bf7d1_0TS8.jpg",
+      "kind": "동물",
+      "topic": "동물",
+      "event": "sri-lanka-elephant-rescue",
+      "reason": "스리랑카 해군이 코끼리를 익사 위기에서 구하는 극적인 구조작전을 벌인 실제 사건으로, 동물 구조와 인간애가 돋보여 점심시간에 읽기 좋다.",
+      "why": "스리랑카 해군은 과거에도 바다에 빠진 코끼리를 여러 차례 구조한 경험이 있습니다."
+    },
+    {
+      "source": "Daily Star",
+      "headline": "29세 여성, 영화 '폴라 익스프레스' 히어로 걸과 닮아 인스타그램서 화제",
+      "url": "https://www.dailystar.co.uk/real-life/im-grown-woman-people-think-38017190",
+      "image": "https://i2-prod.dailystar.co.uk/article38017212.ece/ALTERNATES/s1200d/0_Screenshot-2026-12-28-at-092005jpeg.jpg",
+      "kind": "사람·도전",
+      "topic": "사람",
+      "event": "polar-express-lookalike",
+      "reason": "29세 여성이 영화 캐릭터와 닮았다는 이유로 SNS에서 화제가 된 재미있는 이야기로, 가볍게 읽고 친구에게 말해주기 좋다.",
+      "why": "히어로 걸은 2004년 애니메이션 영화 '폴라 익스프레스'의 인기 캐릭터로, 팬들 사이에서 '홀리'라는 이름으로도 불립니다."
     }
   ]
 }

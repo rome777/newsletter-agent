@@ -1,40 +1,5 @@
 [
  {
-  "date": "2026-12-14",
-  "source": "서울신문",
-  "title": "남친과 통화하던 15살…엄마에게 들키자 휴대폰 ‘꿀꺽’ 통째로 삼켰다 [월드픽]",
-  "url": "https://www.seoul.co.kr/news/newsView.php?id=20261214500228",
-  "event": "india-teen-swallow-phone"
- },
- {
-  "date": "2026-12-14",
-  "source": "Hindustan Times",
-  "title": "Rare black panther cub spotted with golden-coated sibling at Karnataka's Bandipur. Watch",
-  "url": "https://www.hindustantimes.com/trending/rare-black-panther-cub-spotted-with-golden-coated-sibling-at-karnatakas-bandipur-watch-101797173872689.html",
-  "event": "india-black-panther-cubs"
- },
- {
-  "date": "2026-12-14",
-  "source": "Daily Star",
-  "title": "Miracle of 'frozen woman' revived after heart stopped for two and a half hours",
-  "url": "https://www.dailystar.co.uk/news/world-news/miracle-frozen-woman-revived-after-37965029",
-  "event": "sweden-frozen-woman"
- },
- {
-  "date": "2026-12-14",
-  "source": "Hindustan Times",
-  "title": "Ferry carrying tourists crashes into Bangkok's Iconsiam pier, 24 injured",
-  "url": "https://www.hindustantimes.com/trending/ferry-carrying-tourists-crashes-into-bangkoks-iconsiam-pier-24-injured-101797224610513.html",
-  "event": "thailand-ferry-crash"
- },
- {
-  "date": "2026-12-14",
-  "source": "Daily Star",
-  "title": "'I skipped the kids' school nativity play this year and went to Paris instead'",
-  "url": "https://www.dailystar.co.uk/news/latest-news/i-skipped-kids-school-nativity-37974583",
-  "event": "uk-mum-paris-christmas"
- },
- {
   "date": "2026-12-16",
   "source": "Hindustan Times",
   "title": "Italian town of Corleone to fine tourists €500 for taking selfies at graves of mafia bosses",
@@ -488,5 +453,40 @@
   "title": "Cows have accents and AI bots want to marry – all the weirdest science facts",
   "url": "https://www.dailystar.co.uk/news/weird-news/cows-accents-ai-bots-want-38003935",
   "event": "weird-science-facts"
+ },
+ {
+  "date": "2026-12-29",
+  "source": "Good News Network",
+  "title": "Lost Rivers Buried Beneath London Are Being Brought into the Sunlight Once Again",
+  "url": "https://www.goodnewsnetwork.org/lost-rivers-buried-beneath-london-are-being-brought-into-the-sunlight-once-again/",
+  "event": "london-lost-rivers-restoration"
+ },
+ {
+  "date": "2026-12-29",
+  "source": "Good News Network",
+  "title": "Woman and Her Dog Rescued by Neighbor After Getting Swarmed by Coyotes",
+  "url": "https://www.goodnewsnetwork.org/woman-and-her-dog-rescued-by-neighbor-after-getting-swarmed-by-coyotes/",
+  "event": "washington-coyote-rescue"
+ },
+ {
+  "date": "2026-12-29",
+  "source": "Hindustan Times",
+  "title": "Mumbai man discovers Swiggy delivery rider is a BSc student working to fund his exams",
+  "url": "https://www.hindustantimes.com/trending/mumbai-man-discovers-swiggy-delivery-rider-is-a-bsc-student-working-to-fund-his-exams-101798436306895.html",
+  "event": "mumbai-swiggy-student-delivery"
+ },
+ {
+  "date": "2026-12-29",
+  "source": "Hindustan Times",
+  "title": "Sri Lanka Navy rescues elephant from drowning in dramatic hour-long operation",
+  "url": "https://www.hindustantimes.com/trending/sri-lanka-navy-rescues-elephant-from-drowning-in-dramatic-hour-long-operation-101798432740118.html",
+  "event": "sri-lanka-elephant-rescue"
+ },
+ {
+  "date": "2026-12-29",
+  "source": "Daily Star",
+  "title": "'I'm a grown woman but people think I look like the little girl from Polar Express'",
+  "url": "https://www.dailystar.co.uk/real-life/im-grown-woman-people-think-38017190",
+  "event": "polar-express-lookalike"
  }
 ]

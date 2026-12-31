@@ -1,252 +1,347 @@
 {
-  "at": "2026-12-30T11:16:55",
+  "at": "2026-12-31T10:58:25",
   "sent": "sent",
   "log": [
-    "① 수집   24시간 time window · 60건 · 소스 7곳 · 응답 없음 ['Indian Express']",
-    "② 선별   60 → 홍보 제외 60 → 라벨 제외 43 → 예선 2조 10 → 5건 + 예비 3",
-    "   선정 [Daily Star] Long-lost shipwreck could prove Vikings 'arrived i — 바이킹이 콜럼버스보다 500년 앞서 카리브해에 도착했다는 고고학적 발견은 매우 놀랍고 흥미로운 역사적 사실로, 국내 20~30대 직장인들이 점심시간에 가볍게 읽기 좋으며 친구에게도 이야기해주고 싶을 만큼 신기하다.",
-    "   선정 [Good News Network] They Helped Save Hundreds of Lives on Sinking Ferr — 필리핀 해안경비대원이 침몰하는 페리에서 수백 명의 생명을 구하고 마지막에 구조된 용감한 행동은 감동적이고 훈훈한 이야기로, 누가 어디서 무엇을 했는지가 명확해 읽을 가치가 높다.",
-    "   선정 [Hindustan Times] Indian-origin woman in Australia builds $1 million — 호주에서 인도 출신 여성이 해고 후 7년간 노력해 백만 달러 규모의 차 사업을 일군 성공 스토리는 훈훈하고 동기부여가 되며, 구체적인 인물과 장소가 명확해 읽기에 좋다.",
-    "   선정 [Hindustan Times] Half a can of spray, no shampoo: Minnesota man sha — 미네소타 남성이 42.5인치 모호크 헤어스타일로 기네스 기록을 세운 독특하고 웃긴 이야기로, 실제 인물과 장소가 명확해 흥미롭다.",
-    "   선정 [Good News Network] San Francisco Giants Outfielder Turns 2026 Hits In — 샌프란시스코 자이언츠 외야수가 자신의 2026안타를 장애 아동 지원 기부로 연결한 훈훈한 이야기로, 누가 어디서 무엇을 했는지가 분명해 읽을 만하다.",
-    "   예비 [Daily Star] Woman takes DNA test but makes horror discovery ab — DNA 검사로 할아버지의 끔찍한 과거를 알게 된 여성의 이야기는 오싹하고 신기해 점심시간에 읽기 좋으며, 누가 어디서 무엇을 했는지가 명확하다.",
-    "   예비 [서울신문] 수술로 잘라낸 ‘이것’ 팔았더니 850만원…경매서 가격 5000배 뛰어 [월드픽] — 영국 다트 선수의 절단된 발가락이 자선 경매에서 5000배 가격에 팔린 독특하고 신기한 사건으로, 누가 어디서 무엇을 했는지가 분명해 흥미롭다.",
-    "   예비 [서울신문] “오빠, 결혼 선물이야”…아파트 5채 등 ‘60억대’ 혼수 받은 신랑 화제 [월드픽] — 중국에서 신부 측이 아파트 5채 등 60억대 혼수를 내놓은 결혼식 이야기는 놀랍고 신기하며, 누가 어디서 무엇을 했는지가 명확해 읽을 만하다.",
+    "① 수집   24시간 time window · 57건 · 소스 7곳 · 응답 없음 ['Indian Express']",
+    "② 선별   57 → 홍보 제외 57 → 라벨 제외 34 → 예선 2조 16 → 5건 + 예비 3",
+    "   선정 [Daily Star] Man 'dead for 90 minutes' woke up under death shee — 실제로 90분간 사망 상태였다가 깨어난 미국 남성의 경험은 매우 놀랍고 신기해서 점심시간에 읽기에 적합하며, 누가 어디서 무엇을 했는지가 명확하다.",
+    "   선정 [Good News Network] Food Drive Started at Abandoned Port-a-Potty Celeb — 미국 미주리에서 버려진 이동식 화장실이 10년간 지역사회에 식량을 제공하는 행사 장소가 된 훈훈한 이야기로, 독자들이 주변에 이야기해주고 싶을 만큼 흥미롭다.",
+    "   선정 [Good News Network] Runner Prepares for 365th Charity Half Marathon on — 매일 하프마라톤을 달리며 자선기금을 모으는 미국인의 꾸준한 도전과 훈훈한 사연이 독자들에게 감동과 신기함을 줄 수 있다.",
+    "   선정 [Hindustan Times] Tourists travel from across world to see Mancheste — 영국 맨체스터의 작은 인공 폭포가 가짜 구글 리뷰로 인해 관광 명소가 된 재미있고 신기한 사건으로, 독자들이 주변에 이야기하고 싶어할 만하다.",
+    "   선정 [서울신문] 양꼬치 시켰더니 ‘걸그룹’ 나와 춤 춰…中 구이집에 日까지 ‘들썩’ [월드픽] — 중국 양꼬치집 직원들이 결성한 댄스팀이 일본까지 화제가 된 독특하고 재미있는 문화 현상으로, 국내 20~30대 직장인들이 흥미롭게 읽을 수 있다.",
+    "   예비 [서울신문] “모녀 아니고 자매죠?” 그걸 믿었나…45세女, 딸 행세 출국하다 ‘덜미’ [월드픽] — 중국에서 45세 여성이 22세 딸 행세를 하다 출국 심사에서 적발된 웃긴 사건으로, 실제 일어난 일이며 누가 어디서 무엇을 했는지가 분명하다.",
+    "   예비 [Hindustan Times] Surat diamond merchant gifts 70 cars, including 6  — 인도 수라트의 다이아몬드 상인이 회사 25주년을 맞아 직원들에게 70대의 자동차와 금은화를 선물한 훈훈한 이야기로, 실제로 일어난 일이며 누가, 어디서, 무엇을 했는지가 명확하다. 직장인 독자들이 점심시간에 읽기 좋고 남에게 자랑하고 싶은 이야기다.",
+    "   예비 [Vice] Former Puddle of Mudd Drummer Dies Months After Fa — 미국의 유명 록 밴드 Puddle of Mudd의 전 드러머가 팬들이 의료비를 모금한 지 몇 달 만에 사망했다는 소식은 안타깝고도 충격적이며, 국내 20~30대 직장인들이 가볍게 읽기에 흥미로운 이야기입니다. 누가(Mark “Moke” Bistany), 어디서(미국), 무엇을 했는지(팬들이 모금한 후 사망) 명확히 나와 있습니다.",
     "④ 검수   8 → 5건",
     "⑤ 발행   5건 · sent"
   ],
   "selection": {
-    "candidates": 60,
+    "candidates": 57,
     "already_sent": [],
     "promo": [],
     "labels": {
-      "사람·도전": 22,
-      "발견·장소": 1,
-      "비극·범죄": 11,
-      "법·행정": 3,
-      "연예·운세": 2,
-      "일반 뉴스": 15,
-      "음식·물건": 5,
-      "동물": 1
+      "사람·도전": 15,
+      "일반 뉴스": 20,
+      "법·행정": 4,
+      "발견·장소": 2,
+      "비극·범죄": 10,
+      "연예·운세": 4,
+      "동물": 2
     },
     "label_dropped": [
       {
-        "source": "Hindustan Times",
-        "title": "Meta AI chief Alexandr Wang apologises for language he used at a private event, says ‘it was totally dumb and wrong’",
-        "url": "https://www.hindustantimes.com/trending/meta-ai-chief-alexandr-wang-apologises-for-language-he-used-at-a-private-event-says-it-was-totally-dumb-and-wrong-101798594760568.html",
+        "source": "Daily Star",
+        "title": "Fish fingers 'made in UK' make 30,000-mile round trip before ending up on plate",
+        "url": "https://www.dailystar.co.uk/news/latest-news/fish-fingers-made-uk-make-38023883",
         "kind": "일반 뉴스",
         "result": "버림(일반 뉴스)"
       },
       {
         "source": "Hindustan Times",
-        "title": "Sridhar Vembu says AI may help achieve 'far better overall quality of work rather than take away jobs'",
-        "url": "https://www.hindustantimes.com/trending/sridhar-vembu-says-ai-may-help-achieve-far-better-overall-quality-of-work-rather-than-take-away-jobs-101798558000675.html",
+        "title": "AI won't kill gaming with ‘quantity over quality’, says CEO behind Fortnite",
+        "url": "https://www.hindustantimes.com/trending/ai-wont-kill-gaming-with-quantity-over-quality-says-ceo-behind-fortnite-101798681026955.html",
         "kind": "일반 뉴스",
         "result": "버림(일반 뉴스)"
       },
       {
         "source": "Hindustan Times",
-        "title": "Otter.ai CEO says AI assistants could soon listen to employees all day and record workplace conversations",
-        "url": "https://www.hindustantimes.com/trending/us/otterai-ceo-says-ai-assistants-could-soon-listen-to-employees-all-day-and-record-workplace-conversations-101798544706665.html",
+        "title": "Massive snow cutters deployed in Kashmir to keep Vande Bharat trains running amid heavy snowfall. Watch",
+        "url": "https://www.hindustantimes.com/trending/massive-snow-cutters-deployed-in-kashmir-to-keep-vande-bharat-trains-running-amid-heavy-snowfall-watch-101798637562810.html",
         "kind": "일반 뉴스",
         "result": "버림(일반 뉴스)"
       },
       {
         "source": "Hindustan Times",
-        "title": "Razorpay CEO reacts to pic of Bengaluru waiter wearing 5 cameras: 'We’re supplying cheap data to AI labs'",
-        "url": "https://www.hindustantimes.com/trending/razorpay-ceo-reacts-to-pic-of-bengaluru-waiter-wearing-5-cameras-we-re-supplying-cheap-data-to-ai-labs-101798529469905.html",
+        "title": "Anand Mahindra, Ronnie Screwvala react as Bengaluru startup Minus Zero announces shutdown after 5 years: 'Winding down is never a failure'",
+        "url": "https://www.hindustantimes.com/trending/anand-mahindra-ronnie-screwvala-react-as-bengaluru-startup-minus-zero-announces-shutdown-after-5-years-winding-down-is-never-a-failure-101798626074010.html",
         "kind": "일반 뉴스",
         "result": "버림(일반 뉴스)"
       },
       {
         "source": "Hindustan Times",
-        "title": "Salesforce CEO Marc Benioff uses AI agent to unfollow everyone except Elon Musk on X: ‘Sorry to anyone who is upset’",
-        "url": "https://www.hindustantimes.com/trending/salesforce-ceo-marc-benioff-uses-ai-agent-to-unfollow-everyone-except-elon-musk-on-x-sorry-to-anyone-who-is-upset-101798517204914.html",
+        "title": "Smart badges that track and record employees raise surveillance concerns in China",
+        "url": "https://www.hindustantimes.com/trending/smart-badges-that-track-and-record-employees-raise-surveillance-concerns-in-china-101798623741602.html",
         "kind": "일반 뉴스",
         "result": "버림(일반 뉴스)"
+      },
+      {
+        "source": "Hindustan Times",
+        "title": "UK PM's aide denies rumours that Andy Burnham is ‘waiting for Larry the cat to die’ to move in his dog: Report",
+        "url": "https://www.hindustantimes.com/trending/uk-pms-aide-denies-rumours-that-andy-burnham-is-waiting-for-larry-the-cat-to-die-to-move-in-his-dog-report-101798614848581.html",
+        "kind": "일반 뉴스",
+        "result": "버림(일반 뉴스)"
+      },
+      {
+        "source": "Hindustan Times",
+        "title": "Gucci’s parent company CEO describes top luxury customers as ‘crazies’ and ‘cows to be milked’",
+        "url": "https://www.hindustantimes.com/trending/kering-ceo-luca-de-meo-calls-wealthy-customers-cows-to-be-milked-at-gucci-event-101798614575579.html",
+        "kind": "일반 뉴스",
+        "result": "버림(일반 뉴스)"
+      },
+      {
+        "source": "Hindustan Times",
+        "title": "South Korean boy takes AI chatbot's advice to call police on mother for telling him to eat kimchi",
+        "url": "https://www.hindustantimes.com/trending/south-korean-boy-takes-ai-chatbots-advice-to-call-police-on-mother-for-telling-him-to-eat-kimchi-101798599705058.html",
+        "kind": "비극·범죄",
+        "result": "버림(국내)"
       },
       {
         "source": "Vice",
-        "title": "Why Silicon Valley Tech Executives Are Reportedly Hiring Witches and Astrologers",
-        "url": "https://www.vice.com/en/article/silicon-valley-tech-executives-are-reportedly-hiring-witches-and-astrologers/",
+        "title": "GTA 6 Free Garages – All Locations and How to Unlock Them",
+        "url": "https://www.vice.com/en/article/gta-6-free-garages-locations/",
         "kind": "일반 뉴스",
         "result": "버림(일반 뉴스)"
       },
       {
-        "source": "Vice",
-        "title": "People With Depression Have Brains That Look Two Years Older, New Study Finds",
-        "url": "https://www.vice.com/en/article/people-with-depression-have-brains-that-look-two-years-older-new-study-finds/",
-        "kind": "일반 뉴스",
-        "result": "버림(일반 뉴스)"
-      },
-      {
-        "source": "서울신문",
-        "title": "잇단 낙마에도… 다카이치, 아베파와 적극 밀착",
-        "url": "https://www.seoul.co.kr/news/newsView.php?id=20261230012001",
+        "source": "Good News Network",
+        "title": "Deforestation in Two of Brazil’s Critical Ecosystems Slows to Lowest Level on Record in 2026",
+        "url": "https://www.goodnewsnetwork.org/record-low-deforestation-in-2026-seen-in-not-just-the-amazon-but-another-critical-ecosystem/",
         "kind": "일반 뉴스",
         "result": "버림(일반 뉴스)"
       },
       {
         "source": "서울신문",
-        "title": "트럼프, 강경파 조언 듣고 공습 단행… 마러라고서 극비 진행",
-        "url": "https://www.seoul.co.kr/news/newsView.php?id=20261230006005",
+        "title": "구글 보안까지 뚫렸다… ‘제미나이 4’ 코드 유출",
+        "url": "https://www.seoul.co.kr/news/newsView.php?id=20261231013004",
         "kind": "일반 뉴스",
         "result": "버림(일반 뉴스)"
       },
       {
         "source": "서울신문",
-        "title": "쿠바 때리자 57% 폭등한 광산주…트럼프는 ‘광물’, 측근은 ‘헐값 인수’ 노리나 [권윤희의 월드뷰]",
-        "url": "https://www.seoul.co.kr/news/newsView.php?id=20261229500240",
+        "title": "받은 대로 돌려준다… 日, 오사카 中총영사 인사 보류",
+        "url": "https://www.seoul.co.kr/news/newsView.php?id=20261231013002",
         "kind": "일반 뉴스",
         "result": "버림(일반 뉴스)"
       },
       {
         "source": "서울신문",
-        "title": "“다 받으면 4300만원”…300만명에 매달 20만원씩 쏜다는 ‘이 나라’ 왜 [월드픽]",
-        "url": "https://www.seoul.co.kr/news/newsView.php?id=20261229500204",
+        "title": "네타냐후, 또 트럼프 부추겼나… 로이터 “이스라엘이 드론 첩보 제공”",
+        "url": "https://www.seoul.co.kr/news/newsView.php?id=20261231008004",
         "kind": "일반 뉴스",
         "result": "버림(일반 뉴스)"
       },
       {
         "source": "서울신문",
-        "title": "“우리 미사일 맞다” 전쟁 후 처음 고개 숙인 푸틴",
-        "url": "https://www.seoul.co.kr/news/newsView.php?id=20261229500149",
+        "title": "일본·필리핀 손잡자 발끈한 중국, 대만 앞바다에서 실력 행사 나섰다 [밀리터리노트]",
+        "url": "https://www.seoul.co.kr/news/newsView.php?id=20261230500255",
         "kind": "일반 뉴스",
         "result": "버림(일반 뉴스)"
       },
       {
         "source": "서울신문",
-        "title": "드론이 보고, 로봇개가 뚫고, 휴머노이드가 제압한다… 중국군이 그리는 미래전 시나리오 [밀리터리노트]",
-        "url": "https://www.seoul.co.kr/news/newsView.php?id=20261229500101",
+        "title": "우크라 드론사령관 “푸틴, 2년간 전쟁 끝낼 생각 없다”",
+        "url": "https://www.seoul.co.kr/news/newsView.php?id=20261230500211",
         "kind": "일반 뉴스",
         "result": "버림(일반 뉴스)"
       },
       {
         "source": "서울신문",
-        "title": "강선 부식에 단면적 96% 줄었는데… 서소문 고가, 안일한 철거에 와르르",
-        "url": "https://www.seoul.co.kr/news/newsView.php?id=20261230010006",
+        "title": "트럼프, 네타냐후 입김에 쿠바 쳤나…“마러라고 표적 첩보” 또 이스라엘 그림자?",
+        "url": "https://www.seoul.co.kr/news/newsView.php?id=20261230500203",
+        "kind": "일반 뉴스",
+        "result": "버림(일반 뉴스)"
+      },
+      {
+        "source": "서울신문",
+        "title": "네타냐후가 트럼프 부추겼나?…“이란, 쿠바에 드론 제공 첩보”",
+        "url": "https://www.seoul.co.kr/news/newsView.php?id=20261230500188",
+        "kind": "일반 뉴스",
+        "result": "버림(일반 뉴스)"
+      },
+      {
+        "source": "서울신문",
+        "title": "“필리핀 막느라 벅찼나”…관할 해역 넘나드는 中 해경선의 수상한 이동 [밀리터리노트]",
+        "url": "https://www.seoul.co.kr/news/newsView.php?id=20261230500153",
+        "kind": "일반 뉴스",
+        "result": "버림(일반 뉴스)"
+      },
+      {
+        "source": "서울신문",
+        "title": "中, 충칭 日총영사 1년째 승인 안 해…日도 오사카 中총영사 인사 보류 ‘맞불’",
+        "url": "https://www.seoul.co.kr/news/newsView.php?id=20261230500134",
+        "kind": "일반 뉴스",
+        "result": "버림(일반 뉴스)"
+      },
+      {
+        "source": "서울신문",
+        "title": "굳게 닫힌 고립의 삶… 하루 11명 홀로 죽다",
+        "url": "https://www.seoul.co.kr/news/newsView.php?id=20261231010010",
         "kind": "비극·범죄",
         "result": "버림(국내)"
       },
       {
         "source": "서울신문",
-        "title": "‘홈플러스 사태’ MBK 임원진 재판에… 김병주 회장은 ‘무혐의’",
-        "url": "https://www.seoul.co.kr/news/newsView.php?id=20261230008002",
-        "kind": "비극·범죄",
+        "title": "공소청 직접 수사 90일 유예 종료… ‘노태우 비자금·홈플러스’ 중수청行",
+        "url": "https://www.seoul.co.kr/news/newsView.php?id=20261231006005",
+        "kind": "법·행정",
         "result": "버림(국내)"
       },
       {
         "source": "서울신문",
-        "title": "집에서 임종할 수 있도록… 2030년까지 113만명 ‘통합돌봄’",
-        "url": "https://www.seoul.co.kr/news/newsView.php?id=20261230008001",
+        "title": "청년이 새로 쓴 ‘2026 공정학개론’[뉴스 프리즘]",
+        "url": "https://www.seoul.co.kr/news/newsView.php?id=20261231001002",
         "kind": "일반 뉴스",
         "result": "버림(일반 뉴스)"
       },
       {
         "source": "서울신문",
-        "title": "연봉 8500만원 직장인, 내년부터 세금 55만원 덜 낸다",
-        "url": "https://www.seoul.co.kr/news/newsView.php?id=20261230002003",
+        "title": "“24시간 기다렸는데” 신한대, 학생총회 결국 무산…130명만 자리 지켜",
+        "url": "https://www.seoul.co.kr/news/newsView.php?id=20261230500271",
         "kind": "일반 뉴스",
         "result": "버림(일반 뉴스)"
       }
     ],
     "heats": [
       {
-        "size": 22,
+        "size": 17,
         "picks": [
           {
-            "source": "서울신문",
-            "title": "수술로 잘라낸 ‘이것’ 팔았더니 850만원…경매서 가격 5000배 뛰어 [월드픽]",
-            "url": "https://www.seoul.co.kr/news/newsView.php?id=20261230500016",
+            "source": "Hindustan Times",
+            "title": "Tourists travel from across world to see Manchester ‘waterfall’ after fake Google reviews",
+            "url": "https://www.hindustantimes.com/trending/tourists-travel-from-across-world-to-see-manchester-waterfall-after-fake-google-reviews-101798611202343.html",
             "kind": "사람·도전",
-            "event": "uk-dart-player-toe-auction",
-            "reason": "영국 다트 선수 바비 조지의 절단된 발가락이 자선 경매에서 1파운드에서 5000파운드로 가격이 뛰어 실제로 일어난 독특한 사건이며, 누가, 어디서, 무엇을 했는지가 명확하다. 점심시간에 가볍게 읽기 좋고 주변에 이야기하기에도 흥미롭다.",
-            "result": "통과"
-          },
-          {
-            "source": "서울신문",
-            "title": "“오빠, 결혼 선물이야”…아파트 5채 등 ‘60억대’ 혼수 받은 신랑 화제 [월드픽]",
-            "url": "https://www.seoul.co.kr/news/newsView.php?id=20261229500117",
-            "kind": "사람·도전",
-            "event": "china-wedding-dowry",
-            "reason": "중국에서 신부 측이 아파트 5채 등 60억 원대 혼수를 내놓은 결혼식이 화제다. 실제 사건이며, 누가, 어디서, 무엇을 했는지가 분명하다. 놀랍고 이야기할 만한 내용이다.",
-            "result": "통과"
-          },
-          {
-            "source": "Daily Star",
-            "title": "Long-lost shipwreck could prove Vikings 'arrived in Caribbean 500 years before Columbus'",
-            "url": "https://www.dailystar.co.uk/news/world-news/long-lost-shipwreck-could-prove-38020865",
-            "kind": "발견·장소",
-            "event": "viking-shipwreck-caribbean",
-            "reason": "바이킹이 콜럼버스보다 500년 앞서 카리브해에 도착했다는 증거가 될 수 있는 난파선 발견 소식으로, 역사적 발견이며 신기하고 흥미로운 이야기다.",
+            "event": "manchester-waterfall-fake-reviews",
+            "reason": "영국 맨체스터의 작은 인공 폭포가 구글의 가짜 별점 리뷰 덕분에 전 세계 관광객들의 관심을 받게 된 사건으로, 실제로 일어난 일이며 처음 들으면 '진짜?'라는 반응이 나올 만한 신기한 이야기다. 누가, 어디서, 무엇을 했는지가 명확히 기사에 나와 있어 점심시간에 읽기 좋다.",
             "result": "통과"
           },
           {
             "source": "Good News Network",
-            "title": "San Francisco Giants Outfielder Turns 2026 Hits Into Support for Children with Disabilities",
-            "url": "https://www.goodnewsnetwork.org/jung-hoo-lee-donation-children-purme-foundation/",
+            "title": "Food Drive Started at Abandoned Port-a-Potty Celebrates Ten Years of Feeding Community",
+            "url": "https://www.goodnewsnetwork.org/abandoned-porta-potty-turned-into-christmas-attraction-has-been-feeding-families-for-a-decade/",
             "kind": "사람·도전",
-            "event": "baseball-charity-hits",
-            "reason": "샌프란시스코 자이언츠 선수 정후 리가 2026년 타격 수만큼 장애 아동 지원에 기부한 훈훈한 이야기로, 실제 일어난 일이며 긍정적이고 공유할 만하다.",
+            "event": "magic-portapotty-food-drive",
+            "reason": "미국 미주리에서 버려진 이동식 화장실이 10년간 지역 사회를 위한 식품 기부 장소로 변신한 훈훈한 이야기로, 실제 사건이며 남에게 소개하고 싶은 따뜻한 내용이다. 누가, 어디서, 무엇을 했는지가 분명하다.",
+            "result": "통과"
+          },
+          {
+            "source": "Good News Network",
+            "title": "Runner Prepares for 365th Charity Half Marathon on New Year’s Eve",
+            "url": "https://www.goodnewsnetwork.org/mark-allison-365-half-marathons-hospice/",
+            "kind": "사람·도전",
+            "event": "charity-runner-365-days",
+            "reason": "매일 하프 마라톤을 달리며 자선 기금을 모으는 마크 앨리슨의 이야기로, 실제로 일어난 일이며 감동적이고 흥미로운 내용이다. 누가, 어디서, 무엇을 했는지가 명확하다.",
             "result": "통과"
           },
           {
             "source": "Hindustan Times",
-            "title": "Indian-origin woman in Australia builds $1 million tea business after layoff: 'Took 7 years to match engineering salary'",
-            "url": "https://www.hindustantimes.com/trending/indianorigin-woman-in-australia-builds-1-million-tea-business-after-layoff-took-7-years-to-match-engineering-salary-101798539161106.html",
+            "title": "Italian woman leaves catering business in Paris to lead safaris in India: ‘I feel fortunate’",
+            "url": "https://www.hindustantimes.com/trending/italian-woman-leaves-catering-business-in-paris-to-lead-safaris-in-india-i-feel-fortunate-101798621422197.html",
             "kind": "사람·도전",
-            "event": "australia-tea-business",
-            "reason": "호주에서 인도 출신 여성이 해고 후 7년 만에 100만 달러 규모 차 사업을 일군 실제 성공 스토리로, 누가, 어디서, 무엇을 했는지가 분명하며 영감을 주는 이야기다.",
+            "event": "italian-woman-safari-india",
+            "reason": "이탈리아 출신 여성이 프랑스 파리에서 인도로 이주해 사파리 가이드로 일하는 독특한 삶의 전환 이야기로, 실제 사건이며 신기하고 흥미로운 내용이다. 누가, 어디서, 무엇을 했는지가 분명하다.",
             "result": "통과"
           },
           {
-            "source": "Good News Network",
-            "title": "They Helped Save Hundreds of Lives on Sinking Ferry and Were Last to Be Rescued",
-            "url": "https://www.goodnewsnetwork.org/after-coordinating-the-evacuation-of-hundreds-from-sinking-ferry-coast-guards-honored-as-heroes/",
+            "source": "Hindustan Times",
+            "title": "Surat diamond merchant gifts 70 cars, including 6 BMWs, gold and silver coins to employees on company's 25th anniversary",
+            "url": "https://www.hindustantimes.com/trending/surat-diamond-merchant-gifts-70-cars-including-6-bmws-gold-and-silver-coins-to-employees-on-companys-25th-anniversary-101798632111040.html",
             "kind": "사람·도전",
-            "event": "philippines-ferry-rescue",
-            "reason": "필리핀 해안경비대원 두 명이 침몰하는 페리에서 수백 명을 구한 용감한 행동을 인정받은 실제 사건으로, 훈훈하고 감동적이다.",
+            "event": "surat-diamond-merchant-gifts",
+            "reason": "인도 수랏의 다이아몬드 상인이 회사 25주년을 맞아 직원들에게 70대의 자동차와 금은화를 선물한 훈훈하고 놀라운 이야기로, 실제 사건이며 누가, 어디서, 무엇을 했는지가 명확하다.",
             "result": "통과"
           },
           {
-            "source": "Daily Star",
-            "title": "Woman takes DNA test but makes horror discovery about her granddad's sinister past",
-            "url": "https://www.dailystar.co.uk/news/weird-news/dna-test-exposed-terrifying-truth-38020345",
+            "source": "Vice",
+            "title": "Former Puddle of Mudd Drummer Dies Months After Fans Launched Fundraiser for His Medical Bills",
+            "url": "https://www.vice.com/en/article/former-puddle-of-mudd-drummer-dies-months-after-fans-launched-fundraiser-for-his-medical-bills/",
             "kind": "비극·범죄",
-            "event": "dna-test-family-secret",
-            "reason": "DNA 검사로 할아버지의 끔찍한 과거를 알게 된 여성의 이야기로, 실제 일어난 일이며 놀랍고 흥미로운 내용이다.",
+            "event": "puddle-of-mudd-drummer-death",
+            "reason": "록 밴드 드러머가 팬들의 모금 활동 후 사망한 안타까운 실제 사건으로, 누가, 어디서, 무엇을 했는지가 분명하며 처음 들으면 놀라운 이야기다.",
             "result": "통과"
           },
           {
-            "source": "Hindustan Times",
-            "title": "Half a can of spray, no shampoo: Minnesota man shares secret to his record-breaking 42.5-inch mohawk",
-            "url": "https://www.hindustantimes.com/trending/half-a-can-of-spray-no-shampoo-minnesota-man-shares-secret-to-his-record-breaking-42-5-inch-mohawk-101798515479819.html",
+            "source": "서울신문",
+            "title": "“모녀 아니고 자매죠?” 그걸 믿었나…45세女, 딸 행세 출국하다 ‘덜미’ [월드픽]",
+            "url": "https://www.seoul.co.kr/news/newsView.php?id=20261230500147",
+            "kind": "비극·범죄",
+            "event": "china-mother-daughter-passport-fake",
+            "reason": "중국에서 45세 여성이 22세 딸 행세를 하며 출국하려다 적발된 사건으로, 실제로 일어난 일이며 누가, 어디서, 무엇을 했는지가 명확하다. 처음 들으면 '진짜?'라는 반응이 나올 만한 흥미로운 이야기다.",
+            "result": "통과"
+          },
+          {
+            "source": "Good News Network",
+            "title": "Good News in History, December 30",
+            "url": "https://www.goodnewsnetwork.org/events061230/",
             "kind": "사람·도전",
-            "event": "mohawk-world-record",
-            "reason": "미네소타 남성이 42.5인치 모호크 헤어스타일로 기네스 기록을 세운 이야기로, 독특하고 웃기며 실제 사건이다.",
+            "event": "rudyard-kipling-birth-anniversary",
+            "reason": "역사적 인물 러디어드 키플링의 탄생일을 기념하는 이야기로, 실제 역사적 사실이며 가볍게 읽기 좋고 흥미로운 내용이다. 누가, 어디서, 무엇을 했는지가 분명하다.",
             "result": "통과"
           }
         ]
       },
       {
-        "size": 21,
+        "size": 17,
         "picks": [
           {
+            "source": "Daily Star",
+            "title": "Man 'dead for 90 minutes' woke up under death sheet after hearing song in 'heaven'",
+            "url": "https://www.dailystar.co.uk/news/weird-news/man-dead-90-minutes-woke-38022872",
+            "kind": "사람·도전",
+            "event": "usa-dead-man-heaven-wakeup",
+            "reason": "실제로 90분 동안 죽었다가 깨어난 사람이 있다는 이야기는 매우 놀랍고 신기해서 점심시간에 읽기에 적합하다. 미국에서 일어난 일이며, 누가 어떤 상황에서 그런 경험을 했는지 분명히 나온다.",
+            "result": "통과"
+          },
+          {
+            "source": "Good News Network",
+            "title": "ReWilding Program Reintroduces Rare Caracal Wildcat to the Saudi Desert",
+            "url": "https://www.goodnewsnetwork.org/first-reintroduction-of-caracal-cat-in-saudi-arabia-at-royal-reserve/",
+            "kind": "동물",
+            "event": "saudi-arabia-caracal-reintroduction",
+            "reason": "사우디아라비아에서 희귀한 카라칼 야생고양이를 다시 자연에 복원한 보존 활동은 훈훈하고 신기한 이야기로, 국내 직장인들이 흥미롭게 읽을 수 있다.",
+            "result": "통과"
+          },
+          {
             "source": "Hindustan Times",
-            "title": "Chinese runner wins 100km race in 11 hours, gets disqualified for not carrying charging cable",
-            "url": "https://www.hindustantimes.com/trending/chinese-runner-wins-100km-race-in-11-hours-gets-disqualified-for-not-carrying-charging-cable-101798514469106.html",
-            "kind": "비극·범죄",
-            "event": "china-runner-disqualified-100km-race",
-            "reason": "실제로 일어난 일인데 처음 들으면 '진짜?' 소리가 나올 만한 황당한 사건이며, 중국에서 누가 어떤 이유로 실격당했는지가 분명히 나와 있어 흥미롭다.",
+            "title": "Inspired by former boss, Kerala man and colleagues win  ₹6.3 lakh in Dubai lottery",
+            "url": "https://www.hindustantimes.com/trending/inspired-by-former-boss-kerala-man-and-colleagues-win-rs-6-3-lakh-in-dubai-lottery-101798646818619.html",
+            "kind": "사람·도전",
+            "event": "dubai-lottery-win",
+            "reason": "인도 케랄라 출신 남성과 동료들이 두바이 복권에서 큰 상금을 탄 이야기는 훈훈하고 남에게도 전하고 싶은 실제 사건이다.",
+            "result": "통과"
+          },
+          {
+            "source": "Hindustan Times",
+            "title": "US-born 11-year-old becomes Mongolia’s top Buddhist leader",
+            "url": "https://www.hindustantimes.com/trending/usborn-11-year-old-becomes-mongolia-s-top-buddhist-leader-101798650571821.html",
+            "kind": "사람·도전",
+            "event": "mongolia-buddhist-leader-child",
+            "reason": "미국 태생 11세 어린이가 몽골의 최고 불교 지도자가 된 이야기는 신기하고 놀라워서 점심시간 읽기에 적합하다.",
+            "result": "통과"
+          },
+          {
+            "source": "Hindustan Times",
+            "title": "Woman leaves Big 4, uses her savings to grow fresh produce and start pickle business",
+            "url": "https://www.hindustantimes.com/trending/woman-leaves-big-4-uses-her-savings-to-grow-fresh-produce-and-start-pickle-business-101798627211554.html",
+            "kind": "사람·도전",
+            "event": "india-woman-starts-pickle-business",
+            "reason": "인도에서 대기업을 떠나 저축한 돈으로 피클 사업을 시작한 여성의 이야기는 훈훈하고 동기부여가 되어 공유할 만하다.",
             "result": "통과"
           },
           {
             "source": "서울신문",
-            "title": "앞구르기·발레리나턴…中, ‘세계 최초 아이돌 로봇’ 노라 공개",
-            "url": "https://www.seoul.co.kr/news/newsView.php?id=20261229500186",
+            "title": "양꼬치 시켰더니 ‘걸그룹’ 나와 춤 춰…中 구이집에 日까지 ‘들썩’ [월드픽]",
+            "url": "https://www.seoul.co.kr/news/newsView.php?id=20261230500139",
+            "kind": "동물",
+            "event": "china-lamb-skewer-dance-group",
+            "reason": "중국 양꼬치집 직원들이 걸그룹처럼 춤을 춰서 일본까지 화제가 된 이야기는 신기하고 재미있어 공유할 만하다.",
+            "result": "통과"
+          },
+          {
+            "source": "서울신문",
+            "title": "‘그 나이’ 비아그라 처방, 진짜?…믿기지 않는 최고령 남성 기록, 英 발칵 [월드픽]",
+            "url": "https://www.seoul.co.kr/news/newsView.php?id=20261230500108",
             "kind": "사람·도전",
-            "event": "china-idol-robot-nora",
-            "reason": "중국에서 세계 최초 실물형 아이돌 로봇을 공개한 신기한 기술 소식으로, 누가 어디서 무엇을 했는지가 분명하다.",
+            "event": "uk-oldest-viagra-prescription",
+            "reason": "105세 남성이 비아그라를 처방받은 최고령 기록은 놀랍고 웃기면서도 흥미로운 이야기다.",
+            "result": "통과"
+          },
+          {
+            "source": "Hindustan Times",
+            "title": "Gujarat cops find liquor worth  ₹10 lakh hidden in underground cellar beneath toilet",
+            "url": "https://www.hindustantimes.com/trending/gujarat-cops-find-liquor-worth-rs-10-lakh-hidden-in-underground-cellar-beneath-toilet-101798605724470.html",
+            "kind": "비극·범죄",
+            "event": "india-liquor-hidden-toilet",
+            "reason": "인도 구자라트 경찰이 화장실 밑 지하 저장고에서 고가의 술을 발견한 사건은 신기하고 흥미로운 실제 사건이다.",
             "result": "통과"
           }
         ]
@@ -255,88 +350,133 @@
     "final": [
       {
         "source": "Daily Star",
-        "title": "Long-lost shipwreck could prove Vikings 'arrived in Caribbean 500 years before Columbus'",
-        "url": "https://www.dailystar.co.uk/news/world-news/long-lost-shipwreck-could-prove-38020865",
-        "kind": "발견·장소",
-        "event": "viking-shipwreck-caribbean",
-        "reason": "바이킹이 콜럼버스보다 500년 앞서 카리브해에 도착했다는 고고학적 발견은 매우 놀랍고 흥미로운 역사적 사실로, 국내 20~30대 직장인들이 점심시간에 가볍게 읽기 좋으며 친구에게도 이야기해주고 싶을 만큼 신기하다.",
+        "title": "Man 'dead for 90 minutes' woke up under death sheet after hearing song in 'heaven'",
+        "url": "https://www.dailystar.co.uk/news/weird-news/man-dead-90-minutes-woke-38022872",
+        "kind": "사람·도전",
+        "event": "usa-dead-man-heaven-experience",
+        "reason": "실제로 90분간 사망 상태였다가 깨어난 미국 남성의 경험은 매우 놀랍고 신기해서 점심시간에 읽기에 적합하며, 누가 어디서 무엇을 했는지가 명확하다.",
         "result": "선정"
       },
       {
         "source": "Good News Network",
-        "title": "They Helped Save Hundreds of Lives on Sinking Ferry and Were Last to Be Rescued",
-        "url": "https://www.goodnewsnetwork.org/after-coordinating-the-evacuation-of-hundreds-from-sinking-ferry-coast-guards-honored-as-heroes/",
+        "title": "Food Drive Started at Abandoned Port-a-Potty Celebrates Ten Years of Feeding Community",
+        "url": "https://www.goodnewsnetwork.org/abandoned-porta-potty-turned-into-christmas-attraction-has-been-feeding-families-for-a-decade/",
         "kind": "사람·도전",
-        "event": "philippine-ferry-rescue",
-        "reason": "필리핀 해안경비대원이 침몰하는 페리에서 수백 명의 생명을 구하고 마지막에 구조된 용감한 행동은 감동적이고 훈훈한 이야기로, 누가 어디서 무엇을 했는지가 명확해 읽을 가치가 높다.",
-        "result": "선정"
-      },
-      {
-        "source": "Hindustan Times",
-        "title": "Indian-origin woman in Australia builds $1 million tea business after layoff: 'Took 7 years to match engineering salary'",
-        "url": "https://www.hindustantimes.com/trending/indianorigin-woman-in-australia-builds-1-million-tea-business-after-layoff-took-7-years-to-match-engineering-salary-101798539161106.html",
-        "kind": "사람·도전",
-        "event": "indian-woman-tea-business-australia",
-        "reason": "호주에서 인도 출신 여성이 해고 후 7년간 노력해 백만 달러 규모의 차 사업을 일군 성공 스토리는 훈훈하고 동기부여가 되며, 구체적인 인물과 장소가 명확해 읽기에 좋다.",
-        "result": "선정"
-      },
-      {
-        "source": "Hindustan Times",
-        "title": "Half a can of spray, no shampoo: Minnesota man shares secret to his record-breaking 42.5-inch mohawk",
-        "url": "https://www.hindustantimes.com/trending/half-a-can-of-spray-no-shampoo-minnesota-man-shares-secret-to-his-record-breaking-42-5-inch-mohawk-101798515479819.html",
-        "kind": "사람·도전",
-        "event": "mohawk-record-minnesota",
-        "reason": "미네소타 남성이 42.5인치 모호크 헤어스타일로 기네스 기록을 세운 독특하고 웃긴 이야기로, 실제 인물과 장소가 명확해 흥미롭다.",
+        "event": "usa-portapotty-fooddrive",
+        "reason": "미국 미주리에서 버려진 이동식 화장실이 10년간 지역사회에 식량을 제공하는 행사 장소가 된 훈훈한 이야기로, 독자들이 주변에 이야기해주고 싶을 만큼 흥미롭다.",
         "result": "선정"
       },
       {
         "source": "Good News Network",
-        "title": "San Francisco Giants Outfielder Turns 2026 Hits Into Support for Children with Disabilities",
-        "url": "https://www.goodnewsnetwork.org/jung-hoo-lee-donation-children-purme-foundation/",
+        "title": "Runner Prepares for 365th Charity Half Marathon on New Year’s Eve",
+        "url": "https://www.goodnewsnetwork.org/mark-allison-365-half-marathons-hospice/",
         "kind": "사람·도전",
-        "event": "sf-giants-charity-hits",
-        "reason": "샌프란시스코 자이언츠 외야수가 자신의 2026안타를 장애 아동 지원 기부로 연결한 훈훈한 이야기로, 누가 어디서 무엇을 했는지가 분명해 읽을 만하다.",
+        "event": "usa-charity-runner-365",
+        "reason": "매일 하프마라톤을 달리며 자선기금을 모으는 미국인의 꾸준한 도전과 훈훈한 사연이 독자들에게 감동과 신기함을 줄 수 있다.",
         "result": "선정"
       },
       {
-        "source": "Daily Star",
-        "title": "Woman takes DNA test but makes horror discovery about her granddad's sinister past",
-        "url": "https://www.dailystar.co.uk/news/weird-news/dna-test-exposed-terrifying-truth-38020345",
+        "source": "Good News Network",
+        "title": "ReWilding Program Reintroduces Rare Caracal Wildcat to the Saudi Desert",
+        "url": "https://www.goodnewsnetwork.org/first-reintroduction-of-caracal-cat-in-saudi-arabia-at-royal-reserve/",
+        "kind": "동물",
+        "event": "saudi-arabian-caracal-reintroduction",
+        "reason": "사우디아라비아에서 희귀한 야생 고양이 종을 다시 들여온 보존 프로그램은 신기하고 흥미로운 자연 이야기로, 국내외 독자에게 새로움을 준다.",
+        "result": "매체 상한"
+      },
+      {
+        "source": "Hindustan Times",
+        "title": "Tourists travel from across world to see Manchester ‘waterfall’ after fake Google reviews",
+        "url": "https://www.hindustantimes.com/trending/tourists-travel-from-across-world-to-see-manchester-waterfall-after-fake-google-reviews-101798611202343.html",
+        "kind": "사람·도전",
+        "event": "uk-manchester-fake-waterfall",
+        "reason": "영국 맨체스터의 작은 인공 폭포가 가짜 구글 리뷰로 인해 관광 명소가 된 재미있고 신기한 사건으로, 독자들이 주변에 이야기하고 싶어할 만하다.",
+        "result": "선정"
+      },
+      {
+        "source": "서울신문",
+        "title": "양꼬치 시켰더니 ‘걸그룹’ 나와 춤 춰…中 구이집에 日까지 ‘들썩’ [월드픽]",
+        "url": "https://www.seoul.co.kr/news/newsView.php?id=20261230500139",
+        "kind": "동물",
+        "event": "china-lambskewer-dance-group",
+        "reason": "중국 양꼬치집 직원들이 결성한 댄스팀이 일본까지 화제가 된 독특하고 재미있는 문화 현상으로, 국내 20~30대 직장인들이 흥미롭게 읽을 수 있다.",
+        "result": "선정"
+      },
+      {
+        "source": "서울신문",
+        "title": "“모녀 아니고 자매죠?” 그걸 믿었나…45세女, 딸 행세 출국하다 ‘덜미’ [월드픽]",
+        "url": "https://www.seoul.co.kr/news/newsView.php?id=20261230500147",
         "kind": "비극·범죄",
-        "event": "dna-test-family-secret",
-        "reason": "DNA 검사로 할아버지의 끔찍한 과거를 알게 된 여성의 이야기는 오싹하고 신기해 점심시간에 읽기 좋으며, 누가 어디서 무엇을 했는지가 명확하다.",
+        "event": "china-mother-pretends-daughter-border",
+        "reason": "중국에서 45세 여성이 22세 딸 행세를 하다 출국 심사에서 적발된 웃긴 사건으로, 실제 일어난 일이며 누가 어디서 무엇을 했는지가 분명하다.",
         "result": "예비"
       },
       {
         "source": "서울신문",
-        "title": "수술로 잘라낸 ‘이것’ 팔았더니 850만원…경매서 가격 5000배 뛰어 [월드픽]",
-        "url": "https://www.seoul.co.kr/news/newsView.php?id=20261230500016",
+        "title": "‘그 나이’ 비아그라 처방, 진짜?…믿기지 않는 최고령 남성 기록, 英 발칵 [월드픽]",
+        "url": "https://www.seoul.co.kr/news/newsView.php?id=20261230500108",
         "kind": "사람·도전",
-        "event": "dart-player-toe-auction",
-        "reason": "영국 다트 선수의 절단된 발가락이 자선 경매에서 5000배 가격에 팔린 독특하고 신기한 사건으로, 누가 어디서 무엇을 했는지가 분명해 흥미롭다.",
+        "event": "uk-oldest-viagra-prescription",
+        "reason": "영국에서 105세 남성이 비아그라를 처방받은 최고령 기록은 신기하고 웃긴 이야기로, 독자들이 점심시간에 가볍게 읽기 좋다.",
+        "result": "매체 상한"
+      },
+      {
+        "source": "Hindustan Times",
+        "title": "Surat diamond merchant gifts 70 cars, including 6 BMWs, gold and silver coins to employees on company's 25th anniversary",
+        "url": "https://www.hindustantimes.com/trending/surat-diamond-merchant-gifts-70-cars-including-6-bmws-gold-and-silver-coins-to-employees-on-companys-25th-anniversary-101798632111040.html",
+        "kind": "사람·도전",
+        "event": "india-diamond-merchant-gift",
+        "reason": "인도 수라트의 다이아몬드 상인이 회사 25주년을 맞아 직원들에게 70대의 자동차와 금은화를 선물한 훈훈한 이야기로, 실제로 일어난 일이며 누가, 어디서, 무엇을 했는지가 명확하다. 직장인 독자들이 점심시간에 읽기 좋고 남에게 자랑하고 싶은 이야기다.",
         "result": "예비"
       },
       {
-        "source": "서울신문",
-        "title": "“오빠, 결혼 선물이야”…아파트 5채 등 ‘60억대’ 혼수 받은 신랑 화제 [월드픽]",
-        "url": "https://www.seoul.co.kr/news/newsView.php?id=20261229500117",
+        "source": "Hindustan Times",
+        "title": "US-born 11-year-old becomes Mongolia’s top Buddhist leader",
+        "url": "https://www.hindustantimes.com/trending/usborn-11-year-old-becomes-mongolia-s-top-buddhist-leader-101798650571821.html",
         "kind": "사람·도전",
-        "event": "china-wedding-dowry",
-        "reason": "중국에서 신부 측이 아파트 5채 등 60억대 혼수를 내놓은 결혼식 이야기는 놀랍고 신기하며, 누가 어디서 무엇을 했는지가 명확해 읽을 만하다.",
+        "event": "mongolia-buddhist-leader",
+        "reason": "미국 태생의 11세 소년이 몽골의 최고 불교 지도자로 인정받은 신기하고 놀라운 사건이다. 누가, 어디서, 무엇을 했는지가 분명하며, 국내 20~30대 직장인들이 흥미롭게 읽을 수 있는 내용이다.",
+        "result": "매체 상한"
+      },
+      {
+        "source": "Vice",
+        "title": "Former Puddle of Mudd Drummer Dies Months After Fans Launched Fundraiser for His Medical Bills",
+        "url": "https://www.vice.com/en/article/former-puddle-of-mudd-drummer-dies-months-after-fans-launched-fundraiser-for-his-medical-bills/",
+        "kind": "비극·범죄",
+        "event": "former-puddle-of-mudd-drummer-death",
+        "reason": "미국의 유명 록 밴드 Puddle of Mudd의 전 드러머가 팬들이 의료비를 모금한 지 몇 달 만에 사망했다는 소식은 안타깝고도 충격적이며, 국내 20~30대 직장인들이 가볍게 읽기에 흥미로운 이야기입니다. 누가(Mark “Moke” Bistany), 어디서(미국), 무엇을 했는지(팬들이 모금한 후 사망) 명확히 나와 있습니다.",
         "result": "예비"
       }
     ],
     "final_out": [
       {
         "source": "Hindustan Times",
-        "title": "Chinese runner wins 100km race in 11 hours, gets disqualified for not carrying charging cable",
-        "url": "https://www.hindustantimes.com/trending/chinese-runner-wins-100km-race-in-11-hours-gets-disqualified-for-not-carrying-charging-cable-101798514469106.html",
+        "title": "Inspired by former boss, Kerala man and colleagues win  ₹6.3 lakh in Dubai lottery",
+        "url": "https://www.hindustantimes.com/trending/inspired-by-former-boss-kerala-man-and-colleagues-win-rs-6-3-lakh-in-dubai-lottery-101798646818619.html",
+        "kind": "사람·도전"
+      },
+      {
+        "source": "Hindustan Times",
+        "title": "Woman leaves Big 4, uses her savings to grow fresh produce and start pickle business",
+        "url": "https://www.hindustantimes.com/trending/woman-leaves-big-4-uses-her-savings-to-grow-fresh-produce-and-start-pickle-business-101798627211554.html",
+        "kind": "사람·도전"
+      },
+      {
+        "source": "Hindustan Times",
+        "title": "Gujarat cops find liquor worth  ₹10 lakh hidden in underground cellar beneath toilet",
+        "url": "https://www.hindustantimes.com/trending/gujarat-cops-find-liquor-worth-rs-10-lakh-hidden-in-underground-cellar-beneath-toilet-101798605724470.html",
         "kind": "비극·범죄"
       },
       {
-        "source": "서울신문",
-        "title": "앞구르기·발레리나턴…中, ‘세계 최초 아이돌 로봇’ 노라 공개",
-        "url": "https://www.seoul.co.kr/news/newsView.php?id=20261229500186",
+        "source": "Hindustan Times",
+        "title": "Italian woman leaves catering business in Paris to lead safaris in India: ‘I feel fortunate’",
+        "url": "https://www.hindustantimes.com/trending/italian-woman-leaves-catering-business-in-paris-to-lead-safaris-in-india-i-feel-fortunate-101798621422197.html",
+        "kind": "사람·도전"
+      },
+      {
+        "source": "Good News Network",
+        "title": "Good News in History, December 30",
+        "url": "https://www.goodnewsnetwork.org/events061230/",
         "kind": "사람·도전"
       }
     ]
@@ -345,58 +485,58 @@
   "published": [
     {
       "source": "Daily Star",
-      "headline": "바다 밑에서 발견된 바이킹 배 잔해, 콜럼버스보다 500년 앞서 카리브해 도착 증거일까",
-      "url": "https://www.dailystar.co.uk/news/world-news/long-lost-shipwreck-could-prove-38020865",
-      "image": "https://i2-prod.dailystar.co.uk/article38020783.ece/ALTERNATES/s1200d/0_Portrait-of-Christopher-Columbus-1519.jpg",
-      "kind": "발견·장소",
-      "topic": "발견·장소",
-      "event": "viking-shipwreck-caribbean",
-      "reason": "바이킹이 콜럼버스보다 500년 앞서 카리브해에 도착했다는 고고학적 발견은 매우 놀랍고 흥미로운 역사적 사실로, 국내 20~30대 직장인들이 점심시간에 가볍게 읽기 좋으며 친구에게도 이야기해주고 싶을 만큼 신기하다.",
-      "why": "바이킹 배는 노르웨이 전통 방식으로 겹치는 나무 판자를 사용해 만들어졌으며, 탄소 연대 측정 결과 790~1035년 사이로 추정되어 콜럼버스 이전 시기를 가리킵니다."
+      "headline": "90분간 사망 상태였던 남성, 천국에서 들은 찬송가에 깨어나",
+      "url": "https://www.dailystar.co.uk/news/weird-news/man-dead-90-minutes-woke-38022872",
+      "image": "https://i2-prod.dailystar.co.uk/article38022870.ece/ALTERNATES/s1200d/0_Screenshot-2026-12-29-at-155147JPG.jpg",
+      "kind": "사람·도전",
+      "topic": "사람",
+      "event": "usa-dead-man-heaven-experience",
+      "reason": "실제로 90분간 사망 상태였다가 깨어난 미국 남성의 경험은 매우 놀랍고 신기해서 점심시간에 읽기에 적합하며, 누가 어디서 무엇을 했는지가 명확하다.",
+      "why": "돈 파이퍼는 사고 당시 심장이 멈춰 90분간 사망 상태였으며, 그 기간 동안 천국에서 가족과 친구들을 만났고 찬송가가 그의 영혼을 다시 지상으로 이끌었다고 설명했습니다."
     },
     {
       "source": "Good News Network",
-      "headline": "필리핀 해안경비대원 두 명, 침몰 페리 승객 316명 구조로 국제해사기구서 용기상 수상",
-      "url": "https://www.goodnewsnetwork.org/after-coordinating-the-evacuation-of-hundreds-from-sinking-ferry-coast-guards-honored-as-heroes/",
-      "image": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/12/credit-IMO-retrieved-from-Flickr-CC-2.0.jpg",
+      "headline": "미주리의 버려진 이동식 화장실, 10년간 5톤 이상 식료품 기부 행사 중심으로 자리잡아",
+      "url": "https://www.goodnewsnetwork.org/abandoned-porta-potty-turned-into-christmas-attraction-has-been-feeding-families-for-a-decade/",
+      "image": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/12/retrieved-from-Magic-Potty-Official-Website.jpg",
       "kind": "사람·도전",
       "topic": "사건·사고",
-      "event": "philippine-ferry-rescue",
-      "reason": "필리핀 해안경비대원이 침몰하는 페리에서 수백 명의 생명을 구하고 마지막에 구조된 용감한 행동은 감동적이고 훈훈한 이야기로, 누가 어디서 무엇을 했는지가 명확해 읽을 가치가 높다.",
-      "why": "페리 침몰 당시 332명의 승객과 27명의 승무원이 탑승했으며, 두 해안경비대원은 전력 상실 후에도 구명조끼 없이 물속에서 구조 활동을 이어갔기 때문입니다."
-    },
-    {
-      "source": "Hindustan Times",
-      "headline": "호주 인도계 여성, 해고 후 7년 만에 연 매출 100만 달러 차(茶) 사업 성공",
-      "url": "https://www.hindustantimes.com/trending/indianorigin-woman-in-australia-builds-1-million-tea-business-after-layoff-took-7-years-to-match-engineering-salary-101798539161106.html",
-      "image": "https://www.hindustantimes.com/ht-img/img/2026/12/29/1600x900/logo/mona_webb_1798539613541_MJV2_1798539622162_Mpxm_9dc8d8b7-13db-4603-bab7-1067ed92121e_1JXp.jpg",
-      "kind": "사람·도전",
-      "topic": "사람",
-      "event": "indian-woman-tea-business-australia",
-      "reason": "호주에서 인도 출신 여성이 해고 후 7년간 노력해 백만 달러 규모의 차 사업을 일군 성공 스토리는 훈훈하고 동기부여가 되며, 구체적인 인물과 장소가 명확해 읽기에 좋다.",
-      "why": "모나는 사업 아이디어를 구상할 때 비즈니스 스쿨 과제로 차 회사 창업 계획을 세웠고, 어머니가 만든 치유 차와 아유르베다에 대한 관심이 사업 시작의 배경이 되었습니다."
-    },
-    {
-      "source": "Hindustan Times",
-      "headline": "미네소타 남성, 42.5인치 모호크 헤어로 기네스 세계기록 보유",
-      "url": "https://www.hindustantimes.com/trending/half-a-can-of-spray-no-shampoo-minnesota-man-shares-secret-to-his-record-breaking-42-5-inch-mohawk-101798515479819.html",
-      "image": "https://www.hindustantimes.com/ht-img/img/2026/12/29/1600x900/logo/American_Tallest_Mohawk_Guinness_World_Records_1798515985140_Hyku_1798515985433_90L3_f433e5ff-e183-4385-b64a-14af84f11573_pYSD.jpg",
-      "kind": "사람·도전",
-      "topic": "사람",
-      "event": "mohawk-record-minnesota",
-      "reason": "미네소타 남성이 42.5인치 모호크 헤어스타일로 기네스 기록을 세운 독특하고 웃긴 이야기로, 실제 인물과 장소가 명확해 흥미롭다.",
-      "why": "기네스 세계기록은 전문 기록 관리팀이 철저한 조사와 검증을 거쳐 새로운 기록 달성 여부를 확인합니다."
+      "event": "usa-portapotty-fooddrive",
+      "reason": "미국 미주리에서 버려진 이동식 화장실이 10년간 지역사회에 식량을 제공하는 행사 장소가 된 훈훈한 이야기로, 독자들이 주변에 이야기해주고 싶을 만큼 흥미롭다.",
+      "why": "이동식 화장실은 매년 새 것으로 교체되고 유지 관리되며, 기부된 땅콩버터는 지역 학교 아동 300명에게 주말 식료품을 제공하는 프로그램에 사용됩니다."
     },
     {
       "source": "Good News Network",
-      "headline": "샌프란시스코 자이언츠 이정후, 타격 수당 기부로 장애 아동 재활 병원에 1만 8천 달러 전달",
-      "url": "https://www.goodnewsnetwork.org/jung-hoo-lee-donation-children-purme-foundation/",
-      "image": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/12/Lee-Jeong-Hoo-Credit-Trainholic-CC-BY-SA-3.0-.jpeg",
+      "headline": "영국 마라토너 마크 앨리슨, 가족 추모하며 1년간 매일 하프마라톤 완주",
+      "url": "https://www.goodnewsnetwork.org/mark-allison-365-half-marathons-hospice/",
+      "image": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/12/Mark-Allison-on-Day-24-courtesy-of-Mark-Allison.jpeg",
       "kind": "사람·도전",
       "topic": "사람",
-      "event": "sf-giants-charity-hits",
-      "reason": "샌프란시스코 자이언츠 외야수가 자신의 2026안타를 장애 아동 지원 기부로 연결한 훈훈한 이야기로, 누가 어디서 무엇을 했는지가 분명해 읽을 만하다.",
-      "why": "이정후의 기부 약속은 서울에 위치한 퓨르메재단 넥슨 어린이 재활병원이 개원 10주년을 맞아 시작되었으며, 병원은 2016년부터 약 180만 건의 치료를 제공해왔습니다."
+      "event": "usa-charity-runner-365",
+      "reason": "매일 하프마라톤을 달리며 자선기금을 모으는 미국인의 꾸준한 도전과 훈훈한 사연이 독자들에게 감동과 신기함을 줄 수 있다.",
+      "why": "앨리슨은 7년간 세 가족을 잃은 슬픔을 달리기와 기부로 극복하기 위해 이 도전을 시작했으며, 올해 모금액은 모두 세인트 베네딕트 호스피스에 전달됩니다."
+    },
+    {
+      "source": "Hindustan Times",
+      "headline": "영국 맨체스터 작은 인공폭포, 가짜 구글 리뷰로 관광명소로 떠올라",
+      "url": "https://www.hindustantimes.com/trending/tourists-travel-from-across-world-to-see-manchester-waterfall-after-fake-google-reviews-101798611202343.html",
+      "image": "https://www.hindustantimes.com/ht-img/img/2026/12/30/1600x900/logo/Levenshulme_Waterfall_1798611871235_dCsG_1798611879364_EQun_3ea5775d-2274-4a34-9a77-80683f537431_W9og.png",
+      "kind": "사람·도전",
+      "topic": "사건·사고",
+      "event": "uk-manchester-fake-waterfall",
+      "reason": "영국 맨체스터의 작은 인공 폭포가 가짜 구글 리뷰로 인해 관광 명소가 된 재미있고 신기한 사건으로, 독자들이 주변에 이야기하고 싶어할 만하다.",
+      "why": "가짜 리뷰 작성자들은 폭포를 '숨막히는 아름다움'이라 칭하며 과장된 찬사를 남겨 관광객들의 기대를 부풀렸고, 지역에는 안내 표지판까지 설치되어 혼란을 더했습니다."
+    },
+    {
+      "source": "서울신문",
+      "headline": "중국 양꼬치집 직원 댄스팀 온라인 화제, 일본까지 열풍 확산",
+      "url": "https://www.seoul.co.kr/news/newsView.php?id=20261230500139",
+      "image": "https://img.seoul.co.kr//img/upload/2026/12/30/SSC_20261230134222_O2.jpg.webp",
+      "kind": "동물",
+      "topic": "사람",
+      "event": "china-lambskewer-dance-group",
+      "reason": "중국 양꼬치집 직원들이 결성한 댄스팀이 일본까지 화제가 된 독특하고 재미있는 문화 현상으로, 국내 20~30대 직장인들이 흥미롭게 읽을 수 있다.",
+      "why": "중국 외식업계가 내수 위축으로 손님 유치를 위해 색다른 퍼포먼스를 도입하는 구조적 압박을 받고 있기 때문입니다."
     }
   ]
 }

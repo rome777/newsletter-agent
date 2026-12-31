@@ -1,40 +1,5 @@
 [
  {
-  "date": "2026-12-16",
-  "source": "Hindustan Times",
-  "title": "Italian town of Corleone to fine tourists €500 for taking selfies at graves of mafia bosses",
-  "url": "https://www.hindustantimes.com/trending/italian-town-of-corleone-to-fine-tourists-500-for-taking-selfies-at-graves-of-mafia-bosses-101797297093979.html",
-  "event": "italy-corleone-mafia-selfie-fine"
- },
- {
-  "date": "2026-12-16",
-  "source": "Metro",
-  "title": "Mystery of a bracelet-wearing goat that was given a lavish burial ‘fit for a king’",
-  "url": "https://metro.co.uk/2026/12/15/mystery-a-bracelet-wearing-goat-given-a-lavish-burial-fit-a-king-29850169/",
-  "event": "bracelet-goat-lavish-burial"
- },
- {
-  "date": "2026-12-16",
-  "source": "Daily Star",
-  "title": "Killers guitarist shares update after wife and baby jumped out window to escape burglars",
-  "url": "https://www.dailystar.co.uk/news/latest-news/breaking-killers-guitarist-shares-update-37979542",
-  "event": "rockstar-burglary-escape"
- },
- {
-  "date": "2026-12-16",
-  "source": "Hindustan Times",
-  "title": "‘Age is no barrier’: 91-year-old Taiwanese woman deadlifts 50 kg at fitness event",
-  "url": "https://www.hindustantimes.com/trending/age-is-no-barrier-91-year-old-taiwanese-woman-deadlifts-50-kg-at-fitness-event-101797329623188.html",
-  "event": "taiwan-91yo-deadlift"
- },
- {
-  "date": "2026-12-16",
-  "source": "Vice",
-  "title": "Dogs With These 3 Annoying Habits Tend to Live Longer, Study Finds",
-  "url": "https://www.vice.com/en/article/dogs-with-these-3-annoying-habits-tend-to-live-longer-study-finds/",
-  "event": "dogs-annoying-habits-longevity"
- },
- {
   "date": "2026-12-17",
   "source": "Hindustan Times",
   "title": "Chennai artist's record-breaking ship in a bottle is so tiny it fits inside an engagement ring",
@@ -523,5 +488,40 @@
   "title": "San Francisco Giants Outfielder Turns 2026 Hits Into Support for Children with Disabilities",
   "url": "https://www.goodnewsnetwork.org/jung-hoo-lee-donation-children-purme-foundation/",
   "event": "sf-giants-charity-hits"
+ },
+ {
+  "date": "2026-12-31",
+  "source": "Daily Star",
+  "title": "Man 'dead for 90 minutes' woke up under death sheet after hearing song in 'heaven'",
+  "url": "https://www.dailystar.co.uk/news/weird-news/man-dead-90-minutes-woke-38022872",
+  "event": "usa-dead-man-heaven-experience"
+ },
+ {
+  "date": "2026-12-31",
+  "source": "Good News Network",
+  "title": "Food Drive Started at Abandoned Port-a-Potty Celebrates Ten Years of Feeding Community",
+  "url": "https://www.goodnewsnetwork.org/abandoned-porta-potty-turned-into-christmas-attraction-has-been-feeding-families-for-a-decade/",
+  "event": "usa-portapotty-fooddrive"
+ },
+ {
+  "date": "2026-12-31",
+  "source": "Good News Network",
+  "title": "Runner Prepares for 365th Charity Half Marathon on New Year’s Eve",
+  "url": "https://www.goodnewsnetwork.org/mark-allison-365-half-marathons-hospice/",
+  "event": "usa-charity-runner-365"
+ },
+ {
+  "date": "2026-12-31",
+  "source": "Hindustan Times",
+  "title": "Tourists travel from across world to see Manchester ‘waterfall’ after fake Google reviews",
+  "url": "https://www.hindustantimes.com/trending/tourists-travel-from-across-world-to-see-manchester-waterfall-after-fake-google-reviews-101798611202343.html",
+  "event": "uk-manchester-fake-waterfall"
+ },
+ {
+  "date": "2026-12-31",
+  "source": "서울신문",
+  "title": "양꼬치 시켰더니 ‘걸그룹’ 나와 춤 춰…中 구이집에 日까지 ‘들썩’ [월드픽]",
+  "url": "https://www.seoul.co.kr/news/newsView.php?id=20261230500139",
+  "event": "china-lambskewer-dance-group"
  }
 ]

@@ -1,40 +1,5 @@
 [
  {
-  "date": "2026-12-17",
-  "source": "Hindustan Times",
-  "title": "Chennai artist's record-breaking ship in a bottle is so tiny it fits inside an engagement ring",
-  "url": "https://www.hindustantimes.com/trending/chennai-artists-record-breaking-ship-in-a-bottle-is-so-tiny-it-fits-inside-an-engagement-ring-101797410634018.html",
-  "event": "india-miniature-ship-ring"
- },
- {
-  "date": "2026-12-17",
-  "source": "Good News Network",
-  "title": "First Responders Execute Daring Road Tunnel Rescue Moments Before Massive Fireball",
-  "url": "https://www.goodnewsnetwork.org/first-responders-execute-daring-road-tunnel-rescue-moments-before-massive-fireball/",
-  "event": "nevada-tunnel-rescue"
- },
- {
-  "date": "2026-12-17",
-  "source": "Hindustan Times",
-  "title": "UK MP Adam Jogee asked to leave House of Commons for not being ‘appropriately dressed’",
-  "url": "https://www.hindustantimes.com/trending/uk-mp-adam-jogee-asked-to-leave-house-of-commons-for-not-being-appropriately-dressed-101797388055221.html",
-  "event": "uk-mp-dress-code"
- },
- {
-  "date": "2026-12-17",
-  "source": "서울신문",
-  "title": "골목에 버려진 트럭, 열어 봤다가 ‘깜짝’…시신 15구 줄줄이, 무슨 일 [월드픽]",
-  "url": "https://www.seoul.co.kr/news/newsView.php?id=20261216500108",
-  "event": "la-truck-bodies"
- },
- {
-  "date": "2026-12-17",
-  "source": "서울신문",
-  "title": "“막히는 길 피한다고 역주행?”…20대 몰던 포르쉐, 결국 트럭과 ‘쾅’ [월드픽]",
-  "url": "https://www.seoul.co.kr/news/newsView.php?id=20261216500268",
-  "event": "hongkong-porsche-crash"
- },
- {
   "date": "2026-12-18",
   "source": "Hindustan Times",
   "title": "From eighth-grade dropout to college graduate at 99: WWII US navy veteran fulfils lifelong dream",
@@ -523,5 +488,40 @@
   "title": "양꼬치 시켰더니 ‘걸그룹’ 나와 춤 춰…中 구이집에 日까지 ‘들썩’ [월드픽]",
   "url": "https://www.seoul.co.kr/news/newsView.php?id=20261230500139",
   "event": "china-lambskewer-dance-group"
+ },
+ {
+  "date": "2027-01-01",
+  "source": "Vice",
+  "title": "He Was Sleeping in an Abandoned Bowling Alley. Then He Landed a Gig Fronting a Band With Members of Metallica, Mötley Crüe, and Guns N’ Roses",
+  "url": "https://www.vice.com/en/article/he-was-sleeping-in-an-abandoned-bowling-alley-then-he-landed-a-gig-fronting-a-band-with-members-of-metallica-motley-crue-and-guns-n-roses/",
+  "event": "music-career-comeback-usa"
+ },
+ {
+  "date": "2027-01-01",
+  "source": "서울신문",
+  "title": "물귀신이 따로 없어…‘콱’ 물더니 물 밖까지 따라붙은 ‘악어’ 포착 [월드픽]",
+  "url": "https://www.seoul.co.kr/news/newsView.php?id=20270101500033",
+  "event": "australia-crocodile-attack"
+ },
+ {
+  "date": "2027-01-01",
+  "source": "Vice",
+  "title": "Kesha Crashes Her 70-Year-Old Mother’s Blind Date to Ask One Very Important Question About Aliens",
+  "url": "https://www.vice.com/en/article/kesha-crashes-her-70-year-old-mothers-blind-date-to-ask-one-very-important-question-about-aliens/",
+  "event": "celebrity-family-aliens-usa"
+ },
+ {
+  "date": "2027-01-01",
+  "source": "서울신문",
+  "title": "“일본 여행중 ‘나마비루’ 한잔에 기절, 884만원 결제”…관광객 피해 속출",
+  "url": "https://www.seoul.co.kr/news/newsView.php?id=20261231500246",
+  "event": "japan-drugged-tourist"
+ },
+ {
+  "date": "2027-01-01",
+  "source": "Hindustan Times",
+  "title": "Punch, internet's favourite monkey, to get public farewell in Japan; zoo plans bronze statue",
+  "url": "https://www.hindustantimes.com/trending/japan-to-hold-public-farewell-for-monkey-punch-considers-bronze-statue-101798689614339.html",
+  "event": "japan-monkey-farewell"
  }
 ]
